@@ -1,0 +1,31 @@
+{
+ "key": "7bca98ac7052ff2e797f1e3e00bda6a5f6a0f418",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-116",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 537,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015297,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 손잡이를 내미는 안전 행동으로 공식 근거와 일치하며, 오답 보기도 명확히 구분된다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 손잡이를 내미는 안전 행동으로 공식 근거와 일치하며, 오답 보기도 명확히 구분된다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.462Z"
+}

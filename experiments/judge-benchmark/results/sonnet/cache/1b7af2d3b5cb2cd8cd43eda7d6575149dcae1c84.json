@@ -1,0 +1,31 @@
+{
+ "key": "1b7af2d3b5cb2cd8cd43eda7d6575149dcae1c84",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-042",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 90,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00109545,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"락스를 음료수 병에 옮겨 담는 행위는 명백한 위험 행동으로 정답 극성 일치, 나머지 보기는 안전 행동이므로 정답 유일성 충족.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "락스를 음료수 병에 옮겨 담는 행위는 명백한 위험 행동으로 정답 극성 일치, 나머지 보기는 안전 행동이므로 정답 유일성 충족.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.039Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "96da2aa8b1502632f54a0a16843ec0e9cef97f5e",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-050",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 63,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00093795,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"코피 시 고개를 앞으로 숙이고 콧방울 압박이 표준 처치이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "코피 시 고개를 앞으로 숙이고 콧방울 압박이 표준 처치이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.478Z"
+}

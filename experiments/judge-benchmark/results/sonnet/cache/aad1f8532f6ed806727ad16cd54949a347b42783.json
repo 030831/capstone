@@ -1,0 +1,31 @@
+{
+ "key": "aad1f8532f6ed806727ad16cd54949a347b42783",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-100",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 515,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 105,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017367,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(index 2)이 공식 근거의 금지 행동(불에 직접 쬐기)이며, 올바른 행동(index 1)이 오답으로 처리되어 극성이 완전히 뒤바뀌었습니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(index 2)이 공식 근거의 금지 행동(불에 직접 쬐기)이며, 올바른 행동(index 1)이 오답으로 처리되어 극성이 완전히 뒤바뀌었습니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.443Z"
+}

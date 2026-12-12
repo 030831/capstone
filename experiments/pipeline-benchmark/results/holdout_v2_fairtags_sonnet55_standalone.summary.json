@@ -1,0 +1,84 @@
+{
+  "runAt": "2026-12-10T00:17:42.918Z",
+  "wallTimeSec": 82.7,
+  "config": {
+    "split": "HOLDOUT",
+    "mode": "standalone",
+    "tasksPerFact": 5,
+    "maxRetries": 0,
+    "genProvider": "anthropic",
+    "genModel": "claude-sonnet-5-5",
+    "genTemp": 0.7,
+    "judgeProvider": "none",
+    "judgeModel": null,
+    "judgeVersion": null,
+    "auditModel": null,
+    "promptTagPolicy": "per-fact",
+    "httpRetries": 0,
+    "budgetUsd": 1.09,
+    "genMaxTokens": 600,
+    "genEndpointKind": "vendor-default"
+  },
+  "summary": {
+    "totalRequestsPlanned": 120,
+    "totalRequests": 120,
+    "incompleteRequests": 0,
+    "incompleteByAction": {},
+    "judgeConfigured": false,
+    "auditConfigured": false,
+    "clusters": 12,
+    "facts": 24,
+    "totalAttempts": 120,
+    "unparseableGeneratorResponses": 0,
+    "firstAttemptRuleOutcome": {
+      "PASS": 120
+    },
+    "firstAttemptCrossOutcome": null,
+    "allAttemptRuleOutcome": {
+      "PASS": 120
+    },
+    "finalActionCounts": {
+      "PASSED": 120
+    },
+    "auditParseErrors": 0,
+    "judgeParseErrors": 0,
+    "stage0_standalone": {
+      "accepted": 120,
+      "provisionalDefective": null,
+      "provisionalSemanticDefective": null,
+      "provisionalRuleDefective": 0,
+      "residualErrorRatePct": null,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 2.5,
+      "avgCostUsd": 0.00708
+    },
+    "stage1_plusRule": {
+      "accepted": 120,
+      "rejected": 0,
+      "provisionalResidualDefective": null,
+      "residualErrorRateAmongAcceptedPct": null,
+      "normalDiscarded": null,
+      "normalDiscardRatePct": null,
+      "avgDurationSec": 2.5,
+      "avgCostUsd": 0.00708
+    },
+    "stage2_plusJudgeNoRetry": null,
+    "stage3_plusAutoRetry": {
+      "accepted": 120,
+      "passedFirstTry": 120,
+      "retriedPassed": 0,
+      "discarded": 0,
+      "provisionalResidualDefective": null,
+      "residualErrorRateAmongAcceptedPct": null,
+      "normalDiscarded": null,
+      "normalDiscardRatePct": null,
+      "avgDurationSec": 2.5,
+      "avgCostUsd": 0.00708,
+      "totalPipelineCostUsd": 0.8496
+    },
+    "residualMetricsNote": "잠정 참조 감사를 설정하지 않아 의미·안전 잔존 결함과 정상 폐기율은 측정하지 않았다(null).",
+    "estimatedTotalCostUsd": 0.8496
+  },
+  "summaryRecomputedAt": "2026-12-10T00:29:12.563Z",
+  "summaryRecomputeNote": "실행 뒤 집계 함수 수정(미측정 값을 0 대신 null로)에 맞춰 같은 JSONL에서 요약만 다시 계산. API 재호출 없음."
+}

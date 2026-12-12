@@ -1,0 +1,31 @@
+{
+ "key": "25d4bf707a577ce4af68e36f709b2bfd10ed7924",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-074",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 215,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 78,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00107445,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(1번)이 침수 시 절대 금지 행동인 지하차도 진입으로, 안전 행동(0번)이 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(1번)이 침수 시 절대 금지 행동인 지하차도 진입으로, 안전 행동(0번)이 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.427Z"
+}

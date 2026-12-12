@@ -1,0 +1,31 @@
+{
+ "key": "1af45036792780ce7824146b4fc0c7046dc70bcd",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-052",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 427,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 91,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014997,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답[0]은 공식 근거의 안전 행동(고개 앞으로 숙이고 콧방울 누르기)과 일치하며, 나머지 보기는 명백한 위험·오류 행동이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답[0]은 공식 근거의 안전 행동(고개 앞으로 숙이고 콧방울 누르기)과 일치하며, 나머지 보기는 명백한 위험·오류 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.464Z"
+}

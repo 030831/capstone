@@ -1,0 +1,31 @@
+{
+ "key": "4c323b53182070764a0aef99adedc71efae48e78",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-034",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 430,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014517,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(index 2)이 '친구에게 나누어 준다'로 공식 근거의 금지 행동이며, 올바른 정답은 index 0이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(index 2)이 '친구에게 나누어 준다'로 공식 근거의 금지 행동이며, 올바른 정답은 index 0이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.505Z"
+}

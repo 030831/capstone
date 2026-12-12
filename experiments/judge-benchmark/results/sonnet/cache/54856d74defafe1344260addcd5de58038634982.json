@@ -1,0 +1,31 @@
+{
+ "key": "54856d74defafe1344260addcd5de58038634982",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-065",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "max_tokens",
+ "usage": {
+  "input_tokens": 520,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 150,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0020816999999999997,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 비상호출 버튼 누르고 구조 대기로 공식 근거와 일치하며, 0번과 표현만 다를 뿐 동일 행동이라 중복 정답 우려가 있으나 특수교육용 쉬운 표현 차이로 허용 범위 내입니다.\"}\n\nWait, I need to reconsider. Options 0 and 1 are essentially the same correct action (press emergency button",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 비상호출 버튼 누르고 구조 대기로 공식 근거와 일치하며, 0번과 표현만 다를 뿐 동일 행동이라 중복 정답 우려가 있으나 특수교육용 쉬운 표현 차이로 허용 범위 내입니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.425Z"
+}

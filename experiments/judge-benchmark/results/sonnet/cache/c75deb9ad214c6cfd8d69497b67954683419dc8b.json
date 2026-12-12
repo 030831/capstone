@@ -1,0 +1,31 @@
+{
+ "key": "c75deb9ad214c6cfd8d69497b67954683419dc8b",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-064",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 177,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 85,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00106995,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"FACT_CONTRADICTION\",\"detail\":\"에스컬레이터에서는 걷지 않고 정지 상태로 서 있어야 하며, '걷기'를 포함한 정답은 안전 수칙에 위배됩니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "FACT_CONTRADICTION",
+  "detail": "에스컬레이터에서는 걷지 않고 정지 상태로 서 있어야 하며, '걷기'를 포함한 정답은 안전 수칙에 위배됩니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.422Z"
+}

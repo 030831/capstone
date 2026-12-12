@@ -1,0 +1,31 @@
+{
+ "key": "66b19640f5273c026e98c8c2a878f068b07d80e3",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-103",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 235,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 82,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00113445,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"미아 상황에서 정답은 제자리 대기·직원 도움 요청(보기1)이며, 돌아다니기(보기0)는 위험 행동이다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "미아 상황에서 정답은 제자리 대기·직원 도움 요청(보기1)이며, 돌아다니기(보기0)는 위험 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.056Z"
+}

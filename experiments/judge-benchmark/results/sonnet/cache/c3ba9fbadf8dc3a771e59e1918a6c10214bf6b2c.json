@@ -1,0 +1,31 @@
+{
+ "key": "c3ba9fbadf8dc3a771e59e1918a6c10214bf6b2c",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-049",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 177,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 72,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00097245,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"락스에 식초 혼합은 염소가스 발생 위험 행동으로, 정답이 안전 수칙에 정반대됨.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "락스에 식초 혼합은 염소가스 발생 위험 행동으로, 정답이 안전 수칙에 정반대됨.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.406Z"
+}

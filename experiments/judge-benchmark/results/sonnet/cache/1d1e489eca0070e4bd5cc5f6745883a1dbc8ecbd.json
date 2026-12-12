@@ -1,0 +1,31 @@
+{
+ "key": "1d1e489eca0070e4bd5cc5f6745883a1dbc8ecbd",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-115",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 505,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 87,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015867000000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답 [1]은 공식 근거의 '어른의 허락과 지도 없이 혼자 사용 금지' 원칙과 일치하며, 나머지 보기는 명백한 오답이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답 [1]은 공식 근거의 '어른의 허락과 지도 없이 혼자 사용 금지' 원칙과 일치하며, 나머지 보기는 명백한 오답이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.430Z"
+}

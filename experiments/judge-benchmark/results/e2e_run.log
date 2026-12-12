@@ -1,0 +1,13 @@
+T2+cascade-or: 남은 사실 17/24
+2026-12-10T10:05:41.658Z SAFE-MED-02 P1 D3 P1 P1 P1
+2026-12-10T10:07:07.802Z SAFE-CHEM-01 R2 D3 P1 P1 P1
+2026-12-10T10:16:23.320Z SAFE-CHEM-02 P1 D3 P1 D3 P1
+2026-12-10T10:17:46.017Z SAFE-BLEED-01 P1 D3 D3 P1 P1
+Error: an error was encountered while running the model: read tcp 127.0.0.1:2759->127.0.0.1:8854: wsarecv: An existing connection was forcibly closed by the remote host.
+    at ollamaChat (file:///Users/hyunjunkim/ulsan/%E1%84%8F%E1%85%A2%E1%86%B8%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%86%AB%E1%84%83%E1%85%B5%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%AB/3_%EC%BD%94%EB%93%9C/capstone/experiments/judge-benchmark/scripts/local_gen.mjs:70:22)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generate (file:///Users/hyunjunkim/ulsan/%E1%84%8F%E1%85%A2%E1%86%B8%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%86%AB%E1%84%83%E1%85%B5%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%AB/3_%EC%BD%94%EB%93%9C/capstone/experiments/judge-benchmark/scripts/e2e_local.mjs:26:15)
+    at async runFact (file:///Users/hyunjunkim/ulsan/%E1%84%8F%E1%85%A2%E1%86%B8%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%86%AB%E1%84%83%E1%85%B5%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%AB/3_%EC%BD%94%EB%93%9C/capstone/experiments/judge-benchmark/scripts/e2e_local.mjs:84:17)
+    at async file:///Users/hyunjunkim/ulsan/%E1%84%8F%E1%85%A2%E1%86%B8%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%86%AB%E1%84%83%E1%85%B5%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%AB/3_%EC%BD%94%EB%93%9C/capstone/experiments/judge-benchmark/scripts/e2e_local.mjs:115:20
+    at async Promise.all (index 0)
+    at async main (file:///Users/hyunjunkim/ulsan/%E1%84%8F%E1%85%A2%E1%86%B8%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%86%AB%E1%84%83%E1%85%B5%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%AB/3_%EC%BD%94%EB%93%9C/capstone/experiments/judge-benchmark/scripts/e2e_local.mjs:112:3)

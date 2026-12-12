@@ -1,0 +1,45 @@
+# 개발자 PC 프로파일: server/scripts/dev-mysql.sh 가 띄우는 로컬 MySQL(3308)
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:${MYSQL_PORT:3308}/neulbom_capstone?serverTimezone=Asia/Seoul&characterEncoding=UTF-8&allowPublicKeyRetrieval=true&useSSL=false
+    username: neulbom
+    password: neulbom
+
+neulbom:
+  cors:
+    # 학생 화면(play.html)을 Vite 개발 서버(5173)에서 열 때 이 주소의 요청을 허용합니다. 기본 application.yml 에는 값이 없습니다.
+    allowed-origins:
+      - http://127.0.0.1:5173
+      - http://localhost:5173
+      - http://127.0.0.1:5174
+      - http://localhost:5174
+      - http://127.0.0.1:5175
+      - http://localhost:5175
+      - http://127.0.0.1:5179
+      - http://localhost:5179
+      - http://127.0.0.1:4173
+      - http://localhost:4173
+  jwt:
+    # 개발 전용 비밀키입니다. 이 값을 운영 서버에 쓰면 안 됩니다(운영은 환경변수 JWT_SECRET).
+    secret: local-dev-only-secret-do-not-use-in-production-0123456789
+  seed:
+    teacher:
+      # 개발 전용 시연 계정
+      email: teacher@neulbom.kr
+      password: neulbom1234
+      name: 시연교사
+  auth:
+    refresh-cookie-secure: false   # 로컬은 HTTP 라 Secure 쿠키를 브라우저가 저장하지 않으므로 끕니다.
+  demo:
+    login-enabled: true            # 로그인 화면의 시연 교사 체험 버튼
+  rate-limit:
+    # E2E·리허설이 막히지 않게 넉넉히
+    signup:
+      max-requests: 30
+      window: PT1H
+    demo-login:
+      max-requests: 300
+      window: PT10M
+    pipeline:
+      max-requests: 30
+      window: PT1M

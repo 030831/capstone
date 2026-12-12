@@ -1,0 +1,74 @@
+{
+ "neg_lighter": {
+  "vlm_text": {
+   "raw": "no",
+   "yes": false,
+   "s": 2.89
+  },
+  "ocr_raw": ".",
+  "ocr_chars": ""
+ },
+ "neg_soap": {
+  "vlm_text": {
+   "raw": "no",
+   "yes": false,
+   "s": 0.93
+  },
+  "ocr_raw": ".",
+  "ocr_chars": ""
+ },
+ "neg_stranger": {
+  "vlm_text": {
+   "raw": "no",
+   "yes": false,
+   "s": 0.92
+  },
+  "ocr_raw": "-",
+  "ocr_chars": ""
+ },
+ "neg_umbrella": {
+  "vlm_text": {
+   "raw": "no",
+   "yes": false,
+   "s": 0.96
+  },
+  "ocr_raw": "U",
+  "ocr_chars": "U"
+ },
+ "pos_lighter": {
+  "vlm_text": {
+   "raw": "yes",
+   "yes": true,
+   "s": 0.93
+  },
+  "ocr_raw": "한어 프로드라",
+  "ocr_chars": "한어프로드라"
+ },
+ "pos_soap": {
+  "vlm_text": {
+   "raw": "yes",
+   "yes": true,
+   "s": 0.66
+  },
+  "ocr_raw": "Lorem ipsm",
+  "ocr_chars": "Loremipsm"
+ },
+ "pos_stranger": {
+  "vlm_text": {
+   "raw": "yes",
+   "yes": true,
+   "s": 0.96
+  },
+  "ocr_raw": "MART 24",
+  "ocr_chars": "MART24"
+ },
+ "pos_umbrella": {
+  "vlm_text": {
+   "raw": "yes",
+   "yes": true,
+   "s": 0.96
+  },
+  "ocr_raw": "OPEN SALE",
+  "ocr_chars": "OPENSALE"
+ }
+}

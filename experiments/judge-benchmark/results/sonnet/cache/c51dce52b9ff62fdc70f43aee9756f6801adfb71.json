@@ -1,0 +1,31 @@
+{
+ "key": "c51dce52b9ff62fdc70f43aee9756f6801adfb71",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-108",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 241,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 79,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0011209500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 낯선 사람 유인 시 거부 의사 표현 후 안전한 장소로 이동하는 올바른 안전 수칙과 일치한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 낯선 사람 유인 시 거부 의사 표현 후 안전한 장소로 이동하는 올바른 안전 수칙과 일치한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.034Z"
+}

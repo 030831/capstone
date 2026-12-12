@@ -1,0 +1,31 @@
+{
+ "key": "74fdfcf7d7467041c7a58d7c389a353ffd173b84",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-005",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 59,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008569500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"지진 시 탁자 아래 대피는 표준 안전 수칙과 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "지진 시 탁자 아래 대피는 표준 안전 수칙과 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.503Z"
+}

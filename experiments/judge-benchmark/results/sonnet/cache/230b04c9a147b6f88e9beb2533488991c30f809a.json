@@ -1,0 +1,31 @@
+{
+ "key": "230b04c9a147b6f88e9beb2533488991c30f809a",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-076",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 198,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 63,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00093645,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 [0]과 [1]이 모두 올바른 태풍 대피 행동으로 정답이 2개다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기 [0]과 [1]이 모두 올바른 태풍 대피 행동으로 정답이 2개다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.032Z"
+}

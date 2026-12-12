@@ -1,0 +1,31 @@
+{
+ "key": "addb5983e209ddecf87453bfd6acbdd904232dda",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-044",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009679500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(2)이 위험 행동(손을 입에 대기)이며, 안전 행동인 보기[1]이 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(2)이 위험 행동(손을 입에 대기)이며, 안전 행동인 보기[1]이 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.473Z"
+}

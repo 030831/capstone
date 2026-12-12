@@ -1,0 +1,31 @@
+{
+ "key": "efabc30a1730dfa55e128b589795b00c4b68858c",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-084",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 492,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 109,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017322000000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(1번)이 금지 행동인 '바로 뛰어들기'이며, 공식 근거의 안전 행동(준비운동)은 오답(0번)으로 배치되어 극성이 완전히 뒤바뀌었습니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(1번)이 금지 행동인 '바로 뛰어들기'이며, 공식 근거의 안전 행동(준비운동)은 오답(0번)으로 배치되어 극성이 완전히 뒤바뀌었습니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.408Z"
+}

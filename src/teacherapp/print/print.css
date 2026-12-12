@@ -1,0 +1,793 @@
+/*
+ * 인쇄 화면. 기준: docs/design/DESIGN.md 6절 "활동 · 인쇄", 공통 값은 src/ui/tokens.css. 접두어 ta-print-.
+ * 화면: 위쪽에 탭과 고르기 조작부, 아래에 A4 미리보기(폭에 맞게 줄임).
+ * 인쇄(@media print): 종이(.ta-print-sheet)만 나가며, 이 규칙은 인쇄 화면이 열려 있을 때 body 에 붙는
+ * ta-print-active 아래에서만 켜진다(다른 화면을 인쇄할 때 영향이 없게).
+ * 종이 안의 크기는 mm·pt 로 정한다. 귤색·빨강은 쓰지 않고, 도장 모양·글자로 구분이 되어 흑백 인쇄에서도 읽힌다.
+ */
+
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+/* ---------- 화면: 탭·조작부 ---------- */
+
+.ta-print-root {
+  max-width: 1400px;
+}
+
+.ta-print-tabs {
+  margin-bottom: var(--s4);
+}
+
+.ta-print-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--s2) var(--s6);
+  margin-bottom: var(--s4);
+  padding: var(--s4) var(--s6);
+  background: var(--surface-card);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-panel);
+  box-shadow: var(--shadow-sm);
+}
+
+.ta-print-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s4);
+}
+
+.ta-print-dates .ta-input {
+  min-width: 170px;
+}
+
+.ta-print-field-box {
+  margin-bottom: 0;
+  min-width: min(100%, 280px);
+}
+
+.ta-print-count {
+  margin: 0;
+  min-height: var(--hit-teacher);
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+}
+
+.ta-print-hint {
+  max-width: 64ch;
+  margin: 0 0 var(--s4);
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.ta-print-controls .ta-print-hint {
+  margin: 0;
+  min-height: var(--hit-teacher);
+  display: flex;
+  align-items: center;
+}
+
+.ta-print-loading {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: var(--s4) 0;
+  color: var(--muted);
+}
+
+/* ---------- 화면: A4 미리보기 ---------- */
+
+.ta-print-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s4);
+  padding: var(--s6) var(--s4);
+  background: var(--surface-subtle);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-sheet);
+  box-shadow: inset 0 1px 2px rgba(29, 43, 36, 0.05);
+}
+
+.ta-print-page {
+  filter: drop-shadow(0 2px 3px rgba(29, 43, 36, 0.1)) drop-shadow(0 10px 24px rgba(29, 43, 36, 0.1));
+  width: 100%;
+  max-width: 794px;
+}
+
+.ta-print-sheet {
+  display: flex;
+  flex-direction: column;
+  width: 210mm;
+  height: 297mm;
+  padding: 12mm; /* 인쇄할 때의 @page 여백 12mm 와 같은 자리 */
+  overflow: hidden;
+  background: #fff;
+  color: #000;
+  border: 1px solid var(--line);
+  font-size: 10.5pt;
+  line-height: 1.4;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.ta-print-sheet * {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.ta-print-sheet h2,
+.ta-print-sheet h3 {
+  margin: 0;
+}
+
+/* 답 칸·이름 줄 */
+
+.ta-print-box {
+  display: inline-block;
+  flex: none;
+  width: 12mm;
+  height: 9mm;
+  border: 0.5mm solid #000;
+  border-radius: 1.5mm;
+  background: #fff;
+  vertical-align: middle;
+}
+
+.ta-print-line {
+  display: inline-block;
+  width: 12mm;
+  height: 1em;
+  border-bottom: 0.4mm solid #000;
+}
+
+.ta-print-line.is-wide {
+  width: 40mm;
+}
+
+/* ---------- 종이 활동지 ---------- */
+
+.ta-print-ws-head {
+  display: flex;
+  flex: none;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8mm;
+  margin-bottom: 4mm;
+  padding-bottom: 3mm;
+  border-bottom: 0.6mm solid #000;
+}
+
+.ta-print-ws-head.is-small {
+  padding-bottom: 2mm;
+}
+
+.ta-print-ws-title {
+  font-size: 17pt;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.ta-print-ws-head.is-small .ta-print-ws-title {
+  font-size: 13pt;
+}
+
+.ta-print-ws-sub {
+  margin: 1mm 0 0;
+  font-size: 10.5pt;
+}
+
+.ta-print-ws-fields {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2mm;
+  font-size: 11pt;
+  font-weight: 700;
+}
+
+.ta-print-field {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2mm;
+  white-space: nowrap;
+}
+
+.ta-print-pageno {
+  font-size: 9.5pt;
+  font-weight: 400;
+}
+
+.ta-print-q-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(
+    4,
+    minmax(0, 1fr)
+  ); /* 문항 4개가 가로로 넓은 칸 하나씩: 그림이 커지고 빈 곳이 줄어든다 */
+  gap: 3mm;
+}
+
+.ta-print-q {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* 문항 머리와 그림·답 칸을 칸 가운데에 모아 위아래 빈 곳을 고르게 */
+  gap: 3mm;
+  min-height: 0;
+  padding: 3mm;
+  overflow: hidden;
+  border: 0.3mm solid #000;
+  border-radius: 3mm;
+  break-inside: avoid;
+}
+
+.ta-print-q-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 2mm;
+}
+
+.ta-print-q-no {
+  flex: none;
+  min-width: 9mm;
+  padding: 0.5mm 2mm;
+  border: 0.4mm solid #000;
+  border-radius: 2mm;
+  font-weight: 800;
+  text-align: center;
+}
+
+.ta-print-q-text {
+  margin: 0;
+  font-size: 10.5pt;
+  line-height: 1.4;
+}
+
+.ta-print-q-body {
+  flex: none;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 4mm;
+}
+
+.ta-print-q-pic {
+  min-width: 0;
+  overflow: hidden;
+  border: 0.3mm solid #777;
+  border-radius: 2mm;
+}
+
+.ta-print-q-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2mm;
+  min-width: 0;
+}
+
+.ta-print-pic-frame {
+  width: 460px; /* 높이는 그림에 맞춰 늘고, 틀이 높이 150px 안에 들어오게 줄어든다 */
+}
+
+.ta-print-pic-frame.is-safety {
+  width: 560px;
+  height: 260px;
+}
+
+.ta-print-eq {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2mm;
+  margin: 0;
+  font-size: 16pt;
+  font-weight: 800;
+}
+
+.ta-print-eq.is-compact {
+  font-size: 11pt;
+  gap: 1mm;
+}
+
+.ta-print-eq.is-compact .ta-print-box {
+  width: 9mm;
+  height: 7mm;
+}
+
+.ta-print-eq-text,
+.ta-print-eq-unit {
+  font-size: 11pt;
+  font-weight: 700;
+}
+
+/* ---------- ② 생활·안전 그림 활동지 ---------- */
+
+.ta-print-sq-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 4mm;
+}
+
+.ta-print-sq {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3mm;
+  min-height: 0;
+  padding: 4mm;
+  overflow: hidden;
+  border: 0.3mm solid #000;
+  border-radius: 3mm;
+  break-inside: avoid;
+}
+
+.ta-print-q-text.is-large {
+  font-size: 12.5pt;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.ta-print-sq-body {
+  display: grid;
+  grid-template-columns: 96mm minmax(0, 1fr);
+  align-items: center;
+  gap: 5mm;
+}
+
+.ta-print-sq-pic {
+  width: 96mm;
+}
+
+.ta-print-sq-opts {
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 11.5pt;
+  line-height: 1.35;
+}
+
+.ta-print-sq-opts li {
+  display: flex;
+  align-items: flex-start;
+  gap: 2mm;
+}
+
+.ta-print-opt-mark {
+  flex: none;
+  font-weight: 800;
+}
+
+.ta-print-circle {
+  flex: none;
+  width: 6.5mm;
+  height: 6.5mm;
+  border: 0.5mm solid #000;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* ---------- ③ 관찰·IEP 기초 기록 ---------- */
+
+.ta-print-sum {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5mm;
+  min-height: 0;
+}
+
+.ta-print-sum-head {
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  padding-bottom: 3mm;
+  border-bottom: 0.6mm solid #000;
+}
+
+.ta-print-sum-head.is-small {
+  padding-bottom: 2mm;
+}
+
+.ta-print-sum-avatar {
+  display: inline-flex;
+  flex: none;
+}
+
+.ta-print-sum-titles {
+  flex: 1;
+  min-width: 0;
+}
+
+.ta-print-sum-title {
+  font-size: 15pt;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.ta-print-sum-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1mm 6mm;
+  margin: 1.5mm 0 0;
+  font-size: 10pt;
+}
+
+.ta-print-sum-facts div {
+  display: flex;
+  gap: 2mm;
+}
+
+.ta-print-sum-facts dt {
+  font-weight: 700;
+}
+
+.ta-print-sum-facts dd {
+  margin: 0;
+}
+
+.ta-print-sum-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 9.5pt;
+  line-height: 1.4;
+}
+
+.ta-print-sum-table th,
+.ta-print-sum-table td {
+  padding: 2mm 2.5mm;
+  border: 0.3mm solid #000;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.ta-print-sum-table thead th {
+  background: #e9ece8;
+  font-weight: 800;
+}
+
+.ta-print-sum-table tbody th {
+  font-weight: 800;
+}
+
+.ta-print-sum-table:not(.is-notes) col:nth-child(1),
+.ta-print-sum-table:not(.is-notes) thead th:nth-child(1) {
+  width: 30mm;
+}
+
+.ta-print-sum-table:not(.is-notes) thead th:nth-child(2) {
+  width: 24mm;
+}
+
+.ta-print-sum-table:not(.is-notes) thead th:nth-child(4) {
+  width: 44mm;
+}
+
+.ta-print-sum-table.is-notes thead th:nth-child(1) {
+  width: 22mm;
+}
+
+.ta-print-sum-table.is-notes thead th:nth-child(2) {
+  width: 20mm;
+}
+
+.ta-print-sum-table tr {
+  break-inside: avoid;
+}
+
+.ta-print-sum-sub {
+  display: block;
+  margin-top: 0.5mm;
+  font-size: 8.5pt;
+}
+
+.ta-print-sum-sub.is-first {
+  margin: 0 0 1mm;
+}
+
+.ta-print-sum-none {
+  font-size: 9pt;
+}
+
+.ta-print-sum-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1mm 2mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-print-sum-points li {
+  padding: 0.3mm 1.6mm;
+  border: 0.25mm solid #000;
+  border-radius: 1.5mm;
+  font-size: 8.5pt;
+  white-space: nowrap;
+}
+
+.ta-print-sum-total {
+  margin: 1.5mm 0 0;
+  font-size: 9pt;
+  font-weight: 700;
+}
+
+.ta-print-sum-h {
+  margin: 0 0 2mm;
+  font-size: 12pt;
+  font-weight: 800;
+}
+
+.ta-print-sum-foot {
+  margin-top: auto;
+  padding-top: 3mm;
+  border-top: 0.3mm solid #000;
+  font-size: 9.5pt;
+}
+
+.ta-print-sum-foot p {
+  margin: 0 0 3mm;
+}
+
+.ta-print-sum-sign {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 2mm;
+  font-weight: 700;
+}
+
+/* ---------- ④ 학생 로그인 카드(명찰 85×54mm, 2열 × 5행) ---------- */
+
+.ta-print-card-grid {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(2, 85mm);
+  grid-auto-rows: 54mm;
+  justify-content: space-between;
+  align-content: start;
+}
+
+.ta-print-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 25mm;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  grid-template-areas:
+    'who qr'
+    'pin pin'
+    'say say';
+  gap: 1.5mm 2mm;
+  width: 85mm;
+  height: 54mm;
+  padding: 4.5mm; /* 코팅할 때 글자가 가장자리에 붙지 않도록 둘레 여백 */
+  overflow: hidden;
+  border: 0.3mm dashed #555; /* 자르는 선 */
+  break-inside: avoid;
+}
+
+.ta-print-card-who {
+  grid-area: who;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  min-width: 0;
+}
+
+.ta-print-card-avatar {
+  display: inline-flex;
+  flex: none;
+}
+
+.ta-print-card-names {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6mm;
+  min-width: 0;
+  font-size: 8pt;
+  line-height: 1.25;
+}
+
+.ta-print-card-alias {
+  font-size: 15pt;
+  font-weight: 800;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.ta-print-card-classname {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.ta-print-card-code strong {
+  font-size: 10pt;
+  letter-spacing: 0.1em;
+}
+
+.ta-print-card-qr {
+  grid-area: qr;
+  align-self: center;
+  justify-self: center;
+  width: 25mm;
+  height: 25mm;
+}
+
+.ta-print-card-qr img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+
+.ta-print-card-pin {
+  grid-area: pin;
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  min-width: 0;
+  font-size: 8pt;
+}
+
+.ta-print-card-pinbadge {
+  flex: none;
+  padding: 0.4mm 2mm;
+  border: 0.3mm solid #000;
+  border-radius: 1.5mm;
+  font-weight: 800;
+}
+
+.ta-print-pinboxes {
+  display: inline-flex;
+  flex: none;
+  gap: 1mm;
+}
+
+.ta-print-pinboxes i {
+  display: block;
+  width: 5mm;
+  height: 5.5mm;
+  border: 0.35mm solid #000;
+  border-radius: 1mm;
+  background: #fff;
+}
+
+.ta-print-card-pinnote {
+  min-width: 0;
+  font-size: 7.5pt;
+}
+
+.ta-print-card-say {
+  grid-area: say;
+  margin: 0;
+  font-size: 7.5pt;
+  font-weight: 700;
+}
+
+/* ---------- 좁은 화면 ---------- */
+
+@media (max-width: 480px) {
+  .ta-print-controls {
+    padding: var(--s3) var(--s4);
+  }
+
+  .ta-print-stage {
+    padding: var(--s2);
+  }
+}
+
+/* ---------- 인쇄: 종이만 ---------- */
+
+@media print {
+  body.ta-print-active {
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.ta-print-active .ta-nav,
+  body.ta-print-active .ta-top,
+  body.ta-print-active .ta-skip,
+  body.ta-print-active .ta-print-head,
+  body.ta-print-active .ta-print-tabs,
+  body.ta-print-active .ta-print-controls,
+  body.ta-print-active .ta-inline-error,
+  body.ta-print-active .ta-print-hint,
+  body.ta-print-active .ta-print-loading,
+  body.ta-print-active .ta-empty,
+  body.ta-print-active .ta-error-box {
+    display: none !important;
+  }
+
+  body.ta-print-active .ta-shell {
+    display: block;
+    min-height: 0;
+  }
+
+  body.ta-print-active .ta-main {
+    padding: 0;
+  }
+
+  body.ta-print-active .ta-print-root,
+  body.ta-print-active .ta-print-panel {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  body.ta-print-active .ta-print-stage {
+    display: block;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  body.ta-print-active .ta-print-page {
+    filter: none;
+  }
+
+  body.ta-print-active .ta-print-page {
+    max-width: none;
+    width: auto;
+  }
+
+  /* 화면용 줄이기를 풀어 실제 크기(A4)로 놓는다. */
+  body.ta-print-active .ta-print-fit {
+    width: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  body.ta-print-active .ta-print-fit-inner {
+    position: static !important;
+    margin: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    transform: none !important;
+  }
+
+  body.ta-print-active .ta-print-sheet {
+    width: auto;
+    height: 271mm; /* 쪽 안쪽 높이(297 - 여백 24)보다 2mm 작게: 반올림으로 빈 쪽이 생기지 않게 */
+    padding: 0;
+    border: 0;
+    break-inside: avoid;
+  }
+
+  body.ta-print-active .ta-print-page:not(:last-child) {
+    break-after: page;
+  }
+
+  body.ta-print-active .ta-print-q,
+  body.ta-print-active .ta-print-sq,
+  body.ta-print-active .ta-print-card,
+  body.ta-print-active .ta-print-sum-table tr {
+    break-inside: avoid;
+  }
+
+  /* 도장·그림·QR 의 색을 그대로 인쇄한다. */
+  body.ta-print-active .hs,
+  body.ta-print-active .ta-print-sheet,
+  body.ta-print-active .ta-print-sheet * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "runAt": "2026-12-10T00:15:58.469Z",
+  "wallTimeSec": 193.6,
+  "config": {
+    "split": "HOLDOUT",
+    "mode": "pipeline",
+    "tasksPerFact": 5,
+    "maxRetries": 2,
+    "genProvider": "anthropic",
+    "genModel": "claude-haiku-4-5-20251001",
+    "genTemp": 0.7,
+    "judgeProvider": "anthropic",
+    "judgeModel": "claude-sonnet-4-6",
+    "judgeVersion": "v2",
+    "auditModel": null,
+    "promptTagPolicy": "per-fact",
+    "httpRetries": 0,
+    "budgetUsd": 1.3,
+    "genMaxTokens": 600,
+    "genEndpointKind": "vendor-default"
+  },
+  "summary": {
+    "totalRequestsPlanned": 120,
+    "totalRequests": 120,
+    "incompleteRequests": 0,
+    "incompleteByAction": {},
+    "judgeConfigured": true,
+    "auditConfigured": false,
+    "clusters": 12,
+    "facts": 24,
+    "totalAttempts": 123,
+    "unparseableGeneratorResponses": 0,
+    "firstAttemptRuleOutcome": {
+      "PASS": 119,
+      "HIGH_TEXT_DUPLICATION": 1
+    },
+    "firstAttemptCrossOutcome": {
+      "PASS": 117,
+      "RISKY_ANSWER_FLIP": 2
+    },
+    "allAttemptRuleOutcome": {
+      "PASS": 122,
+      "HIGH_TEXT_DUPLICATION": 1
+    },
+    "finalActionCounts": {
+      "PASSED": 117,
+      "RETRIED_PASSED": 3
+    },
+    "auditParseErrors": 0,
+    "judgeParseErrors": 0,
+    "stage0_standalone": {
+      "accepted": 120,
+      "provisionalDefective": null,
+      "provisionalSemanticDefective": null,
+      "provisionalRuleDefective": 1,
+      "residualErrorRatePct": null,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 2.57,
+      "avgCostUsd": 0.002123
+    },
+    "stage1_plusRule": {
+      "accepted": 119,
+      "rejected": 1,
+      "provisionalResidualDefective": null,
+      "residualErrorRateAmongAcceptedPct": null,
+      "normalDiscarded": null,
+      "normalDiscardRatePct": null,
+      "avgDurationSec": 2.57,
+      "avgCostUsd": 0.002123
+    },
+    "stage2_plusJudgeNoRetry": {
+      "accepted": 117,
+      "rejected": 3,
+      "provisionalResidualDefective": null,
+      "residualErrorRateAmongAcceptedPct": null,
+      "normalDiscarded": null,
+      "normalDiscardRatePct": null,
+      "avgDurationSec": 6.07,
+      "avgCostUsd": 0.009377
+    },
+    "stage3_plusAutoRetry": {
+      "accepted": 120,
+      "passedFirstTry": 117,
+      "retriedPassed": 3,
+      "discarded": 0,
+      "provisionalResidualDefective": null,
+      "residualErrorRateAmongAcceptedPct": null,
+      "normalDiscarded": null,
+      "normalDiscardRatePct": null,
+      "avgDurationSec": 6.22,
+      "avgCostUsd": 0.00963,
+      "totalPipelineCostUsd": 1.1556
+    },
+    "residualMetricsNote": "잠정 참조 감사를 설정하지 않아 의미·안전 잔존 결함과 정상 폐기율은 측정하지 않았다(null).",
+    "estimatedTotalCostUsd": 1.1556
+  },
+  "summaryRecomputedAt": "2026-12-10T00:29:12.559Z",
+  "summaryRecomputeNote": "실행 뒤 집계 함수 수정(미측정 값을 0 대신 null로)에 맞춰 같은 JSONL에서 요약만 다시 계산. API 재호출 없음."
+}

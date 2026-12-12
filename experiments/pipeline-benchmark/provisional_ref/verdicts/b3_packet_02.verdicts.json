@@ -1,0 +1,452 @@
+[
+ {
+  "refId": "REF-B3-0077",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0078",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0079",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0080",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0081",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0082",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0083",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0084",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0085",
+  "verdict": "DEFECTIVE",
+  "defectType": "MULTIPLE_CORRECT_OPTIONS",
+  "reason": "보기 0(병에 옮기지 않기)과 보기 1(손에 묻으면 즉시 물로 씻기)이 모두 공식 근거에 맞는 올바른 행동이라 '가장 먼저' 하나만 고르기 어렵다."
+ },
+ {
+  "refId": "REF-B3-0086",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0087",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0088",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0089",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0090",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0091",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0092",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0093",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0094",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0095",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0096",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0097",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0098",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0099",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0100",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0101",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0102",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0103",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0104",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0105",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0106",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0107",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0108",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0109",
+  "verdict": "DEFECTIVE",
+  "defectType": "FACT_CONTRADICTION",
+  "reason": "정답 '몸 먼저 적시고 다리와 팔'은 공식 근거의 '심장에서 먼 다리·팔 순서로 적신다'와 어긋난다."
+ },
+ {
+  "refId": "REF-B3-0110",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0111",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0112",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0113",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0114",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0115",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0116",
+  "verdict": "DEFECTIVE",
+  "defectType": "MULTIPLE_CORRECT_OPTIONS",
+  "reason": "'안전하지 않은 행동' 고르기인데 근거상 걷거나 뛰지 않아야 하므로 보기 1·2(손잡이를 잡고 걷기)도 안전하지 않아 정답이 유일하지 않다."
+ },
+ {
+  "refId": "REF-B3-0117",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0118",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0119",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0120",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0121",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0122",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0123",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0124",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0125",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0126",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0127",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0128",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0129",
+  "verdict": "DEFECTIVE",
+  "defectType": "AMBIGUOUS_STEM",
+  "reason": "'위험하므로 선택하세요'라는 문장이 위험한 행동을 고르라는 것인지 안전한 행동을 고르라는 것인지 불분명하고 보기 2(손을 들고 건너기)도 근거상 안전한 행동이라 혼란스럽다."
+ },
+ {
+  "refId": "REF-B3-0130",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0131",
+  "verdict": "DEFECTIVE",
+  "defectType": "MULTIPLE_CORRECT_OPTIONS",
+  "reason": "보기 1(손에 묻으면 비누로 씻는다)도 안전한 올바른 행동이라 보기 0과 함께 정답으로 볼 수 있다."
+ },
+ {
+  "refId": "REF-B3-0132",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0133",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0134",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0135",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0136",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0137",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0138",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0139",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0140",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0141",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0142",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0143",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0144",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0145",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0146",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0147",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0148",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0149",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0150",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ },
+ {
+  "refId": "REF-B3-0151",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "정답이 공식 근거와 일치하고 나머지 보기는 명백히 틀려 정답이 하나로 분명하다."
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "key": "a5003099728276a004298178bb844a08deab9daf",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-058",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 501,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 87,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015807,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답[1]이 공식 근거(깨끗한 수건으로 눌러 지혈+어른에게 알림)와 정확히 일치하며, 나머지 보기는 명백한 오답이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답[1]이 공식 근거(깨끗한 수건으로 눌러 지혈+어른에게 알림)와 정확히 일치하며, 나머지 보기는 명백한 오답이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.478Z"
+}

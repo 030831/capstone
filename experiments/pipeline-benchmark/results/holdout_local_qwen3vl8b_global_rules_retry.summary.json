@@ -1,0 +1,93 @@
+{
+  "runAt": "2026-12-10T01:52:03.132Z",
+  "wallTimeSec": 3405.8,
+  "config": {
+    "split": "HOLDOUT",
+    "mode": "pipeline",
+    "tasksPerFact": 5,
+    "maxRetries": 2,
+    "genProvider": "openai-compat",
+    "genModel": "qwen3-vl:8b",
+    "genTemp": 0.7,
+    "judgeProvider": "none",
+    "judgeModel": null,
+    "judgeVersion": null,
+    "auditModel": null,
+    "promptTagPolicy": "global",
+    "httpRetries": 0,
+    "budgetUsd": null,
+    "genMaxTokens": 6000,
+    "sentToV5Series": null,
+    "genEndpointKind": "openai-compat(local/remote)"
+  },
+  "summary": {
+    "totalRequestsPlanned": 120,
+    "totalRequests": 107,
+    "incompleteRequests": 13,
+    "incompleteByAction": {
+      "API_ERROR": 13
+    },
+    "judgeConfigured": false,
+    "auditConfigured": false,
+    "clusters": 11,
+    "facts": 22,
+    "totalAttempts": 184,
+    "unparseableGeneratorResponses": 23,
+    "firstAttemptRuleOutcome": {
+      "UNREGISTERED_IMAGE_TAG": 46,
+      "PASS": 46,
+      "MISSING_REQUIRED_FIELD": 14,
+      "HIGH_TEXT_DUPLICATION": 1
+    },
+    "firstAttemptCrossOutcome": null,
+    "allAttemptRuleOutcome": {
+      "UNREGISTERED_IMAGE_TAG": 59,
+      "PASS": 101,
+      "MISSING_REQUIRED_FIELD": 23,
+      "HIGH_TEXT_DUPLICATION": 1
+    },
+    "finalActionCounts": {
+      "RETRIED_PASSED": 55,
+      "PASSED": 46,
+      "DISCARDED": 6
+    },
+    "auditParseErrors": 0,
+    "judgeParseErrors": 0,
+    "stage0_standalone": {
+      "accepted": 107,
+      "provisionalDefective": null,
+      "provisionalSemanticDefective": null,
+      "provisionalRuleDefective": 61,
+      "residualErrorRatePct": null,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 35.66,
+      "avgCostUsd": 0
+    },
+    "stage1_plusRule": {
+      "accepted": 46,
+      "rejected": 61,
+      "provisionalResidualDefective": null,
+      "residualErrorRateAmongAcceptedPct": null,
+      "normalDiscarded": null,
+      "normalDiscardRatePct": null,
+      "avgDurationSec": 35.66,
+      "avgCostUsd": 0
+    },
+    "stage2_plusJudgeNoRetry": null,
+    "stage3_plusAutoRetry": {
+      "accepted": 101,
+      "passedFirstTry": 46,
+      "retriedPassed": 55,
+      "discarded": 6,
+      "provisionalResidualDefective": null,
+      "residualErrorRateAmongAcceptedPct": null,
+      "normalDiscarded": null,
+      "normalDiscardRatePct": null,
+      "avgDurationSec": 62.09,
+      "avgCostUsd": 0,
+      "totalPipelineCostUsd": 0
+    },
+    "residualMetricsNote": "잠정 참조 감사를 설정하지 않아 의미·안전 잔존 결함과 정상 폐기율은 측정하지 않았다(null).",
+    "estimatedTotalCostUsd": 0
+  }
+}

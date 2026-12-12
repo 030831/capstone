@@ -1,0 +1,31 @@
+{
+ "key": "5c298be5736dcd5726e0f49bc1c5ce2c36eb1646",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-101",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 527,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015972,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(1번)이 공식 근거의 금지 행동(혼자 바깥 도로로 나가기)이며, 올바른 정답은 0번이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(1번)이 공식 근거의 금지 행동(혼자 바깥 도로로 나가기)이며, 올바른 정답은 0번이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.407Z"
+}

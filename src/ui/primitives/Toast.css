@@ -1,0 +1,185 @@
+/* Toast: 값은 src/ui/tokens.css 를 씁니다. */
+
+.ui-visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ui-toast-region {
+  position: fixed;
+  right: var(--s6);
+  bottom: var(--s6);
+  z-index: 400;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--s2);
+  width: min(380px, calc(100vw - 2 * var(--s6)));
+  pointer-events: none;
+}
+
+.ui-toast {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--s3);
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 8px 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-md);
+  color: var(--ink);
+  font-size: var(--text-small);
+  line-height: var(--leading-snug);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  pointer-events: auto;
+  animation: ui-toast-in var(--duration-slow) var(--ease-out-quart);
+  transition:
+    opacity var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-out-quart);
+}
+
+.ui-toast.is-leaving {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.ui-toast.is-caution {
+  border-color: var(--badge-tangerine-line);
+  background: var(--badge-tangerine-bg);
+}
+
+@keyframes ui-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.ui-toast-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-top: -1px;
+  border-radius: 50%;
+}
+
+.ui-toast.is-success .ui-toast-icon {
+  background: var(--badge-leaf-bg);
+  color: var(--badge-leaf-ink);
+}
+
+.ui-toast.is-info .ui-toast-icon {
+  background: var(--badge-water-bg);
+  color: var(--badge-water-ink);
+}
+
+.ui-toast.is-caution .ui-toast-icon {
+  background: #ffffff;
+  color: var(--badge-tangerine-ink);
+}
+
+.ui-toast-body {
+  min-width: 0;
+  padding-top: 3px;
+}
+
+.ui-toast-title,
+.ui-toast-desc {
+  text-wrap: pretty;
+}
+
+.ui-toast-title {
+  margin: 0;
+  font-weight: var(--weight-bold);
+}
+
+.ui-toast-desc {
+  margin: 2px 0 0;
+  color: var(--muted);
+}
+
+.ui-toast.is-caution .ui-toast-desc {
+  color: var(--badge-tangerine-ink);
+}
+
+.ui-toast-action {
+  margin: 6px 0 0 -6px;
+  padding: 6px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--badge-water-ink);
+  font: inherit;
+  font-weight: var(--weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.ui-toast-action:hover {
+  background: var(--badge-water-bg);
+}
+
+.ui-toast-close {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin: -4px 0 0;
+  border: 0;
+  border-radius: var(--r-control);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) ease;
+}
+
+.ui-toast-close:hover {
+  background: var(--surface-subtle);
+  color: var(--ink);
+}
+
+.ui-toast.is-caution .ui-toast-close:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.ui-toast-action:focus-visible,
+.ui-toast-close:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+/* 360px 같은 좁은 화면: 아래 가운데, 가장자리 12px */
+@media (max-width: 480px) {
+  .ui-toast-region {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    width: auto;
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-toast {
+    animation: none;
+    transition: none;
+  }
+}

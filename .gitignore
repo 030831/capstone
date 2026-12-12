@@ -10,3 +10,17 @@ playwright-report/
 # Local copies/extracts of supplied research material are not site assets.
 research/2026-11-03/nise-longitudinal/
 research/2026-11-03/survey-2023/
+
+# Spring Boot 서버(server/) 빌드 산출물
+server/build/
+server/.gradle/
+
+# 발표용 시연 도구(scripts/demo-up.sh, scripts/demo-seed.mjs)가 만드는 것
+.demo/
+public/demo-session.json
+
+# 로컬 검수·진단 캐시 및 파이썬 바이트코드
+.design-ref/
+.harness-ctx/
+__pycache__/
+*.pyc

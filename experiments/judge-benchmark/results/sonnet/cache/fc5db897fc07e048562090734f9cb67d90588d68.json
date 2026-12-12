@@ -1,0 +1,31 @@
+{
+ "key": "fc5db897fc07e048562090734f9cb67d90588d68",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-102",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 509,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 103,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017127,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"질문이 '하면 안 되는 행동'을 묻고, 정답(2)은 공식 근거의 금지 행동(혼자 돌아다님)과 일치하며 나머지 보기는 안전 행동으로 명확히 구분된다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "질문이 '하면 안 되는 행동'을 묻고, 정답(2)은 공식 근거의 금지 행동(혼자 돌아다님)과 일치하며 나머지 보기는 안전 행동으로 명확히 구분된다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.456Z"
+}

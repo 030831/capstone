@@ -1,0 +1,31 @@
+{
+ "key": "c8f84e99b9e063d00902d5fd83259c861fc70c03",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-028",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 211,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 72,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00102345,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답은 스마트폰 보관 후 주변 차량 확인 권고로 안전 수칙에 부합하며 정답이 1개로 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답은 스마트폰 보관 후 주변 차량 확인 권고로 안전 수칙에 부합하며 정답이 1개로 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.488Z"
+}

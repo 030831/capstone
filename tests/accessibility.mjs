@@ -8,8 +8,10 @@ const browser = await chromium.launch({
 const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
 const page = await context.newPage();
 const results = [];
-for (const route of ['', 'design', 'about']) {
-  await page.goto('http://127.0.0.1:4173/#/' + route);
+// 2026-12-10(S3): index.html 이 통합 시연 관문으로 바뀌어 옛 #/design, #/about 화면은 없습니다. 관문 첫 화면만 봅니다.
+// 사용: 4173 에 화면 서버를 띄운 뒤 node tests/accessibility.mjs (관문 E2E npm run test:e2e:portal 이 더 자세히 봅니다)
+for (const route of ['']) {
+  await page.goto('http://127.0.0.1:4173/' + route);
   const result = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
     .analyze();

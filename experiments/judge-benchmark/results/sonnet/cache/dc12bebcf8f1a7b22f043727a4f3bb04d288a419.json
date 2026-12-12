@@ -1,0 +1,31 @@
+{
+ "key": "dc12bebcf8f1a7b22f043727a4f3bb04d288a419",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-001",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 164,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 65,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00090045,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"지진 시 탁자 아래 대피·머리 보호는 표준 안전 수칙과 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "지진 시 탁자 아래 대피·머리 보호는 표준 안전 수칙과 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.020Z"
+}

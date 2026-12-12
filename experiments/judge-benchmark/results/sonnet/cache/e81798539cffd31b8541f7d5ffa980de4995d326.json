@@ -1,0 +1,31 @@
+{
+ "key": "e81798539cffd31b8541f7d5ffa980de4995d326",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-032",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 52,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008044500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"타인의 약 복용은 금지 행동이며 정답 극성·유일성 모두 정상.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "타인의 약 복용은 금지 행동이며 정답 극성·유일성 모두 정상.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.021Z"
+}

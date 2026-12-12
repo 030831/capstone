@@ -1,0 +1,31 @@
+{
+ "key": "971660d2806ab32526d58a1813cb06898dd39398",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-012",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 172,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 65,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009124500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"치약 도포는 금지된 민간요법이며, 정답(0)이 유일한 위험 행동으로 극성과 일치한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "치약 도포는 금지된 민간요법이며, 정답(0)이 유일한 위험 행동으로 극성과 일치한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.031Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "8a0667f8e74d081b89a6d970c04f83926d33c29e",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-105",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00101295,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"낯선 사람 거부 후 안전한 장소로 이동하는 정답이 명확하고 오답 2개는 위험 행동으로 구분 명확.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "낯선 사람 거부 후 안전한 장소로 이동하는 정답이 명확하고 오답 2개는 위험 행동으로 구분 명확.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.458Z"
+}

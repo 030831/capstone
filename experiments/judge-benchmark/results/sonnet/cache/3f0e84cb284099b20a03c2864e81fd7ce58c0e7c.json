@@ -1,0 +1,31 @@
+{
+ "key": "3f0e84cb284099b20a03c2864e81fd7ce58c0e7c",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-022",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 168,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 65,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00090645,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"초록불 후 좌우 확인이 올바른 첫 행동이며 정답이 유일하고 안전 수칙에 부합함.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "초록불 후 좌우 확인이 올바른 첫 행동이며 정답이 유일하고 안전 수칙에 부합함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.451Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "faef320806e384872a9d7efac429d4cb50eb5b80",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-049",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 167,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 71,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009499500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"고개 뒤로 젖히기는 혈액 역류 위험으로 금지된 행동이며 정답이 유일하고 극성도 일치한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "고개 뒤로 젖히기는 혈액 역류 위험으로 금지된 행동이며 정답이 유일하고 극성도 일치한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.447Z"
+}

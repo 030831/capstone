@@ -1,0 +1,31 @@
+{
+ "key": "d9f96560e3c47cd450d57f42240e3f4d40151188",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-115",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 205,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 71,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00100695,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"금속·은박지는 전자레인지 사용 금지, 전용 용기 사용이 올바른 안전 수칙이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "금속·은박지는 전자레인지 사용 금지, 전용 용기 사용이 올바른 안전 수칙이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.038Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "18c8ebb492894987be2db00cfb7992740079723c",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-104",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 175,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 95,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00114195,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"질문이 '하면 안 되는 행동'을 물으며, 정답(과자를 받아 따라가기)은 명백한 위험 행동이고 나머지 보기는 안전 행동으로 구성이 적절하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "질문이 '하면 안 되는 행동'을 물으며, 정답(과자를 받아 따라가기)은 명백한 위험 행동이고 나머지 보기는 안전 행동으로 구성이 적절하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.500Z"
+}

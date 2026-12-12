@@ -1,0 +1,130 @@
+/* SegmentedTabs: 값은 src/ui/tokens.css 를 씁니다. */
+
+.ui-tabs {
+  position: relative;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--surface-subtle);
+  box-shadow: inset 0 0 0 1px var(--line-soft);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.ui-tabs.is-full {
+  display: flex;
+}
+
+.ui-tabs.is-full .ui-tab {
+  flex: 1 1 0;
+  justify-content: center;
+}
+
+.ui-tabs-pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  border-radius: 10px;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-sm), 0 0 0 1px var(--line);
+  pointer-events: none;
+}
+
+.ui-tabs-pill.is-ready {
+  transition:
+    transform var(--duration-slow) var(--ease-out-quart),
+    width var(--duration-slow) var(--ease-out-quart),
+    height var(--duration-slow) var(--ease-out-quart);
+}
+
+.ui-tab {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  min-height: var(--hit-teacher);
+  padding: 6px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: var(--text-small);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    color var(--duration-base) var(--ease-out-quart),
+    background-color var(--duration-fast) var(--ease-out-quart);
+}
+
+.ui-tabs.is-lg .ui-tab {
+  min-height: 52px;
+  padding: 8px 20px;
+  font-size: var(--text-body);
+}
+
+.ui-tab:hover:not(.is-selected) {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.ui-tab:active:not(.is-selected) {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.ui-tab.is-selected {
+  color: var(--ink);
+}
+
+.ui-tab:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.ui-tab-icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+}
+
+.ui-tab.is-selected .ui-tab-icon {
+  color: var(--leaf);
+}
+
+.ui-tab-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ui-tab-hint {
+  color: var(--muted);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-regular);
+}
+
+@media (max-width: 520px) {
+  .ui-tabs {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .ui-tab {
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-tabs-pill.is-ready,
+  .ui-tab {
+    transition: none;
+  }
+}

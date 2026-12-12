@@ -1,0 +1,31 @@
+{
+ "key": "c8c1746f32c05c08070c9424ee708535838e930c",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-057",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 178,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 78,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00101895,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(혼자 참기)은 명백한 위험 행동이며, 나머지 보기는 올바른 응급처치 행동으로 극성과 정답이 일치한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(혼자 참기)은 명백한 위험 행동이며, 나머지 보기는 올바른 응급처치 행동으로 극성과 정답이 일치한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.053Z"
+}

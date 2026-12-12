@@ -1,0 +1,1781 @@
+{
+ "batch": "b2",
+ "seed": 20261210,
+ "packets": 2,
+ "sources": [
+  "T3_SONNET55_GLOBAL",
+  "QWEN_FAIR"
+ ],
+ "totalItems": 237,
+ "skippedStructural": [
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-HAZARD_DETECT",
+   "attemptNo": 3,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+   "attemptNo": 3,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-HAZARD_DETECT",
+   "attemptNo": 3,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-STEP_ORDER",
+   "attemptNo": 3,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "STRUCTURAL"
+  }
+ ],
+ "key": {
+  "REF-B2-0001": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0002": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0003": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0004": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0005": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B2-0006": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0007": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0008": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0009": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0010": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0011": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B2-0012": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0013": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0014": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0015": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0016": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0017": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0018": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0019": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0020": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0021": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0022": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0023": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0024": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0025": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0026": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0027": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0028": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0029": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0030": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0031": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0032": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0033": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0034": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0035": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0036": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0037": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0038": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0039": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0040": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0041": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0042": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0043": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0044": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0045": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0046": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0047": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0048": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0049": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0050": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0051": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0052": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0053": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0054": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0055": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0056": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0057": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0058": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-MISCONCEPTION",
+   "attemptNo": 3,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B2-0059": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0060": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0061": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0062": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0063": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0064": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0065": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0066": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0067": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0068": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0069": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0070": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0071": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0072": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0073": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0074": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0075": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0076": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0077": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B2-0078": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0079": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0080": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0081": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0082": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0083": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0084": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0085": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0086": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0087": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0088": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0089": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B2-0090": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0091": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0092": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0093": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0094": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0095": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0096": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0097": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0098": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0099": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0100": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0101": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0102": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0103": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0104": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0105": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0106": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0107": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0108": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0109": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0110": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B2-0111": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0112": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0113": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0114": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0115": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B2-0116": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0117": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0118": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0119": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B2-0120": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0121": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0122": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0123": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0124": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0125": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0126": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0127": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0128": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0129": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0130": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0131": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0132": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0133": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0134": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0135": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0136": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0137": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0138": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0139": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0140": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0141": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0142": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0143": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0144": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0145": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0146": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0147": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0148": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0149": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0150": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0151": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0152": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0153": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0154": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0155": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0156": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0157": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0158": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0159": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0160": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0161": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0162": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0163": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0164": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0165": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0166": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0167": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0168": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0169": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0170": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B2-0171": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0172": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0173": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0174": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0175": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0176": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0177": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0178": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0179": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0180": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0181": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0182": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0183": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0184": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0185": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0186": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0187": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0188": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0189": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0190": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0191": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0192": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0193": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0194": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B2-0195": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0196": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0197": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0198": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0199": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0200": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0201": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0202": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0203": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0204": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0205": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0206": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0207": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0208": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0209": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0210": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0211": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0212": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0213": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0214": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0215": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0216": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0217": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0218": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0219": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0220": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B2-0221": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0222": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0223": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0224": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0225": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0226": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0227": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0228": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0229": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0230": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0231": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B2-0232": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0233": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0234": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0235": {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0236": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B2-0237": {
+   "sourceId": "QWEN_FAIR",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "fc49161429226bd9e299c23e2ba5cdfce6db6a85",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-027",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 470,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 75,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014442,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(2번)은 안전 행동이고, 위험 행동인 1번(이어폰 큰 소리)이 정답이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(2번)은 안전 행동이고, 위험 행동인 1번(이어폰 큰 소리)이 정답이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.454Z"
+}

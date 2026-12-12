@@ -1,0 +1,7 @@
+﻿method,setting_chosen_on_A,A_acc_pct,B_n,B_acc_pct,B_base_error_pct,B_wrong_n,B_recall_pct,B_right_n,B_false_reject_pct,B_passed,B_residual_error_pct,B_gens_per_pass,B_missing_pred
+cc,T200_a0.001,17.9,137,24.1,26.3,36,94.4,101,72.3,30,6.7,4.57,0
+florence2-large,grounding,36.4,137,31.4,26.3,36,86.1,101,62.4,43,11.6,3.19,0
+gdino-base,b0.4_t0.2,70.7,137,66.4,26.3,36,97.2,101,27.7,74,1.4,1.85,0
+owlv2-base,t0.35,63.6,137,65.0,26.3,36,97.2,101,36.6,65,1.5,2.11,0
+owlv2-large,t0.35,64.3,137,65.0,26.3,36,91.7,101,35.6,68,4.4,2.01,0
+vlm-qwen3vl8b,q1,85.0,137,84.7,26.3,36,91.7,101,7.9,96,3.1,1.43,0

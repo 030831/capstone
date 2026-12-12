@@ -1,0 +1,31 @@
+{
+ "key": "469fd8268ad480e8c509f7ba2d4d759bb43c4f43",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-092",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 481,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 93,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015957,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[2] '얼어붙은 경사로에서 미끄럼을 탄다'도 공식 근거의 위험·금지 행동에 해당하므로 정답이 2개 이상 존재한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[2] '얼어붙은 경사로에서 미끄럼을 탄다'도 공식 근거의 위험·금지 행동에 해당하므로 정답이 2개 이상 존재한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.450Z"
+}

@@ -3,16 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f7f2" />
+    <meta name="theme-color" content="#fafaf7" />
     <meta
       name="description"
-      content="늘봄: 특수학급 교사가 학습목표와 활동 목적을 정하고 제시·응답·지원 방식을 조합해 학생별 활동자료를 설계하는 도구의 프로토타입 (가상 사례)."
+      content="늘봄: 특수학급 학생이 풀 생활·안전 문항을 공식 근거에서 만들고, 코드 규칙과 다른 AI로 두 번 검증한 뒤 교사가 승인해 태블릿으로 내보내는 수업 도구입니다. 교사 콘솔과 학생 태블릿 입장, 검증 체험, 실측 리포트를 한곳에서 봅니다."
     />
-    <title>늘봄 — 같은 목표, 서로 다른 자료</title>
+    <title>늘봄 | 특수학급 AI 문항 검증·출제 수업 도구</title>
     <link rel="icon" type="image/svg+xml" href="./sprout.svg" />
+    <!-- 글꼴을 먼저 받아 두어 글자 모양이 바뀌며 화면이 움직이지 않게 합니다 -->
+    <link rel="preload" href="./fonts/NanumSquareNeo-bRg.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/NanumSquareNeo-cBd.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/NanumSquareNeo-dEb.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      /* 글꼴: 교사 앱과 같은 나눔스퀘어 네오(400·700·800). 라이선스: public/fonts/ */
+      @font-face {
+        font-family: 'NanumSquareNeo';
+        src: url('./fonts/NanumSquareNeo-bRg.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'NanumSquareNeo';
+        src: url('./fonts/NanumSquareNeo-cBd.woff2') format('woff2');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'NanumSquareNeo';
+        src: url('./fonts/NanumSquareNeo-dEb.woff2') format('woff2');
+        font-weight: 800;
+        font-style: normal;
+        font-display: swap;
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/portal/main.jsx"></script>
   </body>
 </html>

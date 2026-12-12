@@ -1,0 +1,31 @@
+{
+ "key": "d7e7d3184c45a50b408237f408bb28b27d2dc7af",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-041",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 439,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 107,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016377,
+ "text": "{\"status\":\"UNCERTAIN\",\"reasonCode\":\"AMBIGUOUS_STEM\",\"detail\":\"'가장 먼저 해야 할 일'이라는 질문에 보기 0(옮기지 않기)과 보기 2(즉시 물로 씻기) 모두 공식 근거의 안전 행동으로 정답 후보가 중복된다.\"}",
+ "verdict": {
+  "status": "UNCERTAIN",
+  "reasonCode": "AMBIGUOUS_STEM",
+  "detail": "'가장 먼저 해야 할 일'이라는 질문에 보기 0(옮기지 않기)과 보기 2(즉시 물로 씻기) 모두 공식 근거의 안전 행동으로 정답 후보가 중복된다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.484Z"
+}

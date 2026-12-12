@@ -1,0 +1,31 @@
+{
+ "key": "73e558f424a130c8df5e0f7bbb10c380f96809cf",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-015",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 433,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 97,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015537,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 공식 근거의 핵심 처치(흐르는 물 15분 이상)와 정확히 일치하며, 나머지 보기는 모두 금지 행동으로 오답 구성이 적절합니다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 공식 근거의 핵심 처치(흐르는 물 15분 이상)와 정확히 일치하며, 나머지 보기는 모두 금지 행동으로 오답 구성이 적절합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.422Z"
+}

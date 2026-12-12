@@ -1,0 +1,227 @@
+{
+ "1": {
+  "arm": "B",
+  "fact": "SAFE-WATER-01",
+  "correct": "B"
+ },
+ "2": {
+  "arm": "C",
+  "fact": "SAFE-TRAFFIC-01",
+  "correct": "C"
+ },
+ "3": {
+  "arm": "A",
+  "fact": "SAFE-BURN-01",
+  "correct": "A"
+ },
+ "4": {
+  "arm": "B",
+  "fact": "SAFE-GAS-01",
+  "correct": "A"
+ },
+ "5": {
+  "arm": "A",
+  "fact": "SAFE-MED-01",
+  "correct": "B"
+ },
+ "6": {
+  "arm": "C",
+  "fact": "SAFE-COLD-01",
+  "correct": "B"
+ },
+ "7": {
+  "arm": "A",
+  "fact": "SAFE-KITCHEN-02",
+  "correct": "A"
+ },
+ "8": {
+  "arm": "B",
+  "fact": "SAFE-CHEM-01",
+  "correct": "B"
+ },
+ "9": {
+  "arm": "C",
+  "fact": "SAFE-MED-01",
+  "correct": "B"
+ },
+ "10": {
+  "arm": "A",
+  "fact": "SAFE-ELEC-01",
+  "correct": "A"
+ },
+ "11": {
+  "arm": "B",
+  "fact": "SAFE-FIRE-01",
+  "correct": "A"
+ },
+ "12": {
+  "arm": "B",
+  "fact": "SAFE-TRAFFIC-01",
+  "correct": "C"
+ },
+ "13": {
+  "arm": "C",
+  "fact": "SAFE-ELEC-01",
+  "correct": "A"
+ },
+ "14": {
+  "arm": "B",
+  "fact": "SAFE-FLOOD-02",
+  "correct": "C"
+ },
+ "15": {
+  "arm": "C",
+  "fact": "SAFE-WATER-01",
+  "correct": "B"
+ },
+ "16": {
+  "arm": "B",
+  "fact": "SAFE-ELEC-01",
+  "correct": "A"
+ },
+ "17": {
+  "arm": "A",
+  "fact": "SAFE-CHEM-01",
+  "correct": "B"
+ },
+ "18": {
+  "arm": "A",
+  "fact": "SAFE-QUAKE-01",
+  "correct": "B"
+ },
+ "19": {
+  "arm": "C",
+  "fact": "SAFE-KITCHEN-02",
+  "correct": "A"
+ },
+ "20": {
+  "arm": "C",
+  "fact": "SAFE-CHEM-01",
+  "correct": "B"
+ },
+ "21": {
+  "arm": "B",
+  "fact": "SAFE-KITCHEN-02",
+  "correct": "A"
+ },
+ "22": {
+  "arm": "C",
+  "fact": "SAFE-CHOKE-01",
+  "correct": "C"
+ },
+ "23": {
+  "arm": "C",
+  "fact": "SAFE-FIRE-01",
+  "correct": "A"
+ },
+ "24": {
+  "arm": "A",
+  "fact": "SAFE-GAS-01",
+  "correct": "A"
+ },
+ "25": {
+  "arm": "C",
+  "fact": "SAFE-STRANGER-01",
+  "correct": "B"
+ },
+ "26": {
+  "arm": "B",
+  "fact": "SAFE-ELEV-01",
+  "correct": "B"
+ },
+ "27": {
+  "arm": "B",
+  "fact": "SAFE-MED-01",
+  "correct": "B"
+ },
+ "28": {
+  "arm": "B",
+  "fact": "SAFE-QUAKE-01",
+  "correct": "B"
+ },
+ "29": {
+  "arm": "A",
+  "fact": "SAFE-TRAFFIC-01",
+  "correct": "C"
+ },
+ "30": {
+  "arm": "B",
+  "fact": "SAFE-BURN-01",
+  "correct": "A"
+ },
+ "31": {
+  "arm": "B",
+  "fact": "SAFE-COLD-01",
+  "correct": "B"
+ },
+ "32": {
+  "arm": "A",
+  "fact": "SAFE-ELEV-01",
+  "correct": "B"
+ },
+ "33": {
+  "arm": "A",
+  "fact": "SAFE-STRANGER-01",
+  "correct": "B"
+ },
+ "34": {
+  "arm": "C",
+  "fact": "SAFE-ELEV-01",
+  "correct": "B"
+ },
+ "35": {
+  "arm": "B",
+  "fact": "SAFE-STRANGER-01",
+  "correct": "B"
+ },
+ "36": {
+  "arm": "A",
+  "fact": "SAFE-CHOKE-01",
+  "correct": "C"
+ },
+ "37": {
+  "arm": "B",
+  "fact": "SAFE-CHOKE-01",
+  "correct": "C"
+ },
+ "38": {
+  "arm": "C",
+  "fact": "SAFE-FLOOD-02",
+  "correct": "C"
+ },
+ "39": {
+  "arm": "C",
+  "fact": "SAFE-GAS-01",
+  "correct": "A"
+ },
+ "40": {
+  "arm": "A",
+  "fact": "SAFE-FIRE-01",
+  "correct": "A"
+ },
+ "41": {
+  "arm": "C",
+  "fact": "SAFE-BURN-01",
+  "correct": "A"
+ },
+ "42": {
+  "arm": "A",
+  "fact": "SAFE-COLD-01",
+  "correct": "B"
+ },
+ "43": {
+  "arm": "A",
+  "fact": "SAFE-FLOOD-02",
+  "correct": "C"
+ },
+ "44": {
+  "arm": "C",
+  "fact": "SAFE-QUAKE-01",
+  "correct": "B"
+ },
+ "45": {
+  "arm": "A",
+  "fact": "SAFE-WATER-01",
+  "correct": "B"
+ }
+}

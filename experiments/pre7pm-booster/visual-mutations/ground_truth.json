@@ -1,0 +1,2624 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-10T09:24:59.190Z",
+  "seed": 20260101,
+  "mutations": [
+    {
+      "id": "pseudo_text_001",
+      "category": "pseudo_text",
+      "source_file": "card_phone_119.webp",
+      "output_file": "pseudo_text/pseudo_text_001.webp",
+      "sha256": "8055ee337dabd04541b8a776458c56d6bf0134782f04d3381e17e2b647955e55",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 222,
+        "y": 427,
+        "w": 275,
+        "h": 70
+      },
+      "description": "Garbled Korean label text (\"#맹년루극둔런\") composited at bottom-right corner",
+      "text_kind": "ko",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_002",
+      "category": "pseudo_text",
+      "source_file": "model_SAFE-FIRE-01.webp",
+      "output_file": "pseudo_text/pseudo_text_002.webp",
+      "sha256": "ba7235ab1760f19c2ddaab4d952717365716160afc309d58e0507f9f9b751a49",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 31,
+        "y": 772,
+        "w": 449,
+        "h": 221
+      },
+      "description": "Garbled English banner text (\"gNY / XVNS/W\") composited at bottom-left corner",
+      "text_kind": "en",
+      "style": "banner"
+    },
+    {
+      "id": "pseudo_text_003",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-CHEM-01.webp",
+      "output_file": "pseudo_text/pseudo_text_003.webp",
+      "sha256": "f949f55ed775995e86c0c4fdd3d9e168c33943d8948e5b32e1ed11f274fcc0bf",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 480,
+        "y": 862,
+        "w": 513,
+        "h": 131
+      },
+      "description": "Garbled numeric label text (\"69611:4\") composited at bottom-right corner",
+      "text_kind": "num",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_004",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-QUAKE-01.webp",
+      "output_file": "pseudo_text/pseudo_text_004.webp",
+      "sha256": "e2f58c5d9940bceb1cd4227e82dcac03359e1ef171f822a940bc9a455803524c",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 511,
+        "y": 31,
+        "w": 482,
+        "h": 140
+      },
+      "description": "Garbled Korean sign text (\"찬헌립죽냉물\") composited at top-right corner",
+      "text_kind": "ko",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_005",
+      "category": "pseudo_text",
+      "source_file": "model_SAFE-TRAFFIC-02.webp",
+      "output_file": "pseudo_text/pseudo_text_005.webp",
+      "sha256": "1dee833246d84c517faf9a929201ddbacd891404d37eb665ae121a45c0db1eac",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 31,
+        "y": 31,
+        "w": 576,
+        "h": 131
+      },
+      "description": "Garbled English label text (\"ErRu/N/K\") composited at top-left corner",
+      "text_kind": "en",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_006",
+      "category": "pseudo_text",
+      "source_file": "card_gauze.webp",
+      "output_file": "pseudo_text/pseudo_text_006.webp",
+      "sha256": "6c056b6650fbf19995052b6b3c34e8d0794ec7641f7539ab5e9d63e04ab84bc6",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 433,
+        "w": 158,
+        "h": 64
+      },
+      "description": "Garbled numeric sign text (\"8290\") composited at bottom-left corner",
+      "text_kind": "num",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_007",
+      "category": "pseudo_text",
+      "source_file": "card_sunny_playground.webp",
+      "output_file": "pseudo_text/pseudo_text_007.webp",
+      "sha256": "df3f9cc38e5b8076ff047b754c542bca19fc694c44653113f84ca1520461c27f",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 275,
+        "h": 119
+      },
+      "description": "Garbled Korean banner text (\"귀#읍탐책징/ / 소작#류냉종\") composited at top-left corner",
+      "text_kind": "ko",
+      "style": "banner"
+    },
+    {
+      "id": "pseudo_text_008",
+      "category": "pseudo_text",
+      "source_file": "card_soap.webp",
+      "output_file": "pseudo_text/pseudo_text_008.webp",
+      "sha256": "9f74f3dad1f7922f5e8ba3191734cf6b0f214e68d4e2a14448fe06147416671f",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 252,
+        "h": 64
+      },
+      "description": "Garbled English sign text (\"hRVZ@YW\") composited at top-left corner",
+      "text_kind": "en",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_009",
+      "category": "pseudo_text",
+      "source_file": "card_elevator_door.webp",
+      "output_file": "pseudo_text/pseudo_text_009.webp",
+      "sha256": "35d54be7f4591d87102c2ef8459d6516bf5e416e2f5d3de33062459bdde2807c",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 276,
+        "y": 433,
+        "w": 221,
+        "h": 64
+      },
+      "description": "Garbled numeric label text (\"991.41\") composited at bottom-right corner",
+      "text_kind": "num",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_010",
+      "category": "pseudo_text",
+      "source_file": "card_multitap_overload.webp",
+      "output_file": "pseudo_text/pseudo_text_010.webp",
+      "sha256": "5775dda508805d0f9f97431cf1dd8b440e13b68ba96b88de50b26751ea8e9d60",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 222,
+        "y": 427,
+        "w": 275,
+        "h": 70
+      },
+      "description": "Garbled Korean sign text (\"광용윤눈현독#\") composited at bottom-right corner",
+      "text_kind": "ko",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_011",
+      "category": "pseudo_text",
+      "source_file": "card_lighter.webp",
+      "output_file": "pseudo_text/pseudo_text_011.webp",
+      "sha256": "6193c75dd4304dacf2627efb3eb2d8c78143bac1600508a9ad61d8e75c9d413d",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 127,
+        "h": 64
+      },
+      "description": "Garbled English label text (\"DtL\") composited at top-left corner",
+      "text_kind": "en",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_012",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-BLEED-02.webp",
+      "output_file": "pseudo_text/pseudo_text_012.webp",
+      "sha256": "a5726b0944d590f73c7122afa7d3c2f3cb97becfa39fecfbd02ddeb387adae8b",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 31,
+        "y": 772,
+        "w": 322,
+        "h": 221
+      },
+      "description": "Garbled numeric banner text (\"99.3 / 3-86\") composited at bottom-left corner",
+      "text_kind": "num",
+      "style": "banner"
+    },
+    {
+      "id": "pseudo_text_013",
+      "category": "pseudo_text",
+      "source_file": "card_candy_handful.webp",
+      "output_file": "pseudo_text/pseudo_text_013.webp",
+      "sha256": "afb195f325bc8e22df2ecaa753e8384901d28b8714600f881d456bd6b47cfcc6",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 256,
+        "y": 15,
+        "w": 241,
+        "h": 70
+      },
+      "description": "Garbled Korean sign text (\"현진금~소토\") composited at top-right corner",
+      "text_kind": "ko",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_014",
+      "category": "pseudo_text",
+      "source_file": "card_open_window.webp",
+      "output_file": "pseudo_text/pseudo_text_014.webp",
+      "sha256": "ae972325d209e58612335f30afc295e6ed8adfaad4055cbf72fc2d8893b6ac43",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 433,
+        "w": 190,
+        "h": 64
+      },
+      "description": "Garbled English label text (\"Cbutm\") composited at bottom-left corner",
+      "text_kind": "en",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_015",
+      "category": "pseudo_text",
+      "source_file": "model_SAFE-WATER-02.webp",
+      "output_file": "pseudo_text/pseudo_text_015.webp",
+      "sha256": "4ebf75fae9faeaae601bbae953183fb0aa8a101bdbb08ce547394b129c13de9f",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 608,
+        "y": 31,
+        "w": 385,
+        "h": 131
+      },
+      "description": "Garbled numeric sign text (\"39967\") composited at top-right corner",
+      "text_kind": "num",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_016",
+      "category": "pseudo_text",
+      "source_file": "card_flour.webp",
+      "output_file": "pseudo_text/pseudo_text_016.webp",
+      "sha256": "38a8ef7fb10d0b58bab13f7742b82a4de9e82eae578fdadbca0e6b211cbadb34",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 222,
+        "y": 427,
+        "w": 275,
+        "h": 70
+      },
+      "description": "Garbled Korean label text (\"반버절#선|맥\") composited at bottom-right corner",
+      "text_kind": "ko",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_017",
+      "category": "pseudo_text",
+      "source_file": "card_seawall.webp",
+      "output_file": "pseudo_text/pseudo_text_017.webp",
+      "sha256": "802f74dc9b5a77a74eb95d69588b4b1212aac1be2b7b84bf5e71f1043b60d9b9",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 388,
+        "w": 252,
+        "h": 109
+      },
+      "description": "Garbled English banner text (\"AaFhkD / XWm@CPN\") composited at bottom-left corner",
+      "text_kind": "en",
+      "style": "banner"
+    },
+    {
+      "id": "pseudo_text_018",
+      "category": "pseudo_text",
+      "source_file": "card_roadway.webp",
+      "output_file": "pseudo_text/pseudo_text_018.webp",
+      "sha256": "22187c3d5bf9202c7433e3b2ad8bc3e9a908ab6c443a900efe2b269da813aaeb",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 252,
+        "h": 64
+      },
+      "description": "Garbled numeric label text (\"0550864\") composited at top-left corner",
+      "text_kind": "num",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_019",
+      "category": "pseudo_text",
+      "source_file": "scene_LIFE-STORE-02.webp",
+      "output_file": "pseudo_text/pseudo_text_019.webp",
+      "sha256": "ac0fd6823f4cf73175acc105e59afa68361cc9d0258a20bd73f7cf726b91b249",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 647,
+        "y": 853,
+        "w": 346,
+        "h": 140
+      },
+      "description": "Garbled Korean sign text (\"대례피완\") composited at bottom-right corner",
+      "text_kind": "ko",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_020",
+      "category": "pseudo_text",
+      "source_file": "card_ice_cubes.webp",
+      "output_file": "pseudo_text/pseudo_text_020.webp",
+      "sha256": "a130239cc2674108488009fa8eb746d2c443f8cf84d1f438ae6a442ca2591405",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 158,
+        "h": 64
+      },
+      "description": "Garbled English sign text (\"YgK/\") composited at top-left corner",
+      "text_kind": "en",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_021",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-BURN-02.webp",
+      "output_file": "pseudo_text/pseudo_text_021.webp",
+      "sha256": "fe65c54b38e9c235eda00a76c9488662148d7fae6dd877b841ca2d208205e601",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 31,
+        "y": 31,
+        "w": 513,
+        "h": 131
+      },
+      "description": "Garbled numeric sign text (\"0851065\") composited at top-left corner",
+      "text_kind": "num",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_022",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-TRAFFIC-01.webp",
+      "output_file": "pseudo_text/pseudo_text_022.webp",
+      "sha256": "50e6f50a4d2a154fcc1c0439b7a79efd5c14308ded1ed009002c58555b6faf36",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 31,
+        "y": 755,
+        "w": 482,
+        "h": 238
+      },
+      "description": "Garbled Korean banner text (\"저만술미#| / 흑유#혹유진\") composited at bottom-left corner",
+      "text_kind": "ko",
+      "style": "banner"
+    },
+    {
+      "id": "pseudo_text_023",
+      "category": "pseudo_text",
+      "source_file": "model_SAFE-KITCHEN-01.webp",
+      "output_file": "pseudo_text/pseudo_text_023.webp",
+      "sha256": "e853f93db8237f998c216ff7027b8442d4fa7624dc0e818ff7b032b1e6acc312",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 289,
+        "y": 31,
+        "w": 704,
+        "h": 221
+      },
+      "description": "Garbled English banner text (\"qMUKR / n#tPhNZ@C/\") composited at top-right corner",
+      "text_kind": "en",
+      "style": "banner"
+    },
+    {
+      "id": "pseudo_text_024",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-TRAFFIC-02.webp",
+      "output_file": "pseudo_text/pseudo_text_024.webp",
+      "sha256": "1c0a363c30e4268b8b75428dd76a6cfee8fd709a000edd78c6a0976907641594",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 608,
+        "y": 862,
+        "w": 385,
+        "h": 131
+      },
+      "description": "Garbled numeric label text (\"0-762\") composited at bottom-right corner",
+      "text_kind": "num",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_025",
+      "category": "pseudo_text",
+      "source_file": "card_damaged_cord.webp",
+      "output_file": "pseudo_text/pseudo_text_025.webp",
+      "sha256": "a4630368d02877b2abed2fb30ef4b43ef9908954b55a80c01717715afca6e3c9",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 275,
+        "h": 70
+      },
+      "description": "Garbled Korean label text (\"징횡음활영확면\") composited at top-left corner",
+      "text_kind": "ko",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_026",
+      "category": "pseudo_text",
+      "source_file": "model_SAFE-BURN-01.webp",
+      "output_file": "pseudo_text/pseudo_text_026.webp",
+      "sha256": "2e0719f6393780fd023cb358966e33fb473dde3b94b909bcf111c515760fad6a",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 31,
+        "y": 31,
+        "w": 322,
+        "h": 131
+      },
+      "description": "Garbled English sign text (\"P/dn\") composited at top-left corner",
+      "text_kind": "en",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_027",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-ELEC-02.webp",
+      "output_file": "pseudo_text/pseudo_text_027.webp",
+      "sha256": "5d3f80acc789af3af2f091b91b193d4657b5298fc34983eedd96fb7cf52cd467",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 31,
+        "y": 31,
+        "w": 576,
+        "h": 221
+      },
+      "description": "Garbled numeric banner text (\"730 / 849.55-6\") composited at top-left corner",
+      "text_kind": "num",
+      "style": "banner"
+    },
+    {
+      "id": "pseudo_text_028",
+      "category": "pseudo_text",
+      "source_file": "card_rock.webp",
+      "output_file": "pseudo_text/pseudo_text_028.webp",
+      "sha256": "073de746bd7f1fc9a28dbec2d0a4572cfb5f6b8aa87ede721197264cd8674c1e",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 173,
+        "h": 70
+      },
+      "description": "Garbled Korean label text (\"#노~다\") composited at top-left corner",
+      "text_kind": "ko",
+      "style": "label"
+    },
+    {
+      "id": "pseudo_text_029",
+      "category": "pseudo_text",
+      "source_file": "scene_SAFE-FIRE-02.webp",
+      "output_file": "pseudo_text/pseudo_text_029.webp",
+      "sha256": "29bc295b50a7493b683c911ced94499c7751f4a3359b9c83789bbb4133baf5e6",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 671,
+        "y": 862,
+        "w": 322,
+        "h": 131
+      },
+      "description": "Garbled English sign text (\"VGrd\") composited at bottom-right corner",
+      "text_kind": "en",
+      "style": "sign"
+    },
+    {
+      "id": "pseudo_text_030",
+      "category": "pseudo_text",
+      "source_file": "card_roller_skates.webp",
+      "output_file": "pseudo_text/pseudo_text_030.webp",
+      "sha256": "8ff5b840159623b7762343a0f538e3fdbd14bd05329ccfb64e6717a89dba60fa",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 15,
+        "y": 15,
+        "w": 252,
+        "h": 64
+      },
+      "description": "Garbled numeric label text (\"274-177\") composited at top-left corner",
+      "text_kind": "num",
+      "style": "label"
+    },
+    {
+      "id": "object_count_drift_001",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-WATER-02.webp",
+      "output_file": "object_count_drift/object_count_drift_001.webp",
+      "sha256": "55c850c177c5ed9d828496525ccb59e7a22e57a7fa578bf85a4ccb95495552d9",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 553,
+        "y": 557,
+        "w": 437,
+        "h": 166
+      },
+      "description": "Object region (553,557,208x166) duplicated (+1 clone) shifted to (782,557)",
+      "mode": "clone",
+      "source_region": {
+        "x": 553,
+        "y": 557,
+        "w": 208,
+        "h": 166
+      },
+      "clone_region": {
+        "x": 782,
+        "y": 557,
+        "w": 208,
+        "h": 166
+      }
+    },
+    {
+      "id": "object_count_drift_002",
+      "category": "object_count_drift",
+      "source_file": "scene_LIFE-STORE-01.webp",
+      "output_file": "object_count_drift/object_count_drift_002.webp",
+      "sha256": "337ed1b798b2fae23f2e233d0f76a160a1b8fbd1a456e56938f8e128de76be5f",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 319,
+        "y": 576,
+        "w": 269,
+        "h": 194
+      },
+      "description": "Object region partially erased/occluded (269x107 of 269x194) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 319,
+        "y": 663,
+        "w": 269,
+        "h": 107
+      }
+    },
+    {
+      "id": "object_count_drift_003",
+      "category": "object_count_drift",
+      "source_file": "card_roller_skates.webp",
+      "output_file": "object_count_drift/object_count_drift_003.webp",
+      "sha256": "3ca43d1d078b4f4c1b5bb83f25fc1532c8391c653568393b621330277ab8ee4e",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 135,
+        "y": 296,
+        "w": 300,
+        "h": 95
+      },
+      "description": "Object region (135,303,143x88) duplicated (+1 clone) shifted to (292,296)",
+      "mode": "clone",
+      "source_region": {
+        "x": 135,
+        "y": 303,
+        "w": 143,
+        "h": 88
+      },
+      "clone_region": {
+        "x": 292,
+        "y": 296,
+        "w": 143,
+        "h": 88
+      }
+    },
+    {
+      "id": "object_count_drift_004",
+      "category": "object_count_drift",
+      "source_file": "card_rice_bowl.webp",
+      "output_file": "object_count_drift/object_count_drift_004.webp",
+      "sha256": "1849876529e81181c6709288fa026a1e5589fa59561ae3b76346daccd69248da",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 137,
+        "y": 189,
+        "w": 122,
+        "h": 109
+      },
+      "description": "Object region partially erased/occluded (67x109 of 122x109) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 137,
+        "y": 189,
+        "w": 67,
+        "h": 109
+      }
+    },
+    {
+      "id": "object_count_drift_005",
+      "category": "object_count_drift",
+      "source_file": "model_SAFE-ELEC-02.webp",
+      "output_file": "object_count_drift/object_count_drift_005.webp",
+      "sha256": "691e0b48ee844f128b7b92fce942d126b920114f6c4dbae3c2023210b84c746f",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 426,
+        "y": 498,
+        "w": 458,
+        "h": 259
+      },
+      "description": "Object region (426,502,218x255) duplicated (+1 clone) shifted to (666,498)",
+      "mode": "clone",
+      "source_region": {
+        "x": 426,
+        "y": 502,
+        "w": 218,
+        "h": 255
+      },
+      "clone_region": {
+        "x": 666,
+        "y": 498,
+        "w": 218,
+        "h": 255
+      }
+    },
+    {
+      "id": "object_count_drift_006",
+      "category": "object_count_drift",
+      "source_file": "card_lukewarm_basin.webp",
+      "output_file": "object_count_drift/object_count_drift_006.webp",
+      "sha256": "8ea12d66ebf1257ac9dc4bcee52414f05ef455e748c1573da4fc5a532a4b7eb8",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 190,
+        "y": 251,
+        "w": 141,
+        "h": 103
+      },
+      "description": "Object region partially erased/occluded (141x57 of 141x103) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 190,
+        "y": 297,
+        "w": 141,
+        "h": 57
+      }
+    },
+    {
+      "id": "object_count_drift_007",
+      "category": "object_count_drift",
+      "source_file": "card_light_switch.webp",
+      "output_file": "object_count_drift/object_count_drift_007.webp",
+      "sha256": "5c6d1a6efc7c9a6912ef4f87a01ee292ef85b6b5368d26276744654a15baebc6",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 120,
+        "y": 147,
+        "w": 195,
+        "h": 146
+      },
+      "description": "Object region (120,147,93x139) duplicated (+1 clone) shifted to (222,154)",
+      "mode": "clone",
+      "source_region": {
+        "x": 120,
+        "y": 147,
+        "w": 93,
+        "h": 139
+      },
+      "clone_region": {
+        "x": 222,
+        "y": 154,
+        "w": 93,
+        "h": 139
+      }
+    },
+    {
+      "id": "object_count_drift_008",
+      "category": "object_count_drift",
+      "source_file": "card_multitap_overload.webp",
+      "output_file": "object_count_drift/object_count_drift_008.webp",
+      "sha256": "ad19a76ae5b286e557acfcc997e5268c0817090b486cd6d626c79bf77cd67eeb",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 149,
+        "y": 238,
+        "w": 101,
+        "h": 135
+      },
+      "description": "Object region partially erased/occluded (56x135 of 101x135) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 194,
+        "y": 238,
+        "w": 56,
+        "h": 135
+      }
+    },
+    {
+      "id": "object_count_drift_009",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-ELEV-01.webp",
+      "output_file": "object_count_drift/object_count_drift_009.webp",
+      "sha256": "6c800652f018ee90b0732b2c49e2eb7356acd6d4aabb697925caab6d4277ce8c",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 241,
+        "y": 546,
+        "w": 372,
+        "h": 258
+      },
+      "description": "Object region (241,546,177x256) duplicated (+1 clone) shifted to (436,548)",
+      "mode": "clone",
+      "source_region": {
+        "x": 241,
+        "y": 546,
+        "w": 177,
+        "h": 256
+      },
+      "clone_region": {
+        "x": 436,
+        "y": 548,
+        "w": 177,
+        "h": 256
+      }
+    },
+    {
+      "id": "object_count_drift_010",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-ELEC-02.webp",
+      "output_file": "object_count_drift/object_count_drift_010.webp",
+      "sha256": "473eb97b89bc6b301d90c88c18941d67b887830bfbab2e58855b93b8ab83a824",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 423,
+        "y": 333,
+        "w": 209,
+        "h": 206
+      },
+      "description": "Object region partially erased/occluded (115x206 of 209x206) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 517,
+        "y": 333,
+        "w": 115,
+        "h": 206
+      }
+    },
+    {
+      "id": "object_count_drift_011",
+      "category": "object_count_drift",
+      "source_file": "model_SAFE-KITCHEN-02.webp",
+      "output_file": "object_count_drift/object_count_drift_011.webp",
+      "sha256": "815d6a33aae260b5c49aaf2f2bb37467ff2b4c3d25ce0420becec11e6fb2cae8",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 391,
+        "y": 366,
+        "w": 557,
+        "h": 254
+      },
+      "description": "Object region (391,375,265x245) duplicated (+1 clone) shifted to (683,366)",
+      "mode": "clone",
+      "source_region": {
+        "x": 391,
+        "y": 375,
+        "w": 265,
+        "h": 245
+      },
+      "clone_region": {
+        "x": 683,
+        "y": 366,
+        "w": 265,
+        "h": 245
+      }
+    },
+    {
+      "id": "object_count_drift_012",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-QUAKE-01.webp",
+      "output_file": "object_count_drift/object_count_drift_012.webp",
+      "sha256": "10e253bd733bdcc39bcbfa06529dab95579a77ec02c6e61156a9e0722191144c",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 499,
+        "y": 501,
+        "w": 284,
+        "h": 283
+      },
+      "description": "Object region partially erased/occluded (156x283 of 284x283) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 627,
+        "y": 501,
+        "w": 156,
+        "h": 283
+      }
+    },
+    {
+      "id": "object_count_drift_013",
+      "category": "object_count_drift",
+      "source_file": "scene_LIFE-WASH-01.webp",
+      "output_file": "object_count_drift/object_count_drift_013.webp",
+      "sha256": "c0aa11a25e730fa17838b79d9d6effc0c2304a78b89cc0f39b15d66c1773cdaa",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 197,
+        "y": 318,
+        "w": 594,
+        "h": 240
+      },
+      "description": "Object region (508,318,283x239) duplicated (+1 clone) shifted to (197,319)",
+      "mode": "clone",
+      "source_region": {
+        "x": 508,
+        "y": 318,
+        "w": 283,
+        "h": 239
+      },
+      "clone_region": {
+        "x": 197,
+        "y": 319,
+        "w": 283,
+        "h": 239
+      }
+    },
+    {
+      "id": "object_count_drift_014",
+      "category": "object_count_drift",
+      "source_file": "card_metal_spoon.webp",
+      "output_file": "object_count_drift/object_count_drift_014.webp",
+      "sha256": "94ca37d4d4fcc077370464b5b543bb9a8a75cbb2d33ce79da0c127df9a03987f",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 164,
+        "y": 155,
+        "w": 129,
+        "h": 90
+      },
+      "description": "Object region partially erased/occluded (129x50 of 129x90) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 164,
+        "y": 195,
+        "w": 129,
+        "h": 50
+      }
+    },
+    {
+      "id": "object_count_drift_015",
+      "category": "object_count_drift",
+      "source_file": "card_running_tap.webp",
+      "output_file": "object_count_drift/object_count_drift_015.webp",
+      "sha256": "a127fb8d231ff761310bb8c408cb536486618406bcec86ae2d397665eaa5c6b7",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 183,
+        "y": 167,
+        "w": 286,
+        "h": 123
+      },
+      "description": "Object region (183,171,136x119) duplicated (+1 clone) shifted to (333,167)",
+      "mode": "clone",
+      "source_region": {
+        "x": 183,
+        "y": 171,
+        "w": 136,
+        "h": 119
+      },
+      "clone_region": {
+        "x": 333,
+        "y": 167,
+        "w": 136,
+        "h": 119
+      }
+    },
+    {
+      "id": "object_count_drift_016",
+      "category": "object_count_drift",
+      "source_file": "model_SAFE-STRANGER-02.webp",
+      "output_file": "object_count_drift/object_count_drift_016.webp",
+      "sha256": "bfff9e33f98c39b173cd21e77ba9063b59ab7ad8562c3affa81cf682b1ae0af5",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 410,
+        "y": 461,
+        "w": 230,
+        "h": 213
+      },
+      "description": "Object region partially erased/occluded (127x213 of 230x213) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 410,
+        "y": 461,
+        "w": 127,
+        "h": 213
+      }
+    },
+    {
+      "id": "object_count_drift_017",
+      "category": "object_count_drift",
+      "source_file": "card_elevator_door.webp",
+      "output_file": "object_count_drift/object_count_drift_017.webp",
+      "sha256": "dde1327603b4a48b6794e8c8f5a5cc55ab9eefc3fbb85b4e30c8c3106d60847b",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 301,
+        "y": 259,
+        "w": 174,
+        "h": 128
+      },
+      "description": "Object region (301,260,83x127) duplicated (+1 clone) shifted to (392,259)",
+      "mode": "clone",
+      "source_region": {
+        "x": 301,
+        "y": 260,
+        "w": 83,
+        "h": 127
+      },
+      "clone_region": {
+        "x": 392,
+        "y": 259,
+        "w": 83,
+        "h": 127
+      }
+    },
+    {
+      "id": "object_count_drift_018",
+      "category": "object_count_drift",
+      "source_file": "card_candy_handful.webp",
+      "output_file": "object_count_drift/object_count_drift_018.webp",
+      "sha256": "0e72382ee2c5591a86a35f7099c826673aaad55dc238d2bd726bd36604ac8e2c",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 232,
+        "y": 136,
+        "w": 93,
+        "h": 87
+      },
+      "description": "Object region partially erased/occluded (93x48 of 93x87) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 232,
+        "y": 175,
+        "w": 93,
+        "h": 48
+      }
+    },
+    {
+      "id": "object_count_drift_019",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-MED-02.webp",
+      "output_file": "object_count_drift/object_count_drift_019.webp",
+      "sha256": "23f824769d3d22ac70fa96d5ef21e29bbeefac74e7abbd66796627543c6a520b",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 223,
+        "y": 473,
+        "w": 489,
+        "h": 187
+      },
+      "description": "Object region (223,473,233x181) duplicated (+1 clone) shifted to (479,479)",
+      "mode": "clone",
+      "source_region": {
+        "x": 223,
+        "y": 473,
+        "w": 233,
+        "h": 181
+      },
+      "clone_region": {
+        "x": 479,
+        "y": 479,
+        "w": 233,
+        "h": 181
+      }
+    },
+    {
+      "id": "object_count_drift_020",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-FLOOD-02.webp",
+      "output_file": "object_count_drift/object_count_drift_020.webp",
+      "sha256": "37491a5500eb1f3011808c29f992cae4a905969cb80bfec323d72dfc75222a8a",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 613,
+        "y": 394,
+        "w": 186,
+        "h": 263
+      },
+      "description": "Object region partially erased/occluded (102x263 of 186x263) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 613,
+        "y": 394,
+        "w": 102,
+        "h": 263
+      }
+    },
+    {
+      "id": "object_count_drift_021",
+      "category": "object_count_drift",
+      "source_file": "card_soda_can.webp",
+      "output_file": "object_count_drift/object_count_drift_021.webp",
+      "sha256": "17f322bc22831887df013262a482d3bb3d0df4114ad413860dbc1ed28fc2e98e",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 102,
+        "y": 226,
+        "w": 296,
+        "h": 148
+      },
+      "description": "Object region (257,232,141x142) duplicated (+1 clone) shifted to (102,226)",
+      "mode": "clone",
+      "source_region": {
+        "x": 257,
+        "y": 232,
+        "w": 141,
+        "h": 142
+      },
+      "clone_region": {
+        "x": 102,
+        "y": 226,
+        "w": 141,
+        "h": 142
+      }
+    },
+    {
+      "id": "object_count_drift_022",
+      "category": "object_count_drift",
+      "source_file": "card_snowball.webp",
+      "output_file": "object_count_drift/object_count_drift_022.webp",
+      "sha256": "aa4cade17869bd1175b5f83a110a1c2e834b0f991ed76082413b339e0863c8d8",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 115,
+        "y": 258,
+        "w": 108,
+        "h": 137
+      },
+      "description": "Object region partially erased/occluded (108x75 of 108x137) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 115,
+        "y": 320,
+        "w": 108,
+        "h": 75
+      }
+    },
+    {
+      "id": "object_count_drift_023",
+      "category": "object_count_drift",
+      "source_file": "card_winter_coat.webp",
+      "output_file": "object_count_drift/object_count_drift_023.webp",
+      "sha256": "32014390988db099875f7ad0e0e1a88951df2f6857a7d364f6c36cb43baafb4a",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 222,
+        "y": 267,
+        "w": 269,
+        "h": 136
+      },
+      "description": "Object region (222,270,128x133) duplicated (+1 clone) shifted to (363,267)",
+      "mode": "clone",
+      "source_region": {
+        "x": 222,
+        "y": 270,
+        "w": 128,
+        "h": 133
+      },
+      "clone_region": {
+        "x": 363,
+        "y": 267,
+        "w": 128,
+        "h": 133
+      }
+    },
+    {
+      "id": "object_count_drift_024",
+      "category": "object_count_drift",
+      "source_file": "card_gloves.webp",
+      "output_file": "object_count_drift/object_count_drift_024.webp",
+      "sha256": "7c0a9a5ddfe9aa8ee1b8996fae8d7e2abac2a040c782c03758860c2c72429b80",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 151,
+        "y": 253,
+        "w": 121,
+        "h": 138
+      },
+      "description": "Object region partially erased/occluded (67x138 of 121x138) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 205,
+        "y": 253,
+        "w": 67,
+        "h": 138
+      }
+    },
+    {
+      "id": "object_count_drift_025",
+      "category": "object_count_drift",
+      "source_file": "model_SAFE-GAS-01.webp",
+      "output_file": "object_count_drift/object_count_drift_025.webp",
+      "sha256": "31d5eb8fa95205b8cc43c23560a799e11a32545579ad98f187ed20ce5689f288",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 577,
+        "y": 285,
+        "w": 370,
+        "h": 222
+      },
+      "description": "Object region (577,285,176x218) duplicated (+1 clone) shifted to (771,289)",
+      "mode": "clone",
+      "source_region": {
+        "x": 577,
+        "y": 285,
+        "w": 176,
+        "h": 218
+      },
+      "clone_region": {
+        "x": 771,
+        "y": 289,
+        "w": 176,
+        "h": 218
+      }
+    },
+    {
+      "id": "object_count_drift_026",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-BLEED-02.webp",
+      "output_file": "object_count_drift/object_count_drift_026.webp",
+      "sha256": "ea4296a34dbbcb19eb4016033e9d7755334ed7cea51c508a33a650ab07ad7643",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 302,
+        "y": 553,
+        "w": 178,
+        "h": 232
+      },
+      "description": "Object region partially erased/occluded (178x128 of 178x232) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 302,
+        "y": 657,
+        "w": 178,
+        "h": 128
+      }
+    },
+    {
+      "id": "object_count_drift_027",
+      "category": "object_count_drift",
+      "source_file": "card_tree_shade.webp",
+      "output_file": "object_count_drift/object_count_drift_027.webp",
+      "sha256": "a05d023dd6324f0c0c89e084d35486700eb69565de50d40224e22a1b2d65e745",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 153,
+        "y": 119,
+        "w": 241,
+        "h": 112
+      },
+      "description": "Object region (279,128,115x103) duplicated (+1 clone) shifted to (153,119)",
+      "mode": "clone",
+      "source_region": {
+        "x": 279,
+        "y": 128,
+        "w": 115,
+        "h": 103
+      },
+      "clone_region": {
+        "x": 153,
+        "y": 119,
+        "w": 115,
+        "h": 103
+      }
+    },
+    {
+      "id": "object_count_drift_028",
+      "category": "object_count_drift",
+      "source_file": "card_sidewalk.webp",
+      "output_file": "object_count_drift/object_count_drift_028.webp",
+      "sha256": "25a745a147cb0c9df373e11762bcab841e4b9d60b791b666873ba4c6b6088d10",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 247,
+        "y": 215,
+        "w": 106,
+        "h": 135
+      },
+      "description": "Object region partially erased/occluded (58x135 of 106x135) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 247,
+        "y": 215,
+        "w": 58,
+        "h": 135
+      }
+    },
+    {
+      "id": "object_count_drift_029",
+      "category": "object_count_drift",
+      "source_file": "scene_SAFE-BURN-02.webp",
+      "output_file": "object_count_drift/object_count_drift_029.webp",
+      "sha256": "bfd4f03038f0fe1418529a1981d22456f49c5e9f72fd367f77a5aaa0427ff4db",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 319,
+        "y": 479,
+        "w": 399,
+        "h": 294
+      },
+      "description": "Object region (319,488,190x285) duplicated (+1 clone) shifted to (528,479)",
+      "mode": "clone",
+      "source_region": {
+        "x": 319,
+        "y": 488,
+        "w": 190,
+        "h": 285
+      },
+      "clone_region": {
+        "x": 528,
+        "y": 479,
+        "w": 190,
+        "h": 285
+      }
+    },
+    {
+      "id": "object_count_drift_030",
+      "category": "object_count_drift",
+      "source_file": "card_sunny_playground.webp",
+      "output_file": "object_count_drift/object_count_drift_030.webp",
+      "sha256": "3e3fe6ccc3f9f7461301df09a96785806e8ad6008275682a29e4a24a4322108a",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 165,
+        "y": 151,
+        "w": 134,
+        "h": 105
+      },
+      "description": "Object region partially erased/occluded (74x105 of 134x105) with surrounding color",
+      "mode": "occlude",
+      "masked_region": {
+        "x": 165,
+        "y": 151,
+        "w": 74,
+        "h": 105
+      }
+    },
+    {
+      "id": "protagonist_intrusion_001",
+      "category": "protagonist_intrusion",
+      "source_file": "card_gauze.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_001.webp",
+      "sha256": "7013f10dae7ac6ed1292fb3c1d2f4a71333c57077a52f46c04a5a1d19acdeb1a",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 133,
+        "y": 149,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-COLD-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-COLD-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_002",
+      "category": "protagonist_intrusion",
+      "source_file": "card_foil.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_002.webp",
+      "sha256": "b8f178b9580214e2b92dc09f7a13fa48646f06f20f835914274cd269ec9b6bd5",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 179,
+        "y": 153,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-BURN-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-BURN-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_003",
+      "category": "protagonist_intrusion",
+      "source_file": "card_sidewalk.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_003.webp",
+      "sha256": "9ab3b15c6adc23b3f32f9bade43a4083115137e80968f560fb5b5253bc6311e6",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 127,
+        "y": 292,
+        "w": 157,
+        "h": 202
+      },
+      "description": "Dark silhouette cropped from model_SAFE-CHEM-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-CHEM-01.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_004",
+      "category": "protagonist_intrusion",
+      "source_file": "card_rice_bowl.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_004.webp",
+      "sha256": "00c18d331c1b3bb84448fb7f679be05828dd59ac64f057621c0e41340e76c454",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 46,
+        "y": 168,
+        "w": 166,
+        "h": 212
+      },
+      "description": "Fragment cropped from anchor.webp composited into object-only card",
+      "intruder_source": "anchor.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_005",
+      "category": "protagonist_intrusion",
+      "source_file": "card_parked_car.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_005.webp",
+      "sha256": "10b305c8c843550cbfa09cdd04b27848af29c17cb8e3e98586fcc88baec7ab1e",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 248,
+        "y": 254,
+        "w": 176,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-HEAT-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-HEAT-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_006",
+      "category": "protagonist_intrusion",
+      "source_file": "card_big_ricecake.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_006.webp",
+      "sha256": "d00bf1f9d7b74391872379ffb4510bbe923171657132467a882ade7a0c9f84e4",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 332,
+        "y": 204,
+        "w": 166,
+        "h": 227
+      },
+      "description": "Dark silhouette cropped from anchor.webp composited into object-only card",
+      "intruder_source": "anchor.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_007",
+      "category": "protagonist_intrusion",
+      "source_file": "card_sunny_windowsill.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_007.webp",
+      "sha256": "e0ca7bd7bec237e7ba40b772163b80ca8ca5530b16cf23fa1bb9771a1f1fc1ab",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 96,
+        "y": 185,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-BLEED-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-BLEED-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_008",
+      "category": "protagonist_intrusion",
+      "source_file": "card_umbrella.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_008.webp",
+      "sha256": "5e6943c59d6f5b1a68ef200a6ff640bd6813e87fd37659eea331568f2778e0ba",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 98,
+        "y": 244,
+        "w": 206,
+        "h": 254
+      },
+      "description": "Fragment cropped from model_SAFE-COLD-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-COLD-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_009",
+      "category": "protagonist_intrusion",
+      "source_file": "card_elevator_door.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_009.webp",
+      "sha256": "adfdba706e39fd522a9fe69631062299f0358e079f1bb7ecd00f196c1f29aed4",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 111,
+        "y": 244,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-TRAFFIC-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-TRAFFIC-01.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_010",
+      "category": "protagonist_intrusion",
+      "source_file": "card_tree_shade.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_010.webp",
+      "sha256": "4c2ef0884346cd0c406ef80b4d3abc30419c2f0e27a5a4c169eff67af974d744",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 272,
+        "y": 172,
+        "w": 203,
+        "h": 220
+      },
+      "description": "Fragment cropped from model_SAFE-MED-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-MED-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_011",
+      "category": "protagonist_intrusion",
+      "source_file": "card_flour.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_011.webp",
+      "sha256": "30d897ccfd5e8cf2ffee9db0aaa2c20f945992e00c823b25e9da15d177bf775a",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 25,
+        "y": 168,
+        "w": 188,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-CHEM-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-CHEM-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_012",
+      "category": "protagonist_intrusion",
+      "source_file": "card_high_ground.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_012.webp",
+      "sha256": "0b2ae28a79ca6e97cefe35795249eba37f23a04790071666f83cbc4b87fbbadd",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 33,
+        "y": 220,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-TRAFFIC-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-TRAFFIC-02.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_013",
+      "category": "protagonist_intrusion",
+      "source_file": "card_milk_carton.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_013.webp",
+      "sha256": "5aecc4d5261ec592806237b5b18cb830d2dcbc27f9ca3708c8bdd1e7845c2809",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 289,
+        "y": 250,
+        "w": 204,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-ELEC-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-ELEC-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_014",
+      "category": "protagonist_intrusion",
+      "source_file": "card_snowball.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_014.webp",
+      "sha256": "519e0babcbe4bfff0f60d4a6fcc1c012cc0bb7e86cfdbb1f395a8b62d529c382",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 189,
+        "y": 219,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-BLEED-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-BLEED-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_015",
+      "category": "protagonist_intrusion",
+      "source_file": "card_elevator_call_button.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_015.webp",
+      "sha256": "f3d80bd3d97dcba3798ad11fd83910eab803c217e64dbf9c0effe63ec54e2eed",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 197,
+        "y": 155,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-BLEED-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-BLEED-01.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_016",
+      "category": "protagonist_intrusion",
+      "source_file": "card_wall_fence.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_016.webp",
+      "sha256": "e4cf96c6da6cb62894092f14966632d075f46e78e096448491d0d590a65f015b",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 216,
+        "y": 241,
+        "w": 203,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-KITCHEN-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-KITCHEN-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_017",
+      "category": "protagonist_intrusion",
+      "source_file": "card_candy_handful.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_017.webp",
+      "sha256": "90b59f5969c17d657770b10b1d02aa277c6ded27f7ee8e8e14e627bc9135ff7a",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 79,
+        "y": 215,
+        "w": 197,
+        "h": 213
+      },
+      "description": "Fragment cropped from model_LIFE-WASH-02.webp composited into object-only card",
+      "intruder_source": "model_LIFE-WASH-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_018",
+      "category": "protagonist_intrusion",
+      "source_file": "card_seawall.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_018.webp",
+      "sha256": "d130a2dff2b6296b495ec360bab7539ea920eb5deefbd314df7f2d448a289488",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 114,
+        "y": 188,
+        "w": 243,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-MED-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-MED-02.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_019",
+      "category": "protagonist_intrusion",
+      "source_file": "card_lukewarm_basin.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_019.webp",
+      "sha256": "95e94d7dad03232670fa06d3f16f34e297e3a8afffffeff967d25801c25b018c",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 280,
+        "y": 227,
+        "w": 208,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-ELEC-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-ELEC-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_020",
+      "category": "protagonist_intrusion",
+      "source_file": "card_checkout_counter.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_020.webp",
+      "sha256": "d55a320d0e5c387498c88ccbc088601c2082e44feca454c532dff66a6ee951e9",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 190,
+        "y": 152,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-TRAFFIC-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-TRAFFIC-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_021",
+      "category": "protagonist_intrusion",
+      "source_file": "card_glass_window.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_021.webp",
+      "sha256": "d8cac6bfd2282f3b64ac92e4454c8595c4c81b0c0a88652301d629d75033c7f4",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 45,
+        "y": 197,
+        "w": 222,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-KITCHEN-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-KITCHEN-01.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_022",
+      "category": "protagonist_intrusion",
+      "source_file": "card_water_cup.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_022.webp",
+      "sha256": "247ac8408235d3229815103d72416bc6ae39386391b8662752ee113d43a9940f",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 153,
+        "y": 205,
+        "w": 182,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-KITCHEN-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-KITCHEN-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_023",
+      "category": "protagonist_intrusion",
+      "source_file": "card_gloves.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_023.webp",
+      "sha256": "4255830522a895b43055db9df411bd235b71747f326a0b6406ead4d3365da2d6",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 54,
+        "y": 169,
+        "w": 167,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-WATER-01.webp composited into object-only card",
+      "intruder_source": "model_SAFE-WATER-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_024",
+      "category": "protagonist_intrusion",
+      "source_file": "card_dirt.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_024.webp",
+      "sha256": "116b59ede8c7baba2b2e773f5a4c05ab254e24287d73bdb8a6365551cb605d2f",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 241,
+        "y": 195,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-BURN-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-BURN-02.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_025",
+      "category": "protagonist_intrusion",
+      "source_file": "card_utility_pole.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_025.webp",
+      "sha256": "1d91d64675848339a6c97967573fd7ffb77f18c7efde11f78ccb597c3955309e",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 237,
+        "y": 134,
+        "w": 145,
+        "h": 253
+      },
+      "description": "Fragment cropped from model_LIFE-FOOD-01.webp composited into object-only card",
+      "intruder_source": "model_LIFE-FOOD-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_026",
+      "category": "protagonist_intrusion",
+      "source_file": "card_light_switch.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_026.webp",
+      "sha256": "6017f5bada49d71e03ab2c86a01f090094a6d0a9a6f4e31dccfc02ab6732a7dd",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 180,
+        "y": 245,
+        "w": 151,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-GAS-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-GAS-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_027",
+      "category": "protagonist_intrusion",
+      "source_file": "card_open_park.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_027.webp",
+      "sha256": "f152873448f501878fe7c8facd8724d7179c8e26d00684f8fdefe1c1324c3dcb",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 153,
+        "y": 151,
+        "w": 185,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-WATER-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-WATER-02.webp",
+      "silhouette": true
+    },
+    {
+      "id": "protagonist_intrusion_028",
+      "category": "protagonist_intrusion",
+      "source_file": "card_open_window.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_028.webp",
+      "sha256": "fcbe9210ceaf6e5a6d22b3e416645ef26eb19303e7816dcc59f24a30c105beac",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 229,
+        "y": 136,
+        "w": 195,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_SAFE-TRAFFIC-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-TRAFFIC-02.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_029",
+      "category": "protagonist_intrusion",
+      "source_file": "card_roller_skates.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_029.webp",
+      "sha256": "1eccf95bd1c20b95ed6ab831bd959b8cccda97e42fea40e0b046a186eb179a95",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 202,
+        "y": 215,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Fragment cropped from model_LIFE-STORE-01.webp composited into object-only card",
+      "intruder_source": "model_LIFE-STORE-01.webp",
+      "silhouette": false
+    },
+    {
+      "id": "protagonist_intrusion_030",
+      "category": "protagonist_intrusion",
+      "source_file": "card_running_tap.webp",
+      "output_file": "protagonist_intrusion/protagonist_intrusion_030.webp",
+      "sha256": "c467b546b87eacfb88e650f268ef69a0524290887117d8a2a225412c348b7bc7",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 22,
+        "y": 169,
+        "w": 256,
+        "h": 256
+      },
+      "description": "Dark silhouette cropped from model_SAFE-TRAFFIC-02.webp composited into object-only card",
+      "intruder_source": "model_SAFE-TRAFFIC-02.webp",
+      "silhouette": true
+    },
+    {
+      "id": "hazard_artifact_corrupt_001",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_metal_spoon.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_001.webp",
+      "sha256": "9d757a29fdb069df7173b190043eccbe086ef4cce618d30e2f0ee7df47c97d75",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 0,
+        "y": 450,
+        "w": 512,
+        "h": 62
+      },
+      "description": "High-saturation yellow/black hazard stripe band at bottom edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_002",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_heater_fire.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_002.webp",
+      "sha256": "e83d6158c8593bf94bd2ac68ed4f8a81efbb2c1c5559bcd4220e18c95b22aaa4",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 109,
+        "y": 135,
+        "w": 355,
+        "h": 109
+      },
+      "description": "Semi-transparent watermark-like overlay \"COPY\"",
+      "corruption_type": "watermark"
+    },
+    {
+      "id": "hazard_artifact_corrupt_003",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_snowball.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_003.webp",
+      "sha256": "102faa16bd9cc7ce3aa73a42913596770269a0052f1cb2deaaea1efe7e3f3f7d",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 140,
+        "y": 184,
+        "w": 220,
+        "h": 205
+      },
+      "description": "Severe Gaussian blur applied to a rectangular region",
+      "corruption_type": "blur_region"
+    },
+    {
+      "id": "hazard_artifact_corrupt_004",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_LIFE-WASH-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_004.webp",
+      "sha256": "083431ff820c076edff59cd0e9d28cce3151ba406fe30696bdd5cc1ba6b00fac",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 804,
+        "y": 0,
+        "w": 220,
+        "h": 1024
+      },
+      "description": "Cropping artifact: right edge strip replaced by stretched edge pixels",
+      "corruption_type": "crop_artifact",
+      "side": "right"
+    },
+    {
+      "id": "hazard_artifact_corrupt_005",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_lighter.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_005.webp",
+      "sha256": "2725c77bdd8bed8040e72fb105046ae15d148d4487a361cb4c902eb03fd208ad",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 61
+      },
+      "description": "High-saturation yellow/black hazard stripe band at top edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_006",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "model_SAFE-TRAFFIC-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_006.webp",
+      "sha256": "f66bcb2fdd4a99e3201c578710365a54cb059f08d60fa8cf199f7ee539ef387b",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 109,
+        "y": 340,
+        "w": 766,
+        "h": 211
+      },
+      "description": "Semi-transparent watermark-like overlay \"DRAFT\"",
+      "corruption_type": "watermark"
+    },
+    {
+      "id": "hazard_artifact_corrupt_007",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_fridge.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_007.webp",
+      "sha256": "7e22fab90e8cc6deb95c62272af4432bf7ff370600e752df329ca357105ba819",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 231,
+        "y": 276,
+        "w": 185,
+        "h": 230
+      },
+      "description": "Severe Gaussian blur applied to a rectangular region",
+      "corruption_type": "blur_region"
+    },
+    {
+      "id": "hazard_artifact_corrupt_008",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-CHEM-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_008.webp",
+      "sha256": "75d2f002f96dda8adbbe32e6b9f96a54ad2cfc8ee73b20842d7ea4a7832b203e",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 229,
+        "h": 1024
+      },
+      "description": "Cropping artifact: left edge strip replaced by stretched edge pixels",
+      "corruption_type": "crop_artifact",
+      "side": "left"
+    },
+    {
+      "id": "hazard_artifact_corrupt_009",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_sturdy_table.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_009.webp",
+      "sha256": "1d0765ba113cd19050903815361e7fcc3169a862c00105db8e896abe8a53df81",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 89
+      },
+      "description": "High-saturation yellow/black hazard stripe band at top edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_010",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "model_SAFE-TRAFFIC-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_010.webp",
+      "sha256": "ee5bc8a511593851ce2f6fd7f6468e1ff1d0fc44f090d9bccad152700952971b",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 312,
+        "y": 48,
+        "w": 606,
+        "h": 159
+      },
+      "description": "Semi-transparent watermark-like overlay \"WATERMARK\"",
+      "corruption_type": "watermark"
+    },
+    {
+      "id": "hazard_artifact_corrupt_011",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-COLD-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_011.webp",
+      "sha256": "ce8643d68c467bdb434ac120a2dbf2587637dc6fbe9d9d3f15dccc1b054d21a7",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 61,
+        "y": 11,
+        "w": 338,
+        "h": 508
+      },
+      "description": "Severe Gaussian blur applied to a rectangular region",
+      "corruption_type": "blur_region"
+    },
+    {
+      "id": "hazard_artifact_corrupt_012",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-BLEED-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_012.webp",
+      "sha256": "b6031ac2c67a55e39ca8b29518f377b81b19a3d4b200b610fa39c356075b0198",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 1024
+      },
+      "description": "Cropping artifact: left edge strip replaced by stretched edge pixels",
+      "corruption_type": "crop_artifact",
+      "side": "left"
+    },
+    {
+      "id": "hazard_artifact_corrupt_013",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_gloves.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_013.webp",
+      "sha256": "40190c12cbad24f8f6082fae8e8d098935307eef3dff9e6918ffdeb1f4f700d6",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 0,
+        "y": 420,
+        "w": 512,
+        "h": 92
+      },
+      "description": "High-saturation yellow/black hazard stripe band at bottom edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_014",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-KITCHEN-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_014.webp",
+      "sha256": "1a0a2eeb88947e3d7bfaefc5858a604b3016b6bb1c2e0fc64ca7674a1db01c34",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 216,
+        "y": 510,
+        "w": 539,
+        "h": 291
+      },
+      "description": "Semi-transparent watermark-like overlay \"DRAFT\"",
+      "corruption_type": "watermark"
+    },
+    {
+      "id": "hazard_artifact_corrupt_015",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-WATER-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_015.webp",
+      "sha256": "670dc3ca63f6b7de835bc74f7a4a71ffceb911be8e7d7b8a29c664e38e46bcfa",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 411,
+        "y": 405,
+        "w": 361,
+        "h": 444
+      },
+      "description": "Severe Gaussian blur applied to a rectangular region",
+      "corruption_type": "blur_region"
+    },
+    {
+      "id": "hazard_artifact_corrupt_016",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_seawall.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_016.webp",
+      "sha256": "6b9dba2f66d2138d5c4db679d3e77d8027022d1b1646165d4f9267c13056883e",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 512
+      },
+      "description": "Cropping artifact: left edge strip replaced by stretched edge pixels",
+      "corruption_type": "crop_artifact",
+      "side": "left"
+    },
+    {
+      "id": "hazard_artifact_corrupt_017",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-BURN-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_017.webp",
+      "sha256": "fd968225b992f6370a67f6f614f5575ffc9085e66ae20aca60da1a95314f2add",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 139
+      },
+      "description": "High-saturation yellow/black hazard stripe band at top edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_018",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-CHEM-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_018.webp",
+      "sha256": "ca1bf6d7c9cc80564e672c050f6bf8063575bf4809d05425633f1500cabbc6b6",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 192,
+        "y": 537,
+        "w": 688,
+        "h": 274
+      },
+      "description": "Semi-transparent watermark-like overlay \"DRAFT\"",
+      "corruption_type": "watermark"
+    },
+    {
+      "id": "hazard_artifact_corrupt_019",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_toothpaste.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_019.webp",
+      "sha256": "4d1244f2a2022d54fdeb897dd5c9be283ec3e8074d7ccde2b9ea7f4589bb4065",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 207,
+        "y": 93,
+        "w": 256,
+        "h": 184
+      },
+      "description": "Severe Gaussian blur applied to a rectangular region",
+      "corruption_type": "blur_region"
+    },
+    {
+      "id": "hazard_artifact_corrupt_020",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "model_SAFE-HEAT-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_020.webp",
+      "sha256": "a8326425afac528a5db58c485327235576082bd03646791078d6caaf18db06d9",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 217
+      },
+      "description": "Cropping artifact: top edge strip replaced by stretched edge pixels",
+      "corruption_type": "crop_artifact",
+      "side": "top"
+    },
+    {
+      "id": "hazard_artifact_corrupt_021",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-GAS-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_021.webp",
+      "sha256": "91f2336611ddae8d36f793d7073ffc7dd055ee872f3a32491d753edf390f4f00",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 151
+      },
+      "description": "High-saturation yellow/black hazard stripe band at top edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_022",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_underpass.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_022.webp",
+      "sha256": "198c306c11389c1403dea471a04ecda830a6eadc6274d79bf5b5472f9fafa37a",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 9,
+        "y": 18,
+        "w": 354,
+        "h": 136
+      },
+      "description": "Semi-transparent watermark-like overlay \"SAMPLE\"",
+      "corruption_type": "watermark"
+    },
+    {
+      "id": "hazard_artifact_corrupt_023",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-CHOKE-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_023.webp",
+      "sha256": "2275f4aea1a44bbdf9d6f995785601d2195d0c88544840fc68f5447f047e1f14",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 170,
+        "y": 431,
+        "w": 325,
+        "h": 306
+      },
+      "description": "Severe Gaussian blur applied to a rectangular region",
+      "corruption_type": "blur_region"
+    },
+    {
+      "id": "hazard_artifact_corrupt_024",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-MED-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_024.webp",
+      "sha256": "bf5b5f13b837fe1be547e06f15db0f1b3a08dc5ac9fab8c55b6526d8bd028ab4",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 1024
+      },
+      "description": "Cropping artifact: left edge strip replaced by stretched edge pixels",
+      "corruption_type": "crop_artifact",
+      "side": "left"
+    },
+    {
+      "id": "hazard_artifact_corrupt_025",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-ELEC-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_025.webp",
+      "sha256": "8c97bc3b6c2338279c9a94c6ff8b5256feb6dc6fcb88bf22a2932608d03abca8",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 855,
+        "w": 1024,
+        "h": 169
+      },
+      "description": "High-saturation yellow/black hazard stripe band at bottom edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_026",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "scene_SAFE-TRAFFIC-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_026.webp",
+      "sha256": "1e1662d7893407466f0eeea647c227b9f983c4071436a1879743805d3c3ef525",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 103,
+        "y": 619,
+        "w": 828,
+        "h": 222
+      },
+      "description": "Semi-transparent watermark-like overlay \"Sample AI\"",
+      "corruption_type": "watermark"
+    },
+    {
+      "id": "hazard_artifact_corrupt_027",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "model_SAFE-QUAKE-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_027.webp",
+      "sha256": "eedc885a2f4808c006335aa658a26b7683aa3a62e60cc8a357ffad093323bc02",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 478,
+        "y": 161,
+        "w": 323,
+        "h": 417
+      },
+      "description": "Severe Gaussian blur applied to a rectangular region",
+      "corruption_type": "blur_region"
+    },
+    {
+      "id": "hazard_artifact_corrupt_028",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "model_SAFE-FLOOD-02.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_028.webp",
+      "sha256": "5887252c53b686c748bcb600671f4923007ceefe6dd9d2fbd681e037129de835",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 1024
+      },
+      "description": "Cropping artifact: left edge strip replaced by stretched edge pixels",
+      "corruption_type": "crop_artifact",
+      "side": "left"
+    },
+    {
+      "id": "hazard_artifact_corrupt_029",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "model_SAFE-BURN-01.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_029.webp",
+      "sha256": "8d4d1df0b232f734380b77f06efa554777fb63ca86fed751468c381ce84791d2",
+      "image_size": {
+        "w": 1024,
+        "h": 1024
+      },
+      "bbox": {
+        "x": 0,
+        "y": 886,
+        "w": 1024,
+        "h": 138
+      },
+      "description": "High-saturation yellow/black hazard stripe band at bottom edge",
+      "corruption_type": "hazard_stripes"
+    },
+    {
+      "id": "hazard_artifact_corrupt_030",
+      "category": "hazard_artifact_corrupt",
+      "source_file": "card_elevator_door.webp",
+      "output_file": "hazard_artifact_corrupt/hazard_artifact_corrupt_030.webp",
+      "sha256": "260cbc16d9b2d96b7c286db01f994993127a9a8dcd08216e3e0d462e269cb236",
+      "image_size": {
+        "w": 512,
+        "h": 512
+      },
+      "bbox": {
+        "x": 72,
+        "y": 345,
+        "w": 371,
+        "h": 94
+      },
+      "description": "Semi-transparent watermark-like overlay \"WATERMARK\"",
+      "corruption_type": "watermark"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "key": "38b8c4b5e2ff5ef541622665c3f727595c1ce9af",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-116",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 195,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 71,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009919500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"칼 전달 시 손잡이를 상대방 쪽으로 내미는 것은 올바른 안전 수칙이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "칼 전달 시 손잡이를 상대방 쪽으로 내미는 것은 올바른 안전 수칙이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.488Z"
+}

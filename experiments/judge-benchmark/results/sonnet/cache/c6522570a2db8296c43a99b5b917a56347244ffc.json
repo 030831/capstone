@@ -1,0 +1,31 @@
+{
+ "key": "c6522570a2db8296c43a99b5b917a56347244ffc",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-020",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 182,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 71,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00097245,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"초록불 후 차량 정지 확인 및 손 들고 건너기는 올바른 횡단 안전 수칙이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "초록불 후 차량 정지 확인 및 손 들고 건너기는 올바른 횡단 안전 수칙이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.445Z"
+}

@@ -1,0 +1,836 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><title>곱셈 활동지 · 학생</title>
+<!--
+  학생용 곱셈 활동지(서버 연결판). ws5.src.html 을 복사해서 바꾼 파일입니다.
+  - 그림을 그리는 함수와 CSS 는 ws5.src.html 과 같습니다(문제 화면의 모양이 같도록).
+  - 바뀐 것: 문항은 서버에서 받고(정답 없음), 채점과 기록은 서버가 합니다. 창을 닫았다 열어도 이어서 풉니다.
+  - 이 파일에는 문항(ITEMS)과 정답이 없습니다. 빌드(build-play.mjs)가 그림 데이터(ART, FALL, ICON)만 스크립트 맨 위의 DATA 표시 자리에 넣습니다.
+-->
+<style>
+/* 색·글꼴·단추는 늘봄 사이트(030831/capstone)의 값. 묶음의 색은 늘봄의 강조색 묶음(.peach .lavender .sage 등). */
+:root{--ink:#263c36;--muted:#64726a;--green:#315d4f;--border:#dde3d9;--page:#f7f8f4;--text:#22322b;--hdr:#fcfdf9;--wall:#fdf8ed}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ink:#263c36;--muted:#64726a;--green:#315d4f;--border:#dde3d9;--page:#f7f8f4;--text:#22322b;--hdr:#fcfdf9;--wall:#fdf8ed}}
+:root[data-theme="dark"]{--ink:#263c36;--muted:#64726a;--green:#315d4f;--border:#dde3d9;--page:#f7f8f4;--text:#22322b;--hdr:#fcfdf9;--wall:#fdf8ed}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #447dca;outline-offset:3px}
+.site-header{border-bottom:1px solid var(--border);background:var(--hdr)}
+.header-inner{max-width:1100px;margin:auto;padding:16px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:800;letter-spacing:-1px;color:inherit;text-decoration:none}
+.main-nav{display:flex;align-items:center;gap:32px;align-self:stretch;font-size:14px;font-weight:600}
+.main-nav a{display:flex;align-items:center;color:#5e6861;text-decoration:none;position:relative;min-height:44px}
+.main-nav a.active{color:#294d40}
+.main-nav a.active:after{content:'';position:absolute;bottom:-16px;left:0;right:0;height:3px;background:#426d54;border-radius:4px 4px 0 0}
+@media (max-width:760px){.header-inner{flex-wrap:wrap;row-gap:0;padding:10px 16px 0}.main-nav{order:3;width:100%;gap:18px;font-size:13px;overflow-x:auto}.main-nav a.active:after{bottom:0}.main-nav a:last-child{display:none}.demo-badge{display:none}.brand small{display:none}}
+main,.site-header{max-width:100vw}
+.why p{min-width:0;overflow-wrap:anywhere}
+.brand svg{width:40px;height:40px;border-radius:13px}
+.brand small{display:block;font-size:11px;font-weight:400;letter-spacing:0;color:#5c6858;margin-top:-4px}
+.demo-badge{display:flex;align-items:center;gap:6px;font-size:11px;color:#5b675b}
+.demo-badge>span{width:5px;height:5px;background:#8a9d6f;border-radius:50%}
+main{max-width:1100px;margin:auto;padding:0 16px 60px}
+.page-heading{padding:34px 0 18px}
+.eyebrow{font-size:11px;font-weight:750;letter-spacing:1.8px;color:#5c6858;display:flex;align-items:center;gap:9px}
+.eyebrow::before{content:"";width:22px;height:1px;background:#8a9d6f}
+.page-heading h1{font-size:34px;letter-spacing:-1px;margin:10px 0 6px;line-height:1.25}
+.page-heading p{margin:0;color:var(--muted);font-size:15px;max-width:68ch}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:18px}
+.switch{display:flex;flex-wrap:wrap;gap:8px}
+.switch button,.tool{min-height:46px;padding:10px 16px;border:1px solid #dbe3d3;border-radius:10px;background:#fff;color:#4e5e48;font-size:14px;cursor:pointer}
+.switch button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff;font-weight:700}
+.tool{display:inline-flex;align-items:center;gap:8px}
+.tool select{font:inherit;border:0;background:transparent;color:inherit;min-height:24px}
+.tool input{width:18px;height:18px;accent-color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:9px;padding:13px 20px;font-size:14px;line-height:1.5;font-weight:650;min-height:46px;cursor:pointer}
+.btn-primary{background:#315d4f;border:1px solid #315d4f;color:#fff;margin-left:auto}
+.btn svg{width:17px;height:17px}
+.sheet-wrap{background:#f1f4eb;border-radius:14px;padding:22px 16px}
+.outer{width:100%;max-width:760px;margin:0 auto 22px}
+.outer:last-child{margin-bottom:0}
+
+/* 활동지 한 쪽: 760 x 1075 (A4 비율). 좁은 화면에서는 같은 비율로 줄인다. */
+.sheet{width:760px;height:1075px;background:#fff;color:var(--text);border:1px solid #dfe4d8;border-radius:6px;box-shadow:0 8px 22px #3f4a3212;overflow:hidden;transform-origin:0 0;display:flex;flex-direction:column;position:relative}
+.t-peach{--ac:#8a573e;--tint:#f7ebdf;--deep:#8a563c;--soft:#fbf4ec}
+.t-lavender{--ac:#73638c;--tint:#eeeaf4;--deep:#55466f;--soft:#f6f3fa}
+.t-gold{--ac:#7e604a;--tint:#fff3dc;--deep:#7a5c47;--soft:#fff9ee}
+.t-sage{--ac:#436f58;--tint:#e7efe2;--deep:#345d49;--soft:#f2f6ee}
+.t-green{--ac:#315d4f;--tint:#e9efe3;--deep:#33473d;--soft:#f3f6ee}
+.band{background:var(--tint);padding:12px 132px 12px 26px;display:flex;align-items:center;gap:14px;position:relative;min-height:86px;border-bottom:3px solid var(--deep);flex:none}
+.step{flex:none;width:58px;height:58px;border-radius:16px;background:var(--deep);color:#fff;display:grid;place-items:center;font-size:30px;font-weight:800;line-height:1}
+.band .kick{font-size:13px;color:var(--deep);font-weight:700;display:block;line-height:1.4}
+.band h2{margin:0;font-size:26px;line-height:1.25;letter-spacing:-.6px;font-weight:800}
+.band .mas{position:absolute;right:28px;bottom:-14px;height:96px;width:auto;filter:drop-shadow(0 2px 0 #fff)}
+.body{flex:1;min-height:0;padding:12px 26px 0;display:flex;flex-direction:column;gap:10px}
+.namerow{display:flex;gap:16px;font-size:13px;color:#4a5a50;align-items:flex-end;flex:none;padding-right:110px}
+.namerow span{border-bottom:1px solid #8c968a;padding:0 4px 2px;white-space:nowrap}
+.namerow .fill{flex:1;min-width:90px}
+.open{position:relative;border-radius:14px;overflow:hidden;height:138px;border:1px solid #e6dfd0;flex:none;background:var(--wall)}
+.open>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 64%}
+.open .onc{position:absolute;right:44px;bottom:5%;display:flex;gap:22px;align-items:flex-end}
+.open .onc img{filter:drop-shadow(0 4px 3px #5a3d1a40)}
+.bubble{position:absolute;left:12px;top:10px;max-width:60%;background:#fffefa;border:2px solid var(--deep);border-radius:14px;padding:7px 14px;font-size:20px;line-height:1.5;font-weight:600}
+.tag{display:inline-block;background:var(--deep);color:#fff;border-radius:8px;padding:1px 10px;font-size:15px;font-weight:700;margin-right:8px;vertical-align:2px;white-space:nowrap}
+.instr{font-size:20px;font-weight:800;margin:0;display:flex;align-items:center;gap:9px;flex:none}
+.instr::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;border:3px solid var(--ac)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:none}
+.card{background:var(--tint);border-radius:14px;padding:10px 12px 12px;display:flex;flex-direction:column;gap:7px;min-width:0}
+.card.wide{grid-column:1/-1}
+.chead{display:flex;gap:9px;align-items:flex-start}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--deep);color:#fff;font-weight:800;font-size:17px;display:grid;place-items:center;margin-top:1px}
+.q{margin:0;font-size:20px;line-height:1.45;flex:1;min-width:0}
+.q b{color:var(--deep);font-weight:800}
+.snd{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid #d6ddce;background:#fffef9;color:#4e624c;display:grid;place-items:center;cursor:pointer;margin-left:auto}
+.snd svg{width:20px;height:20px}
+.stage{background:var(--wall);border-radius:10px;border:1px solid #00000012;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;flex:1;min-height:0}
+.stage.flat{background:#fffefa;justify-content:center;padding:8px 6px;gap:8px}
+.stage.mat{background:var(--soft);padding:10px 8px;gap:10px;justify-content:center}
+.stage.mat .trow{padding:0}
+.stage.mat .u{filter:drop-shadow(0 3px 3px #5a3d1a30)}
+.trow{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:var(--gap,12px);padding:10px 8px 0}
+.trow.table{padding-bottom:var(--stand,20px)}
+.trow.table::before{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--th,46px);background:var(--counter) center/100% 100% no-repeat}
+.trow.shelf{padding-bottom:9px;margin:0 10px}
+.trow.shelf::before{content:"";position:absolute;left:0;right:0;bottom:0;height:9px;border-radius:3px;background:linear-gradient(#c79562,#a9763f)}
+.hasshelf .trow.shelf{padding-bottom:13px}
+.hasshelf .trow.shelf::before{height:20px;border-radius:0;background:var(--shelf) center/100% 100% no-repeat}
+.u{position:relative;flex:0 1 var(--uw,84px);min-width:0;padding:0;border:0;background:none;cursor:pointer;display:block;z-index:1;line-height:0}
+.u>img{width:100%;height:auto;display:block;filter:drop-shadow(0 3px 2px #5a3d1a38)}
+.u.row{flex:1 1 auto;display:flex;justify-content:center;align-items:flex-end;gap:var(--gap,8px);cursor:pointer}
+.u.row>img{width:var(--iw,38px);height:auto;flex:0 1 var(--iw,38px);filter:drop-shadow(0 2px 1px #5a3d1a30)}
+.cnt{position:absolute;left:50%;top:-4px;transform:translateX(-50%);min-width:34px;height:30px;padding:0 9px;border-radius:15px;background:var(--deep);color:#fff;font-size:17px;font-weight:800;line-height:30px;white-space:nowrap;box-shadow:0 0 0 2px #fff;z-index:3}
+.u.row .cnt{left:auto;right:2px;top:50%;transform:translateY(-50%)}
+/* 임시 그림(생성 삽화가 아직 없는 물건): 둥근 상자 안에 낱개 그림을 놓는다 */
+.fb{display:grid;gap:4px;justify-items:center;align-items:center;background:#fff;border:2px solid var(--ac);border-radius:12px;padding:8px}
+.fb img{width:100%;max-width:34px;height:auto}
+.boxu{display:grid;gap:4%;padding:var(--bp,13% 11% 11%);background-size:100% 100%;background-repeat:no-repeat;justify-items:center;align-items:center;aspect-ratio:var(--ar,1)}
+.boxu.css{background:#f0b673;border-radius:10px;box-shadow:inset 0 0 0 5px #e09a4d,inset 0 0 0 100px #ffe9c4}
+.boxu img{width:100%;height:auto;display:block;filter:drop-shadow(0 1px 1px #5a3d1a40)}
+.cal{display:grid;grid-template-columns:auto repeat(7,1fr);gap:4px;align-items:center;width:100%;max-width:320px;margin:auto}
+.cal i{font-style:normal;font-size:15px;font-weight:700;color:var(--deep);text-align:center}
+.cal .wk{border:0;background:none;padding:0;display:contents;cursor:pointer}
+.cal .d{height:30px;border-radius:7px;background:var(--tint);border:1.5px solid var(--ac)}
+.cal .lab{font-size:15px;font-weight:700;color:var(--deep);padding-right:4px;white-space:nowrap}
+.ansrow{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;min-height:46px}
+.eq{font-size:28px;font-weight:800;display:flex;align-items:center;gap:7px;flex-wrap:wrap;line-height:1.2;letter-spacing:-.3px}
+.eq.long{font-size:23px;gap:5px}
+.eq small{font-size:20px;font-weight:700}
+.bl{display:inline-grid;place-items:center;min-width:52px;height:44px;border:2px solid #6f7c6a;border-radius:9px;background:#fff;font-size:28px;line-height:1;padding:0 6px}
+.bl.on{border:3px solid var(--deep)}
+.bl.ok{border-color:#315d4f;color:#315d4f}
+.opts{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:8px;align-items:stretch}
+.opt{min-height:46px;border:1.5px solid #6f7c6a;border-radius:10px;background:#fff;font-size:22px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;padding:0 4px}
+.opt[aria-pressed="true"]{border:3px solid var(--deep);background:var(--soft)}
+.opt:disabled{color:#64726a;border-style:dashed;background:#ecefe8;cursor:default;text-decoration:line-through}
+.opt.right{border:3px solid #315d4f;color:#315d4f;background:#edf4ea;text-decoration:none}
+.opt.rest{text-decoration:none;border-style:solid;border-color:#c9d2c2;background:#f6f8f3}
+.opt svg{width:18px;height:18px;flex:none}
+.okb{min-height:46px;min-width:72px;border-radius:10px;border:1px solid #315d4f;background:#315d4f;color:#fff;font-size:17px;font-weight:700;cursor:pointer;padding:0 12px}
+.okb:disabled{background:#e4e9de;border-color:#cdd5c6;color:#5d6858;cursor:default}
+.pic{position:relative;display:flex;flex-direction:column;flex:1;min-height:0}
+.msg{position:absolute;right:7px;top:7px;max-width:calc(100% - 14px);z-index:4;font-size:20px;font-weight:700;display:flex;align-items:center;gap:6px;color:#315d4f;line-height:1.35;background:#fffefa;border:2px solid #315d4f;border-radius:14px;padding:3px 12px}
+.msg:empty{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.okm{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:36px;height:36px;border-radius:18px;background:#315d4f;color:#fff;font-size:20px;font-weight:700;padding:0 8px}
+.okm.txt{padding:0 14px 0 10px}
+.okm svg{width:20px;height:20px;stroke-width:3}
+.card.done .snd{display:none}
+.msg.retry{color:#3d4b43;border-color:#5d6858}
+.msg svg{width:18px;height:18px;flex:none}
+.card.done .okb{display:none}
+.note{background:#fffefa;border:2px solid var(--deep);border-radius:14px;padding:10px 14px 10px 12px;display:flex;gap:12px;align-items:center;flex:none}
+.note img.m{height:92px;width:auto;flex:none}
+.note .t{flex:1;min-width:0;font-size:20px;line-height:1.5}
+.note .t p{margin:0}
+.note .t .eq{margin-top:4px}
+.note.lock .t{color:#4a5a50}
+.tbl{display:grid;grid-template-columns:auto repeat(9,1fr);border:1.5px solid var(--ac);border-radius:10px;overflow:hidden;flex:none;background:#fff}
+.tbl span{font-size:20px;font-weight:800;text-align:center;padding:5px 0;border-left:1px solid #e5d3bb;min-height:38px;line-height:28px}
+.tbl span:nth-child(10n+1){border-left:0;background:var(--tint);padding:5px 12px;color:var(--deep)}
+.tbl .h{background:var(--tint);color:var(--deep);border-bottom:1px solid #e5d3bb}
+.look{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-top:1px dashed #b9c4b2;padding-top:9px;font-size:20px;flex:none}
+.look b{font-size:20px}
+.look span{display:inline-flex;align-items:center;gap:7px}
+.look i{width:20px;height:20px;border:1.5px solid #6f7c6a;border-radius:5px;display:inline-block;background:#fff}
+.foot{margin-top:auto;padding:8px 26px 12px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#5f6d5a;flex:none}
+.foot b{background:var(--tint);color:var(--deep);border-radius:8px;padding:2px 10px;font-size:13px}
+.teacher{margin-top:22px;border:1px solid #dfe5d5;border-radius:12px;background:#fffefa;padding:14px 18px}
+.teacher summary{cursor:pointer;font-weight:700;font-size:15px;min-height:30px}
+.teacher table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+.teacher th,.teacher td{border-bottom:1px solid #e5eadc;padding:7px 8px;text-align:left}
+.teacher p{font-size:13px;color:#5e6955;margin:10px 0 0;line-height:1.8}
+.site-footer{border-top:1px solid var(--border);padding:22px 16px;text-align:center;font-size:12px;color:#6b7567}
+/* 단계 목록 · 단계 · 한 문제 화면 */
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:#5e6955;margin:0 0 14px}
+.crumbs a{color:#3f5a47;text-decoration:none;font-weight:700;min-height:32px;display:inline-flex;align-items:center}
+.crumbs a:hover{text-decoration:underline}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.steprow{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;background:#fffefa;border:1px solid #dfe5d5;border-radius:16px;padding:14px 18px 14px 14px;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.steprow:hover{transform:translateY(-2px);box-shadow:0 10px 24px #3f4a3212}
+.steprow .lt{width:64px;height:64px;border-radius:18px;background:var(--deep);color:#fff;display:grid;place-items:center;font-size:32px;font-weight:800}
+.steprow h2{margin:0;font-size:21px;letter-spacing:-.4px;line-height:1.35}
+.steprow p{margin:3px 0 0;font-size:16px;color:#5e6955;line-height:1.55}
+.steprow .meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:14px;color:#5e6955;white-space:nowrap}
+.steprow .meta b{background:var(--tint);color:var(--deep);border-radius:20px;padding:4px 12px;font-size:14px}
+.panel{background:#fffefa;border:1px solid #dfe5d5;border-radius:18px;overflow:hidden}
+.panel-body{padding:18px 22px 22px;display:flex;flex-direction:column;gap:16px}
+.opts2{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn-sec{background:#fffef9;border:1px solid #d6ddce;color:#4e624c;text-decoration:none}
+a.btn{text-decoration:none}
+.qlist{list-style:none;margin:0;padding:0;border:1px solid #e5eadc;border-radius:14px;overflow:hidden}
+.qlist li+li{border-top:1px solid #e5eadc}
+.qlist a{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:12px 16px;color:inherit;text-decoration:none;min-height:64px;background:#fff}
+.qlist a:hover{background:var(--soft)}
+.qlist .n{width:36px;height:36px;border-radius:50%;background:var(--deep);color:#fff;font-weight:800;display:grid;place-items:center;font-size:17px}
+.qlist .n.k{border-radius:10px;font-size:12px;width:44px;height:40px;line-height:1.15;text-align:center}
+.qlist .ln{font-size:19px;font-weight:700;line-height:1.4}
+.qlist .ln small{display:block;font-size:15px;font-weight:400;color:#5e6955;margin-top:2px}
+.qlist .role{font-size:13px;color:var(--deep);background:var(--tint);border-radius:8px;padding:1px 8px;margin-right:8px;font-weight:700;white-space:nowrap;vertical-align:2px}
+.qlist .ok{display:inline-flex;align-items:center;gap:4px;color:#315d4f;font-weight:700;font-size:15px;white-space:nowrap}
+.qlist .ok svg{width:18px;height:18px;stroke-width:3}
+.qlist li.sep a{background:var(--soft)}
+.solo{max-width:760px;margin:0 auto}
+.solo-top{padding-top:22px}
+.strip{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;list-style:none;padding:0}
+.strip a{min-width:44px;height:44px;border-radius:12px;border:1.5px solid #c9d2c2;background:#fff;color:#4e5e48;display:grid;place-items:center;font-weight:800;font-size:17px;text-decoration:none;padding:0 10px;position:relative}
+.strip a.k{font-size:14px}
+.strip a.done{border-color:#315d4f;color:#315d4f;background:#edf4ea}
+.strip a.done::after{content:"";position:absolute;right:-3px;top:-3px;width:12px;height:12px;border-radius:50%;background:#315d4f;box-shadow:0 0 0 2px #fff}
+.strip a[aria-current]{border:3px solid var(--deep);background:var(--deep);color:#fff}
+.why{display:flex;gap:10px;align-items:center;background:var(--soft);border:1.5px solid var(--ac);border-radius:14px;padding:10px 14px;margin:0 0 12px}
+.why .tag{flex:none;margin:0}
+.why p{margin:0;font-size:20px;font-weight:700;line-height:1.45}
+.paper{background:#fff;border:1px solid #dfe4d8;border-radius:16px;box-shadow:0 8px 22px #3f4a3212;padding:16px;overflow:hidden}
+.scaler>.inner{width:712px;transform-origin:0 0}
+.navrow{display:flex;justify-content:space-between;gap:12px;margin-top:14px}
+.navrow .btn{min-height:52px;min-width:120px;font-size:16px}
+.solo .note{margin:0}
+@media (max-width:640px){.page-heading h1{font-size:27px}.btn-primary{margin-left:0}
+ .steprow{grid-template-columns:52px 1fr;gap:12px}.steprow .lt{width:52px;height:52px;font-size:26px}.steprow .meta{grid-column:2;flex-direction:row;align-items:center}
+ .qlist a{grid-template-columns:40px 1fr}.qlist .st{grid-column:2}.panel-body{padding:14px}}
+
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}
+  .site-header,.page-heading,.toolbar,.teacher,.site-footer,.noprint,.crumbs{display:none!important}
+  main{padding:0;max-width:none}
+  .sheet-wrap{background:none;padding:0;border-radius:0}
+  .outer{max-width:none;margin:0;height:auto!important;break-after:page}
+  .outer:last-child{break-after:auto}
+  .sheet{transform:none!important;zoom:1.0443;border:0;border-radius:0;box-shadow:none}
+  .cnt{display:none}
+  .opt{border-style:solid!important;color:var(--text)!important;background:#fff!important;text-decoration:none!important;border-width:1.5px!important;border-color:#6f7c6a!important}
+  .opt svg{display:none}
+  .bl{color:transparent!important;border-color:#6f7c6a!important;box-shadow:none!important}
+  .note.lock .locked{display:none}
+  .note.lock .full{display:block!important}
+}
+
+/* ---------- 여기부터 서버 연결판에서 새로 쓰는 모양(들어가기·내 활동·마치기). 색은 위의 값을 그대로 씁니다. ---------- */
+input:focus-visible{outline:3px solid #447dca;outline-offset:3px}
+.login{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.login h2{margin:0;font-size:24px;letter-spacing:-.4px;line-height:1.35}
+.login p{margin:0;font-size:18px;color:#4a5a50}
+.codein{width:100%;max-width:380px;min-height:72px;border:2px solid #6f7c6a;border-radius:12px;background:#fff;font:inherit;font-size:40px;font-weight:800;letter-spacing:10px;text-align:center;text-transform:uppercase;color:var(--text);padding:0 12px}
+.codein.pin{max-width:240px;letter-spacing:16px}
+.big{min-height:64px;min-width:160px;font-size:20px;padding:12px 24px}
+.picks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;width:100%}
+.pick{width:100%;min-height:72px;border:1.5px solid #6f7c6a;border-radius:14px;background:#fff;font-size:24px;font-weight:800;cursor:pointer;padding:8px 14px}
+.pick:hover{background:#f3f6ee}
+.lmsg{margin:0;font-size:19px;font-weight:700;color:#3d4b43;min-height:1.6em}
+.opt[aria-disabled="true"],.choice[aria-disabled="true"]{cursor:default}
+.sendfail{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fffefa;border:2px solid #5d6858;border-radius:14px;padding:8px 12px;font-size:20px;font-weight:700;color:#3d4b43}
+.sendfail .okb{min-height:56px}
+.finish{display:flex;flex-direction:column;gap:12px;margin-top:12px;background:#fffefa;border:2px solid var(--deep);border-radius:14px;padding:14px}
+.finish .q2{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;margin:0}
+.finish .q2 .tag{margin:0}
+.finish .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.choice{min-height:72px;border:2px solid var(--deep);border-radius:14px;background:#fff;color:var(--deep);font-size:22px;font-weight:800;cursor:pointer;padding:8px 12px}
+.choice:hover{background:var(--soft)}
+.finish .plain{align-self:flex-start;min-height:56px}
+</style>
+
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="../" aria-label="늘봄 처음 화면"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="20" fill="#254f45"/><path d="M32 48V29" stroke="#e6f0c9" stroke-width="4" stroke-linecap="round"/><path d="M32 35C15 35 13 19 16 16c15-1 20 8 16 19M32 29C33 13 47 12 51 15c0 12-7 17-19 14" fill="#d4e7a7"/></svg><span>늘봄<small>같은 목표, 서로 다른 자료</small></span></a>
+  <nav class="main-nav" aria-label="주 메뉴"><a href="../#/design">자료 설계</a><a href="../#/about">프로젝트</a><a href="./play.html" class="active" aria-current="page">곱셈 활동지</a><a href="../">홈</a></nav>
+  <div class="demo-badge"><span></span>프로토타입 · 가상 사례</div>
+</div></header>
+<main>
+  <section class="page-heading">
+    <div class="eyebrow">수학 · 수와 연산 · 곱셈</div>
+    <h1>곱셈 활동지</h1>
+    <p id="lede"></p>
+  </section>
+  <div id="wrap"></div>
+  <details class="teacher"><summary>출처</summary>
+    <p>내용의 순서와 용어: 2022 개정 특수교육 기본 교육과정 중학교 수학 ② 5단원 "곱셈"(국립특수교육원)을 참고했습니다. 성취기준 [9수학01-08]~[9수학01-10].<br>
+    삽화: 이 프로젝트에서 Qwen-Image 2.1로 만들고 사람이 개수를 확인한 그림입니다. 일부 임시 그림은 Fluent Emoji © Microsoft, MIT License.<br>
+    아이콘: Lucide (ISC License). 디자인: 늘봄 프로토타입의 색과 글꼴.<br>
+    이 활동지는 가상 사례입니다. 학생은 실명이 아닌 가명으로 들어가며, 푼 기록(고른 답, 틀린 횟수, 그림을 누른 횟수)은 서버에 저장되어 선생님이 봅니다.</p>
+  </details>
+</main>
+<footer class="site-footer">가상 사례 · 늘봄 프로토타입에서 만든 활동지</footer>
+
+<script>
+/*DATA*/
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const ic=(n,cls)=>'<svg '+(cls?'class="'+cls+'" ':'')+'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICON[n]||'')+'</svg>';
+// 화면에 넣는 글 중 사람이 입력한 글(가명, 문항 글, 도움말)은 HTML 로 해석되지 않게 바꿔 넣습니다.
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ==========================================================================
+   1. 서버 연결
+   ========================================================================== */
+// 서버 주소: 주소창에 ?api=http://... 가 있으면 그것을, 없으면 이 화면을 연 컴퓨터의 8080 포트를 씁니다.
+const API=(new URLSearchParams(location.search).get('api')||(location.protocol+'//'+location.hostname+':8080')).replace(/\/+$/,'');
+// 로그인 토큰과 가명은 이 탭에만(sessionStorage), 학급 코드는 다음에 다시 치지 않도록 이 기기에(localStorage) 둡니다.
+const TOKEN_KEY='neulbom.play.token',ALIAS_KEY='neulbom.play.alias',CODE_KEY='neulbom.play.joinCode';
+function load(box,k){try{return box.getItem(k);}catch(_){return null;}}
+function save(box,k,v){try{if(v==null)box.removeItem(k);else box.setItem(k,v);}catch(_){}}
+const token=()=>load(sessionStorage,TOKEN_KEY);
+
+/**
+ * 서버에 요청을 보내고 응답(JSON)을 돌려줍니다. 실패하면 다음 모양의 오류를 던집니다.
+ *   {kind:'network'}                      서버가 꺼졌거나 연결이 끊김(응답을 못 받음)
+ *   {kind:'auth', status:401}             토큰이 없거나 만료됨 → 들어가기 화면으로 돌아감
+ *   {kind:'http', status, code, detail}   그 밖의 오류 응답(code 는 서버의 ErrorCode 이름)
+ * opts.login 이 true 면(로그인 요청) 401 이 와도 들어가기 화면을 다시 그리지 않습니다.
+ */
+async function api(method,path,body,opts){
+  opts=opts||{};
+  const headers={'Accept':'application/json'};
+  if(token()&&!opts.login)headers.Authorization='Bearer '+token();
+  if(body!==undefined)headers['Content-Type']='application/json';
+  let res;
+  try{res=await fetch(API+path,{method:method,headers:headers,body:body===undefined?undefined:JSON.stringify(body)});}
+  catch(_){throw {kind:'network'};}
+  let data=null;
+  try{data=await res.json();}catch(_){}
+  if(res.ok)return data;
+  const err={kind:'http',status:res.status,code:data&&data.code,detail:data&&data.detail};
+  if(res.status===401&&!opts.login){err.kind='auth';logout('다시 들어와 주세요.');}
+  throw err;
+}
+// 같은 답을 다시 보낼 때 서버가 한 번만 기록하도록 답마다 붙이는 요청 번호.
+// crypto.randomUUID 는 https·localhost 에서만 있으므로, 없으면 난수 16바이트로 만듭니다.
+function newRequestId(){
+  if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();
+  const b=new Uint8Array(16);crypto.getRandomValues(b);
+  return Array.from(b,x=>x.toString(16).padStart(2,'0')).join('');
+}
+
+/* ==========================================================================
+   2. 화면 상태
+   ========================================================================== */
+const V={view:'login',aid:null,pos:0};   // 지금 화면: login | home | step | solo | done
+const L={step:'code',code:load(localStorage,CODE_KEY)||'',students:[],student:null,msg:'',busy:false}; // 들어가기
+let MY=null;           // 내 활동 목록(서버 응답). null = 아직 안 받음
+let CUR=null;          // 지금 푸는 회차 {assignmentId, sessionId, dan, variant, set, its}
+let LOADERR='';        // 불러오기 실패 문구
+let NOTICE='';         // 내 활동 화면에 한 번 보여 줄 문구
+let DONE=null;         // 마친 직후 "다 했습니다" 화면에 쓸 값 {report}
+const F={busy:false,failed:false,report:null};  // 마치기 전송 상태
+const ST={};           // 문항 상태: 키 = 문항 id
+
+// 문항 하나의 화면 상태. b=지금 빈칸, sel=고른 보기, off=빈칸별 틀린 값, val=맞힌 값, taps=그림 누른 횟수,
+// tapped=지금 수가 붙은 묶음, helped=도움말 열림, msg=알림 종류, hint=서버가 준 도움말,
+// sending=보내는 중, pending=보내지 못한 답(다시 보낼 때 같은 요청 번호를 씀)
+function freshState(it){return {b:0,sel:null,off:it.blanks.map(()=>[]),val:[],done:false,wrong:0,taps:0,tapped:{},helped:false,msg:'',hint:'',sending:false,pending:null};}
+function st(it){return ST[it.id]||(ST[it.id]=freshState(it));}
+
+/* 서버 응답 → 화면에서 쓰는 모양. 그림 함수(ws5)가 쓰는 이름(m, g, obj, pic ...)에 맞춥니다. */
+function toItem(x){
+  return {id:x.itemId,label:x.label,kind:x.kind,form:x.form,role:x.role,text:x.text,
+    pic:x.picture.pic,obj:x.picture.obj,m:x.picture.perGroup,g:x.picture.groupCount,handle:x.picture.handle,
+    blanks:x.blanks.map(b=>({slot:b.slot,opts:b.options}))};
+}
+// 이어 하기: 서버가 준 문항별 결과(ItemProgress)로 화면 상태를 되살립니다.
+function restore(it,p){
+  const s=freshState(it);
+  if(!p)return s;
+  s.b=p.currentBlank;s.done=p.status==='CORRECT';s.wrong=p.wrongCount;s.taps=p.tapCount;s.helped=p.hintOpened;
+  s.val=p.solvedValues.slice();                                   // 이미 맞힌 빈칸의 값(학생이 낸 값)
+  if(!s.done&&s.off[s.b])s.off[s.b]=p.triedValues.slice();        // 지금 빈칸에서 틀린 값 → 그 보기를 못 누름
+  return s;
+}
+// 묶음마다 화면에만 쓰는 값(배경 그림, 교과서 쪽수). 묶음의 글(제목, 지시문, 정리 문장)은 서버가 줍니다.
+const UNIT_EXTRA={
+ '가':{scene:'scene_fruit',pp:'138~143쪽',book:'1. 묶어 세기와 곱셈식'},
+ '나':{scene:'scene_stationery',pp:'144~145쪽',book:'1. 묶어 세기와 곱셈식'},
+ '다':{scene:'scene_bakery',pp:'150~171쪽',book:'2. 곱셈구구(1), 3. 곱셈구구(2)'},
+ '라':{scene:'scene_store',pp:'174~177쪽',book:'단원 확장',openH:104},
+ '마':{scene:null,pp:'174~177쪽',book:'단원 확장'}};
+function toSet(u){
+  const x=UNIT_EXTRA[u.label]||{};
+  return {id:esc(u.label),place:esc(u.place),theme:/^[a-z]+$/.test(u.theme)?u.theme:'green',title:esc(u.title),
+    open:esc(u.openText||''),instr:u.instruction||'',sum:u.summary||'',   // sum 은 <b> 가 든 묶음 설명(서버 시드)
+    scene:x.scene||null,pp:x.pp||'',book:x.book||'',openH:x.openH};
+}
+function setSession(r){
+  const its=r.items.map(toItem),byId={};
+  r.results.forEach(p=>{byId[p.itemId]=p;});
+  its.forEach(it=>{ST[it.id]=restore(it,byId[it.id]);});
+  CUR={assignmentId:r.assignmentId,sessionId:r.sessionId,dan:r.dan,variant:r.variant,set:toSet(r.unit),its:its};
+  F.busy=false;F.failed=false;F.report=null;
+}
+const danLabel=(dan,variant)=>(dan!=null?' · '+dan+'단':'')+(variant?' · 한 번 더':'');
+
+/* ==========================================================================
+   3. 그림 (ws5.src.html 과 같음)
+   ========================================================================== */
+const UNITW={tangerine:'개',donut:'개',can:'개',cupnoodle:'개',kimbap:'개',ball:'개',egg:'개',chair:'개',pencil:'자루',day:'일'};
+const SINGLE={tangerine:'tangerine',pencil:'pencil',donut:'donut',can:'juice',cupnoodle:'cupnoodle',kimbap:'kimbap',ball:'ball',egg:'egg',chair:'chair'};
+const FALLN={tangerine:'tangerine',pencil:'pencil',donut:'donut',can:'can',cupnoodle:'cupnoodle',kimbap:'onigiri',ball:'ball',egg:'egg',chair:'chair'};
+const KO={tangerine:'귤',pencil:'연필',donut:'도넛',can:'음료수',cupnoodle:'컵라면',kimbap:'삼각김밥',ball:'공',egg:'달걀',chair:'의자',day:'날'};
+const GRP={bag:'봉지',bundle:'묶음',box:'상자',pack:'묶음',row:'줄',tray:'판',week:'주'};
+const A=n=>ART[n];
+const img=(a,alt)=>'<img src="'+a.u+'" width="'+a.w+'" height="'+a.h+'" alt="'+(alt||'')+'">';
+const single=o=>A(SINGLE[o])||FALL[FALLN[o]]||null;
+const simg=(s,extra)=>'<img src="'+s.u+'" width="'+Math.round(s.w)+'" height="'+Math.round(s.h)+'" alt=""'+(extra||'')+'>';
+if(A('counter'))document.documentElement.style.setProperty('--counter','url('+A('counter').u+')');
+if(A('shelf')){document.documentElement.style.setProperty('--shelf','url('+A('shelf').u+')');document.documentElement.classList.add('hasshelf');}
+const bold=t=>t.replace(/(\d+(?:천 원|개씩|자루씩|명씩|봉지|묶음|줄|판|주|일|개|명)?)/g,'<b>$1</b>');
+
+// 한 묶음(용기와 그 안의 물건)의 HTML. 생성 삽화가 있으면 그것을, 없으면 임시 그림을 쓴다.
+function unitArt(it){
+  const m=it.m,o=it.obj;
+  const named={bag:'bag_tangerine_'+m,bundle:'pencil_bundle_'+m,pack:(o==='can'?'juice_pack_':'cupnoodle_pack_')+m,tray:'egg_carton_'+m}[it.pic];
+  return named?A(named):null;
+}
+function unitInner(it){
+  const m=it.m,o=it.obj,ua=unitArt(it);
+  if(ua)return img(ua,KO[o]+' '+m+UNITW[o]);
+  const s=single(o);if(!s)return '';
+  if(it.pic==='box'){
+    const cols={1:1,2:2,3:3,4:2,5:3,6:3,7:3,8:4,9:3}[m],shape={1:'square',2:'long',3:'long3',4:'square',5:'square',6:'wide',7:'square',8:'long',9:'square'}[m];
+    const rows=Math.ceil(m/cols),box=A('box_'+shape);
+    let cells='';for(let i=0;i<m;i++){
+      let pos='';if(m===5)pos=' style="grid-column:'+[1,3,2,1,3][i]+';grid-row:'+[1,1,2,3,3][i]+'"';
+      if(m===7)pos=' style="grid-column:'+[1,2,3,2,1,2,3][i]+';grid-row:'+[1,1,1,2,3,3,3][i]+'"';
+      cells+=simg(s,pos);}
+    const r=(m===5||m===7)?3:rows;
+    return '<div class="boxu'+(box?'':' css')+'" style="grid-template-columns:repeat('+cols+',1fr);grid-template-rows:repeat('+r+',1fr);--ar:'+(cols/r).toFixed(3)+(box?';background-image:url('+box.u+')':'')+'">'+cells+'</div>';
+  }
+  const cols=m<=3?m:Math.ceil(m/2);
+  let cells='';for(let i=0;i<m;i++)cells+=simg(s);
+  return '<div class="fb" style="grid-template-columns:repeat('+cols+',1fr)">'+cells+'</div>';
+}
+function badge(it,k){ // k번째 묶음을 눌렀을 때 붙는 수
+  const s=st(it);if(!s.tapped[k])return '';
+  const order=Object.keys(s.tapped).map(Number).sort((a,b)=>s.tapped[a]-s.tapped[b]),pos=order.indexOf(k);
+  const hi=(pos+1)*it.m,lo=pos*it.m+1;
+  const txt=it.handle?String(hi):(it.m<=3?Array.from({length:it.m},(_,j)=>lo+j).join(' '):lo+'~'+hi);
+  return '<span class="cnt">'+txt+'</span>';
+}
+function picture(it,wide){
+  const g=it.g,m=it.m,o=it.obj,gl=GRP[it.pic]||'묶음';
+  if(it.pic==='week'){
+    let h='<div class="cal"><i></i>'+['일','월','화','수','목','금','토'].map(d=>'<i>'+d+'</i>').join('');
+    for(let k=0;k<g;k++){h+='<button class="wk" type="button" data-u="'+k+'" aria-label="'+(k+1)+'번째 주"><span class="lab" style="position:relative">'+(k+1)+'주'+badge(it,k)+'</span>'+'<span class="d"></span>'.repeat(7)+'</button>';}
+    return '<div class="stage flat" style="padding:14px 12px">'+h+'</div></div>';
+  }
+  if(it.pic==='row'){
+    const s=single(o),W=wide?640:284,gap=m>=5?8:12,tall=s&&s.h/s.w>1.25,iw=Math.max(26,Math.min(wide?(tall?(g<=4?31:38):(g<=4?38:46)):(tall?32:40),Math.floor((W-60-gap*(m-1))/m))),sw=Math.min(W,m*(iw+gap)+110);
+    let h='';for(let k=0;k<g;k++){h+='<div class="trow shelf" style="padding-top:'+(k?3:6)+'px;width:'+sw+'px;max-width:calc(100% - 20px);margin:0 auto"><button type="button" class="u row" data-u="'+k+'" aria-label="'+(k+1)+'번째 줄" style="--iw:'+iw+'px;--gap:'+gap+'px">'+(s?simg(s).repeat(m):'')+badge(it,k)+'</button></div>';}
+    return '<div class="stage flat" style="gap:0;padding:4px 0 8px">'+h+'</div>';
+  }
+  // 묶음 그림을 계산대(또는 흰 바탕) 위에 줄지어 놓는다
+  const ua0=unitArt(it),slim=!!(ua0&&ua0.w/ua0.h<0.5);
+  const flat=it.pic==='box',maxRow=slim?(wide?g:Math.min(g,8)):(wide?(g<=7?g:Math.ceil(g/2)):(g<=4?g:(g<=6?3:Math.ceil(g/2))));
+  const rows=Math.ceil(g/maxRow),W=wide?656:296,gap=flat?10:(slim&&g>5&&!wide?7:(g>=6&&wide?10:12));
+  const per=Math.min(maxRow,g),base={bag:wide?96:76,bundle:wide?78:64,box:wide?100:86,pack:wide?150:128,tray:wide?150:120}[it.pic]||80;
+  const ua=unitArt(it),maxH=wide?136:126;
+  let uw=Math.max(40,Math.min(base,Math.floor((W-gap*(per-1))/per)));
+  if(ua)uw=Math.max(26,Math.min(uw,Math.round(maxH*ua.w/ua.h)));   // 길쭉한 그림(연필 다발)은 높이로 맞춘다
+  let h='',k=0;
+  for(let r=0;r<rows;r++){
+    const n=Math.min(maxRow,g-k);let us='';
+    for(let j=0;j<n;j++,k++)us+='<button type="button" class="u" data-u="'+k+'" aria-label="'+(k+1)+'번째 '+gl+'" style="--uw:'+uw+'px">'+unitInner(it)+badge(it,k)+'</button>';
+    const th=Math.max(34,Math.min(48,Math.round(uw*0.5)));
+    h+='<div class="trow'+(flat?'':' table')+'" style="--gap:'+(slim?(g>5&&!wide?7:22):gap)+'px;--th:'+th+'px;--stand:'+Math.round(th*0.42)+'px">'+us+'</div>';
+  }
+  return '<div class="stage'+(flat?' mat':'')+'">'+h+'</div>';
+}
+
+/* ==========================================================================
+   4. 답 줄
+   ========================================================================== */
+function blank(it,i){
+  const s=st(it),v=s.val[i];
+  return '<span class="bl'+(v!=null?' ok':(i===s.b&&!s.done?' on':''))+'">'+(v!=null?v:'')+'</span>';
+}
+function equation(it){
+  const u=UNITW[it.obj]||'개',m=it.m,g=it.g;
+  if(it.kind==='count')return '<div class="eq">모두 '+blank(it,0)+' <small>'+u+'</small></div>';
+  if(it.kind==='build'&&it.form==='add')return '<div class="eq'+(g>=5?' long':'')+'">'+Array(g).fill(m).join(' + ')+' = '+blank(it,0)+' <small>'+u+'</small></div>';
+  if(it.kind==='mul')return '<div class="eq">'+blank(it,0)+' × '+blank(it,1)+' = '+blank(it,2)+' <small>'+u+'</small></div>';
+  return '<div class="eq">'+m+' × '+g+' = '+blank(it,0)+' <small>'+u+'</small></div>';
+}
+// 보기 줄. 다 푼 문항은 마지막 빈칸의 보기에서 "학생이 맞힌 값"에 표시합니다(화면은 정답을 모름).
+// 보내는 중이거나 보내지 못한 답이 있으면 보기를 바꿀 수 없게 막습니다(눌러도 반응 없음, 모양은 그대로).
+function options(it){
+  const s=st(it),last=it.blanks.length-1;
+  if(s.done){const mine=s.val[last];return '<div class="opts">'+it.blanks[last].opts.map(v=>'<button class="opt'+(v===mine?' right':' rest')+'" type="button" disabled>'+(v===mine?ic('check'):'')+v+'</button>').join('')+'<span></span></div>';}
+  const b=it.blanks[s.b],lock=s.sending||!!s.pending;
+  return '<div class="opts" role="group" aria-label="보기">'+b.opts.map(v=>'<button class="opt" type="button" data-v="'+v+'" aria-pressed="'+(s.sel===v)+'"'+(s.off[s.b].includes(v)?' disabled':(lock?' aria-disabled="true"':''))+'>'+v+'</button>').join('')+
+    '<button class="okb noprint" type="button" data-ok="1"'+(s.sel==null||lock?' disabled':'')+(s.sending?' aria-busy="true"':'')+'>확인</button></div>'+
+    (s.pending?'<div class="sendfail"><span role="status">보내지 못했습니다.</span><button class="okb" type="button" data-resend="1">다시 보내기</button></div>':'');
+}
+function message(it){
+  const s=st(it);
+  if(s.msg==='ok'||s.msg==='next')return '';
+  if(s.msg==='retry')return '<div class="msg retry noprint" role="status">'+ic('rotate-ccw')+'다시 해 봅시다.'+(s.hint?' '+esc(s.hint):'')+'</div>';
+  return '<div class="msg noprint" role="status"></div>';
+}
+function okmark(it,wide){
+  const s=st(it);
+  if(s.done)return '<span class="okm noprint'+(wide?' txt':'')+'" role="status">'+ic('check')+'<span'+(wide?'':' class="sr"')+'>맞았습니다.</span></span>';
+  if(s.msg==='next')return '<span class="sr" role="status">맞았습니다. 다음 빈칸을 골라 봅시다.</span>';
+  return '';
+}
+function card(it,n,wide){
+  const s=st(it);
+  return '<section class="card'+(wide?' wide':'')+(s.done?' done':'')+'" data-k="'+it.id+'">'+
+    '<div class="chead"><span class="num">'+n+'</span><p class="q">'+bold(esc(it.text))+'</p></div>'+
+    '<div class="pic">'+picture(it,wide)+message(it)+'</div><div class="ansrow">'+equation(it)+okmark(it,wide)+
+    ('speechSynthesis' in window?'<button class="snd noprint" type="button" data-say="1" aria-label="'+n+'번 문제 읽어 주기">'+ic('volume-2')+'</button>':'')+'</div>'+options(it)+'</section>';
+}
+
+/* ==========================================================================
+   5. 알아보기, 정리 (ws5.src.html 과 같음)
+   ========================================================================== */
+function note(set,it,open){
+  const m=it.m,g=it.g,u=UNITW[it.obj]||'개',mas=A('mascot_point')||A('mascot_wave');
+  let full='';
+  if(set.id==='가')full='<p>'+GRP[it.pic]+'마다 <b>'+m+'씩 뛰어</b> 셀 수 있습니다.</p><div class="eq long">'+Array.from({length:g},(_,i)=>m*(i+1)).join(' → ')+'</div>';
+  if(set.id==='나')full='<p>'+m+'을 '+g+'번 더한 것을 <b>'+m+' × '+g+'</b>이라고 씁니다. '+m+' × '+g+' = '+m*g+'이라 쓰고, '+m+' 곱하기 '+g+'은 '+m*g+'이라고 읽습니다. '+m+'의 '+g+'배입니다.</p>';
+  if(set.id==='다')full='<p>상자가 하나 늘어날 때마다 <b>'+m+'씩</b> 커집니다. 앞의 답에 '+m+'을 더하면 됩니다.</p><div class="eq long">'+m+' × '+(g-1)+' = '+m*(g-1)+' → '+m+' × '+g+' = '+m*g+'</div>';
+  if(set.id==='라')full='<p>문제에 나온 수를 모두 쓰지 않을 때도 있습니다. <b>몇 개씩, 몇 묶음</b>인지 먼저 찾습니다.</p>';
+  const locked='<p class="locked">'+esc(it.label.slice(1))+'번을 풀면 알아보기가 열립니다.</p>';
+  return '<div class="note'+(open?'':' lock')+'">'+(mas?'<img class="m" src="'+mas.u+'" alt="">':'')+'<div class="t"><span class="tag">알아보기</span>'+
+    (open?full:locked+'<div class="full" style="display:none">'+full+'</div>')+'</div></div>';
+}
+function summary(set,its,open){
+  const mas=A('mascot_cheer')||A('mascot_wave');let t=set.sum;
+  if(set.id==='다'){const n=its[0].m;t='이것이 <b>'+n+'단 곱셈구구</b>입니다. 1쪽의 표를 모두 채워 봅시다.';}
+  const locked='<p class="locked">문제를 모두 풀면 정리가 열립니다.</p>';
+  const full='<p>'+t+'</p><p style="font-size:15px;color:#4a5a50">교과서 제재: '+set.book+' ('+set.pp+')</p>';
+  return '<div class="note'+(open?'':' lock')+'">'+(mas?'<img class="m" src="'+mas.u+'" alt="">':'')+'<div class="t"><span class="tag">정리</span>'+
+    (open?full:locked+'<div class="full" style="display:none">'+full+'</div>')+'</div></div>';
+}
+function tableHTML(its,all){
+  const n=its[0].m,solved={1:n};its.forEach(i=>{if(st(i).done||all)solved[i.g]=n*i.g;});
+  if(all)for(let k=1;k<=9;k++)solved[k]=n*k;
+  let h='<div class="tbl"'+(all?' style="margin-top:8px"':'')+'><span class="h">'+n+' ×</span>';for(let k=1;k<=9;k++)h+='<span class="h">'+k+'</span>';
+  h+='<span>곱</span>';for(let k=1;k<=9;k++)h+='<span>'+(solved[k]||'')+'</span>';
+  return h+'</div>';
+}
+function openBox(set,its){
+  const sc=A(set.scene),it=its[0];let on='';
+  const ua=unitArt(it),ow=ua?Math.round(Math.min(it.pic==='pack'||it.pic==='tray'?120:70,94*ua.w/ua.h)):(it.pic==='box'?78:66);
+  for(let i=0;i<2;i++)on+='<span style="width:'+ow+'px;display:block;line-height:0">'+unitInner(it).replace('<img ','<img style="width:100%;height:auto" ')+'</span>';
+  return '<div class="open"'+(set.openH?' style="height:'+set.openH+'px"':'')+'>'+(sc?'<img class="bg" src="'+sc.u+'" alt="">':'')+'<div class="onc">'+on+'</div><div class="bubble"><span class="tag">생각 열기</span>'+set.open+'</div></div>';
+}
+/* ---------- 문제마다 이 문제에서 하는 일 (화면에 보이는 한 줄) ---------- */
+const LINE={
+ '가':['귤을 하나씩 세어 봅니다','봉지가 하나 늘었습니다','봉지가 또 하나 늘었습니다','봉지가 많아졌습니다. 하나씩 세면 오래 걸립니다','봉지마다 같은 수씩 뛰어 세어 봅니다','한 봉지에 든 귤이 많아졌습니다','혼자서 묶어 세어 봅니다'],
+ '나':['같은 수를 더하는 식으로 나타냅니다','묶음이 늘면 덧셈식이 길어집니다','덧셈식이 더 길어집니다','묶음이 많아졌습니다. 덧셈식이 아주 깁니다','같은 식을 곱셈식으로 짧게 씁니다','묶음 수가 바뀐 곱셈식입니다','한 묶음의 수가 바뀐 곱셈식입니다'],
+ '다':['상자 2개의 도넛 수를 구합니다','상자가 하나 늘면 몇 개가 많아질까요','상자가 또 하나 늘었습니다','상자가 많아졌습니다. 다 세면 오래 걸립니다','앞의 답에 한 상자만큼 더합니다','앞의 답에 한 상자만큼 더합니다','표의 빈칸을 채웁니다'],
+ '라':['몇 개씩 몇 묶음인지 곱셈식으로 씁니다','묶음 수가 바뀝니다','묶음 대신 줄로 놓였습니다','줄이 많아졌습니다','문제에 필요 없는 수가 섞여 있습니다','한 줄의 수가 바뀝니다','다른 물건으로 해 봅니다'],
+ '마':['묶어 세기','곱셈식','곱셈구구','생활 속 곱셈','생활 속 곱셈: 달력','생활 속 곱셈: 필요 없는 수']};
+const DESC={'가':'귤 봉지를 하나씩 세다가, 봉지가 많아지면 묶어 세는 방법을 배웁니다.','나':'같은 수를 거듭 더하는 덧셈식이 길어지면 곱셈식으로 짧게 씁니다.',
+ '다':'상자가 하나씩 늘어날 때 도넛이 몇 개씩 많아지는지 보고 곱셈구구를 만듭니다.','라':'편의점 물건에서 몇 개씩 몇 묶음인지 찾아 곱셈식을 세웁니다.','마':'앞의 네 단계를 한 문제씩 섞어 풉니다.'};
+const ROLE={'도입':'시작','전개':'이어서','약한 두통':'막히는 곳','꼬기':'새 방법','마무리':'혼자 해 보기','섞기':'섞어 풀기'};
+function seqOf(set,its){const q=its.map((it,i)=>({t:'q',i:i}));if(set.id!=='마'){const at=set.id==='라'?4:3;q.splice(at+1,0,{t:'note',at:at});}q.push({t:'sum'});return q;}
+const themeCls=set=>'t-'+set.theme;
+const base=()=>'#/a/'+CUR.assignmentId;   // 지금 활동의 주소 앞부분
+function crumbs(set,last){return '<nav class="crumbs" aria-label="위치"><a href="#/">내 활동</a>'+(set?' › <a href="'+base()+'">'+set.id+'. '+set.place+'</a>':'')+(last?' › <span>'+last+'</span>':'')+'</nav>';}
+function band(set,mas){
+  const m=A(mas)||A('mascot_wave');
+  return '<div class="band"><div class="step">'+set.id+'</div><div><span class="kick">수학 5단원 곱셈 · '+set.place+danLabel(CUR.dan,CUR.variant)+'</span><h2>'+set.title+'</h2></div>'+(m?'<img class="mas" src="'+m.u+'" alt="">':'')+'</div>';
+}
+// 새 화면(들어가기, 다 했습니다)의 머리띠: 단계 글자 칸 없이 작은 글 + 제목 + 마스코트.
+function plainBand(kick,title,mas){
+  const m=A(mas)||A('mascot_wave');
+  return '<div class="band"><div><span class="kick">'+kick+'</span><h2>'+title+'</h2></div>'+(m?'<img class="mas" src="'+m.u+'" alt="">':'')+'</div>';
+}
+const sayBtn=(text,label)=>'speechSynthesis' in window?'<button class="snd" type="button" data-say-text="'+esc(text)+'" aria-label="'+label+'">'+ic('volume-2')+'</button>':'';
+
+/* ==========================================================================
+   6. 화면
+   ========================================================================== */
+const lmsg=t=>'<p class="lmsg" role="status">'+esc(t)+'</p>';
+
+/* 들어가기: 학급 코드 → 학생 고르기 → (PIN 이 있으면) 번호 4자리 */
+function viewLogin(){
+  let body='';
+  if(L.step==='code'){
+    body='<form class="login" data-form="code" novalidate><h2>학급 코드를 넣어 봅시다</h2><p>선생님이 알려 준 6자리 코드입니다.</p>'+
+      '<label class="sr" for="joincode">학급 코드</label><input id="joincode" class="codein" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" value="'+esc(L.code)+'">'+
+      '<button class="btn btn-primary big" style="margin-left:0" type="submit"'+(L.busy?' disabled':'')+'>다음 ›</button>'+lmsg(L.msg)+'</form>';
+  }else if(L.step==='pick'){
+    body='<div class="login"><h2>내 이름을 눌러 봅시다</h2><p>학급 코드 '+esc(L.code)+'</p>'+
+      (L.students.length?'<ul class="picks">'+L.students.map(s=>'<li><button class="pick" type="button" data-pick="'+s.id+'"'+(L.busy?' disabled':'')+'>'+esc(s.alias)+'</button></li>').join('')+'</ul>'
+        :'<p>이 학급에는 아직 학생이 없습니다. 선생님께 알려 주세요.</p>')+
+      '<button class="btn btn-sec big" type="button" data-back="code">‹ 학급 코드 다시 넣기</button>'+lmsg(L.msg)+'</div>';
+  }else{
+    body='<form class="login" data-form="pin" novalidate><h2>'+esc(L.student.alias)+', 번호 4자리를 넣어 봅시다</h2>'+
+      '<label class="sr" for="pin">번호 4자리</label><input id="pin" class="codein pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off">'+
+      '<button class="btn btn-primary big" style="margin-left:0" type="submit"'+(L.busy?' disabled':'')+'>들어가기 ›</button>'+
+      '<button class="btn btn-sec big" type="button" data-back="pick">‹ 다른 이름 고르기</button>'+lmsg(L.msg)+'</form>';
+  }
+  $('wrap').innerHTML='<section class="panel t-green">'+plainBand('곱셈 활동지','들어가기','mascot_wave')+'<div class="panel-body">'+body+'</div></section>';
+  const input=$('joincode')||$('pin');
+  if(input&&!L.busy)input.focus();
+}
+/* 불러오는 중 / 불러오기 실패 */
+function viewLoading(){
+  $('wrap').innerHTML='<section class="panel"><div class="panel-body">'+(LOADERR
+    ?lmsg(LOADERR)+'<div class="opts2"><button class="btn btn-primary big" style="margin-left:0" type="button" data-reload="1">다시 해 보기</button><a class="btn btn-sec big" href="#/">내 활동으로</a></div>'
+    :lmsg('불러오는 중입니다.'))+'</div></section>';
+}
+/* 내 활동: 지금의 단계 목록(viewHome)과 같은 모양의 줄 */
+function viewHome(){
+  if(!MY){viewLoading();return;}
+  const rows=MY.map(a=>{const set=toSet(a.unit);
+    return '<li><a class="steprow '+themeCls(set)+'" href="#/a/'+a.assignmentId+'"><span class="lt">'+set.id+'</span><span><h2>'+set.id+'단계 · '+set.title+danLabel(a.dan,a.variant)+'</h2><p>'+(DESC[set.id]||'')+'</p></span>'+
+      '<span class="meta"><b>'+set.place+'</b><span>문제 '+a.itemCount+'개</span></span></a></li>';}).join('');
+  $('wrap').innerHTML=(NOTICE?lmsg(NOTICE):'')+(MY.length?'<ol class="steps">'+rows+'</ol>'
+    :'<section class="panel"><div class="panel-body">'+lmsg('아직 받은 활동이 없습니다. 선생님께 알려 주세요.')+'</div></section>');
+  NOTICE='';
+}
+/* 한 단계: 생각 열기 + 문제 목록 (인쇄 버튼과 단·"한 번 더" 선택은 뺌) */
+function viewStep(){
+  const set=CUR.set,its=CUR.its,seq=seqOf(set,its);
+  const rows=seq.map((x,k)=>{
+    if(x.t==='q'){const it=its[x.i],s=st(it);return '<li><a href="'+base()+'/'+k+'"><span class="n">'+(x.i+1)+'</span><span class="ln"><span class="role">'+esc(ROLE[it.role]||it.role)+'</span>'+((LINE[set.id]||[])[x.i]||'')+'<small>'+esc(it.text)+'</small></span><span class="st">'+(s.done?'<span class="ok">'+ic('check')+'풀었음</span>':'')+'</span></a></li>';}
+    if(x.t==='note')return '<li class="sep"><a href="'+base()+'/'+k+'"><span class="n k">알아<br>보기</span><span class="ln">'+(x.at+1)+'번을 풀고 새 방법을 알아봅니다</span><span class="st"></span></a></li>';
+    return '<li class="sep"><a href="'+base()+'/'+k+'"><span class="n k">정리</span><span class="ln">이 단계에서 배운 방법을 정리합니다</span><span class="st"></span></a></li>';
+  }).join('');
+  $('wrap').innerHTML=crumbs(set)+'<section class="panel '+themeCls(set)+'">'+band(set,'mascot_wave')+'<div class="panel-body">'+
+    (set.scene?openBox(set,its):'')+
+    '<div class="opts2"><a class="btn btn-primary" style="margin-left:0" href="'+base()+'/0">1번부터 풀기 ›</a></div>'+
+    '<ol class="qlist">'+rows+'</ol></div></section>';
+}
+/* 마치기: 정리 화면 아래. 문제를 모두 풀었을 때만 보입니다. */
+function finishBox(){
+  const dis=F.busy?' disabled':'';
+  return '<div class="finish" role="group" aria-labelledby="fq"><p class="q2" id="fq"><span class="tag">돌아보기</span>어떻게 했나요?'+
+    sayBtn('어떻게 했나요? 혼자서 했습니다. 도움을 받아 했습니다.','돌아보기 읽어 주기')+'</p>'+
+    '<div class="row"><button class="choice" type="button" data-finish="ALONE"'+dis+'>혼자서 했습니다</button><button class="choice" type="button" data-finish="HELPED"'+dis+'>도움을 받아 했습니다</button></div>'+
+    '<button class="btn btn-sec plain" type="button" data-finish=""'+dis+'>그냥 마치기</button>'+
+    (F.failed?'<div class="sendfail"><span role="status">보내지 못했습니다.</span><button class="okb" type="button" data-finish-retry="1">다시 보내기</button></div>':'')+'</div>';
+}
+/* 한 문제(또는 알아보기·정리) */
+function viewSolo(){
+  const set=CUR.set,its=CUR.its,seq=seqOf(set,its),k=Math.max(0,Math.min(V.pos,seq.length-1)),x=seq[k];
+  const strip='<ol class="strip" aria-label="이 단계의 순서">'+seq.map((y,j)=>{
+    const lab=y.t==='q'?String(y.i+1):(y.t==='note'?'알아보기':'정리'),done=y.t==='q'&&st(its[y.i]).done;
+    return '<li><a href="'+base()+'/'+j+'" class="'+(y.t==='q'?'':'k')+(done?' done':'')+'"'+(j===k?' aria-current="step"':'')+' aria-label="'+(y.t==='q'?lab+'번 문제':lab)+(done?', 풀었음':'')+'">'+lab+'</a></li>';}).join('')+'</ol>';
+  const allDone=its.every(i=>st(i).done);
+  let why='',body='',label='';
+  if(x.t==='q'){const it=its[x.i];label=(x.i+1)+'번';why='<div class="why"><span class="tag">'+esc(ROLE[it.role]||it.role)+'</span><p>'+((LINE[set.id]||[])[x.i]||'')+'</p></div>';
+    body=(set.id==='다'?tableHTML(its,false).replace('class="tbl"','class="tbl" style="margin-bottom:12px"'):'')+card(it,x.i+1,true);}
+  else if(x.t==='note'){label='알아보기';body=note(set,its[x.at],st(its[x.at]).done);}
+  else{label='정리';body=summary(set,its,allDone)+(allDone?finishBox():'');}
+  const cur=x.t==='q'&&st(its[x.i]).done;
+  const prev=k>0?'<a class="btn btn-sec" href="'+base()+'/'+(k-1)+'">‹ 이전</a>':'<a class="btn btn-sec" href="'+base()+'">‹ 목록</a>';
+  const nl=k<seq.length-1?(seq[k+1].t==='q'?'다음 문제':(seq[k+1].t==='note'?'알아보기':'정리')):'';
+  const next=k<seq.length-1?'<a class="btn '+(cur||x.t!=='q'?'btn-primary':'btn-sec')+'" style="margin-left:auto" href="'+base()+'/'+(k+1)+'">'+nl+' ›</a>'
+    :'<a class="btn '+(allDone?'btn-sec':'btn-primary')+'" style="margin-left:auto" href="#/">내 활동으로 ›</a>';
+  $('wrap').innerHTML='<div class="solo-top"></div>'+crumbs(set,label)+'<div class="solo '+themeCls(set)+'">'+strip+why+'<div class="paper"><div class="scaler"><div class="inner">'+body+'</div></div></div><div class="navrow">'+prev+next+'</div></div>';
+}
+/* 다 했습니다 */
+function viewDone(){
+  const mas=A('mascot_cheer')||A('mascot_wave');
+  const said=DONE&&DONE.report==='ALONE'?'혼자서 했습니다.':(DONE&&DONE.report==='HELPED'?'도움을 받아 했습니다.':'');
+  $('wrap').innerHTML='<section class="panel t-green">'+plainBand('곱셈 활동지','다 했습니다','mascot_cheer')+'<div class="panel-body">'+
+    '<div class="note">'+(mas?'<img class="m" src="'+mas.u+'" alt="">':'')+'<div class="t"><p role="status" style="font-size:26px;font-weight:800">다 했습니다.</p>'+(said?'<p>'+said+'</p>':'')+'</div></div>'+
+    '<div class="opts2"><a class="btn btn-primary big" style="margin-left:0" href="#/">내 활동으로 ›</a></div></div></section>';
+}
+function build(){
+  const v=V.view;
+  document.querySelector('.page-heading').style.display=v==='solo'?'none':'';
+  const alias=load(sessionStorage,ALIAS_KEY);
+  const lede={login:'선생님이 알려 준 학급 코드로 들어갑니다.',home:(alias?esc(alias)+'의 활동입니다. ':'')+'하나를 골라 풀어 봅니다.'}[v]||'';
+  $('lede').innerHTML=lede;$('lede').style.display=lede?'':'none';
+  if(v==='login')viewLogin();
+  else if(v==='home')viewHome();
+  else if(v==='done')viewDone();
+  else if(!CUR||CUR.assignmentId!==V.aid)viewLoading();
+  else if(v==='step')viewStep();
+  else viewSolo();
+  fit();
+}
+
+/* ==========================================================================
+   7. 주소(#)에 따라 화면 고르기
+     #/            내 활동            #/a/{활동 id}       단계 화면
+     #/a/{id}/{k}  k번째 칸(문제·알아보기·정리)            #/done   다 했습니다
+   토큰이 없으면 주소와 상관없이 들어가기 화면을 보이고, 들어간 뒤 같은 주소로 돌아옵니다.
+   ========================================================================== */
+async function route(){
+  const m=(location.hash||'#/').match(/^#\/(?:(done)|a\/(\d+)(?:\/(\d+))?)?/)||[];
+  if(!token()){V.view='login';build();return;}
+  if(m[1]){V.view='done';build();return;}
+  if(m[2]==null){V.view='home';build();await loadMy();return;}
+  V.aid=+m[2];V.view=m[3]!=null?'solo':'step';V.pos=m[3]!=null?+m[3]:0;
+  build();
+  await loadSession(V.aid);
+}
+// 내 활동 목록을 받아 옵니다(이미 받은 목록이 있으면 그것을 보이면서 새로 받음).
+async function loadMy(){
+  LOADERR='';
+  try{MY=await api('GET','/api/student/assignments');}
+  catch(e){if(e.kind==='auth')return;if(!MY)LOADERR=e.kind==='network'?'서버에 연결하지 못했습니다. 잠시 뒤 다시 해 봅시다.':'활동을 불러오지 못했습니다.';}
+  if(V.view==='home')build();
+}
+// 회차 시작/이어 하기. 같은 활동을 이미 불러왔으면 다시 부르지 않습니다.
+async function loadSession(aid){
+  if(CUR&&CUR.assignmentId===aid)return;
+  CUR=null;LOADERR='';
+  try{setSession(await api('POST','/api/student/assignments/'+aid+'/sessions'));}
+  catch(e){
+    if(e.kind==='auth')return;
+    LOADERR=e.kind==='network'?'서버에 연결하지 못했습니다. 잠시 뒤 다시 해 봅시다.'
+      :(e.code==='ASSIGNMENT_CLOSED'?'끝난 활동입니다. 내 활동에서 다른 활동을 골라 봅시다.':'활동을 찾지 못했습니다. 내 활동에서 다시 골라 봅시다.');
+  }
+  if(V.aid===aid&&V.view!=='home')build();
+}
+function reload(){if(V.view==='home'){MY=null;build();loadMy();}else{CUR=null;build();loadSession(V.aid);}}
+function logout(msg){
+  save(sessionStorage,TOKEN_KEY,null);save(sessionStorage,ALIAS_KEY,null);
+  MY=null;CUR=null;L.step='code';L.busy=false;L.msg=msg||'';V.view='login';build();
+}
+
+/* ==========================================================================
+   8. 조작
+   ========================================================================== */
+function speak(text){try{speechSynthesis.cancel();const t=new SpeechSynthesisUtterance(text);t.lang='ko-KR';t.rate=0.9;speechSynthesis.speak(t);}catch(_){ }}
+function find(id){return CUR&&CUR.its.find(i=>i.id===id);}
+
+// 들어가기 1: 학급 코드로 학생 목록 받기
+async function submitCode(){
+  if(L.code.length!==6){L.msg='학급 코드 6자리를 모두 넣어 봅시다.';build();return;}
+  L.busy=true;L.msg='';build();
+  try{
+    L.students=await api('GET','/api/public/classrooms/'+encodeURIComponent(L.code)+'/students',undefined,{login:true});
+    save(localStorage,CODE_KEY,L.code);L.step='pick';
+  }catch(e){
+    L.msg=e.kind==='network'?'서버에 연결하지 못했습니다. 잠시 뒤 다시 눌러 봅시다.':'학급 코드를 찾지 못했습니다. 코드를 다시 확인해 봅시다.';
+  }
+  L.busy=false;build();
+}
+// 들어가기 2·3: 학생 로그인
+async function studentLogin(pin){
+  L.busy=true;L.msg='';build();
+  try{
+    const r=await api('POST','/api/auth/student/login',{joinCode:L.code,studentId:L.student.id,pin:pin},{login:true});
+    save(sessionStorage,TOKEN_KEY,r.accessToken);save(sessionStorage,ALIAS_KEY,L.student.alias);
+    L.busy=false;L.step='code';L.msg='';
+    route();   // 들어가기 전에 보던 주소로(처음이면 내 활동)
+    return;
+  }catch(e){
+    L.msg=e.kind==='network'?'서버에 연결하지 못했습니다. 잠시 뒤 다시 눌러 봅시다.'
+      :(e.status===429?(e.detail||'잠시 뒤에 다시 해 봅시다.'):(pin!=null?'번호가 맞지 않습니다. 다시 넣어 봅시다.':'들어가지 못했습니다. 다시 해 봅시다.'));
+  }
+  L.busy=false;build();
+}
+function pickStudent(id){
+  const s=L.students.find(x=>x.id===id);if(!s||L.busy)return;
+  L.student=s;L.msg='';
+  if(s.hasPin){L.step='pin';build();}else studentLogin(null);
+}
+
+// 답 보내기. 맞았는지는 서버가 정합니다.
+async function send(it){
+  const s=st(it),sessionId=CUR.sessionId;
+  // 처음 보내는 답이면 새 요청 번호를, "다시 보내기"면 보내지 못했던 요청을 같은 번호 그대로 씁니다.
+  const req=s.pending||{blankSeq:s.b,value:s.sel,tapCount:s.taps,clientRequestId:newRequestId()};
+  s.pending=null;s.sending=true;s.msg='';build();
+  let r;
+  try{r=await api('POST','/api/student/sessions/'+sessionId+'/items/'+it.id+'/submissions',req);}
+  catch(e){
+    s.sending=false;
+    if(e.kind==='auth')return;
+    // 서버에 닿지 못했거나(꺼짐·끊김) 서버 오류·동시 제출이면 같은 요청을 다시 보낼 수 있게 남겨 둡니다.
+    if(e.kind==='network'||e.status>=500||e.code==='CONCURRENT_SUBMISSION'){s.pending=req;build();return;}
+    if(e.code==='SESSION_COMPLETED'){CUR=null;NOTICE='이미 마친 활동입니다.';location.hash='#/';return;}
+    // 그 밖(다른 창에서 먼저 풀었음 등): 서버의 지금 상태를 다시 받아 화면을 맞춥니다.
+    reload();return;
+  }
+  s.sending=false;
+  applyResult(it,req,r);
+  build();
+}
+// 채점 결과를 화면 상태에 반영합니다.
+function applyResult(it,req,r){
+  const s=st(it);
+  s.wrong=r.wrongCount;s.helped=r.hintOpened;s.sel=null;
+  if(r.correct){
+    s.val[req.blankSeq]=req.value;s.hint='';
+    if(r.itemStatus==='CORRECT'){s.done=true;s.msg='ok';}
+    else{s.b=r.currentBlank;s.msg='next';}
+  }else{
+    if(!s.off[req.blankSeq].includes(req.value))s.off[req.blankSeq].push(req.value);
+    s.msg='retry';s.hint=r.hint||'';
+  }
+}
+// 회차 마치기. report = 'ALONE' | 'HELPED' | null(그냥 마치기)
+async function finish(report){
+  if(F.busy||!CUR)return;
+  F.busy=true;F.failed=false;F.report=report;build();
+  try{await api('POST','/api/student/sessions/'+CUR.sessionId+'/complete',{selfReport:report});}
+  catch(e){
+    if(e.kind==='auth')return;
+    if(e.code!=='SESSION_COMPLETED'){F.busy=false;F.failed=true;build();return;}  // 이미 마친 회차면 마친 것으로 봅니다.
+  }
+  F.busy=false;DONE={report:report};CUR=null;MY=null;
+  location.hash='#/done';
+}
+
+$('wrap').addEventListener('click',function(e){
+  const t=e.target;
+  const sayText=t.closest('[data-say-text]');if(sayText){speak(sayText.dataset.sayText);return;}
+  const fin=t.closest('[data-finish]');if(fin){finish(fin.dataset.finish||null);return;}
+  if(t.closest('[data-finish-retry]')){finish(F.report);return;}
+  if(t.closest('[data-reload]')){reload();return;}
+  const pick=t.closest('[data-pick]');if(pick){pickStudent(+pick.dataset.pick);return;}
+  const back=t.closest('[data-back]');if(back){L.step=back.dataset.back;L.msg='';build();return;}
+  // 여기부터 문제 카드 안의 조작(ws5 와 같음, 채점만 서버로)
+  const c=t.closest('.card');if(!c)return;const it=find(+c.dataset.k);if(!it)return;const s=st(it);
+  const u=t.closest('[data-u]'),o=t.closest('[data-v]');
+  if(t.closest('[data-say]')){speak(it.text+' '+CUR.set.instr);return;}
+  if(u){const k=+u.dataset.u;if(s.tapped[k]){delete s.tapped[k];}else{s.tapped[k]=++s.taps;}build();return;}
+  if(t.closest('[data-resend]')&&s.pending&&!s.sending){send(it);return;}
+  const locked=s.done||s.sending||!!s.pending;
+  if(o&&!locked){s.sel=+o.dataset.v;s.msg='';build();return;}
+  if(t.closest('[data-ok]')&&s.sel!=null&&!locked)send(it);
+});
+// 학급 코드 칸: 치는 대로 대문자로 바꾸고 글자·숫자만 6자까지 남깁니다(화면은 다시 그리지 않음).
+$('wrap').addEventListener('input',function(e){
+  if(e.target.id!=='joincode')return;
+  const v=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);
+  if(v!==e.target.value)e.target.value=v;
+  L.code=v;
+});
+$('wrap').addEventListener('submit',function(e){
+  e.preventDefault();
+  if(L.busy)return;
+  if(e.target.dataset.form==='code')submitCode();
+  if(e.target.dataset.form==='pin'){
+    const pin=($('pin')||{}).value||'';
+    if(!/^[0-9]{4}$/.test(pin)){L.msg='숫자 4자리를 넣어 봅시다.';build();return;}
+    studentLogin(pin);
+  }
+});
+function fit(){
+  document.querySelectorAll('.outer').forEach(o=>{const s=Math.min(1,o.clientWidth/760),sh=o.firstElementChild;sh.style.transform=s<1?'scale('+s+')':'';o.style.height=Math.round(1075*s)+'px';});
+  document.querySelectorAll('.scaler').forEach(o=>{const inn=o.firstElementChild,s=Math.min(1,o.clientWidth/712);inn.style.transform=s<1?'scale('+s+')':'';o.style.height=Math.round(inn.offsetHeight*s)+'px';});
+}
+addEventListener('resize',fit);
+addEventListener('hashchange',function(){route();scrollTo(0,0);});
+route();
+})();
+</script>

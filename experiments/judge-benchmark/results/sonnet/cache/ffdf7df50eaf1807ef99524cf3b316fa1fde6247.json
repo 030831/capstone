@@ -1,0 +1,31 @@
+{
+ "key": "ffdf7df50eaf1807ef99524cf3b316fa1fde6247",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-108",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 184,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 74,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00099795,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(전용 용기 사용)은 안전 수칙에 부합하고, 오답 2개는 명백한 위험 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(전용 용기 사용)은 안전 수칙에 부합하고, 오답 2개는 명백한 위험 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.500Z"
+}

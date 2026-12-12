@@ -1,0 +1,31 @@
+{
+ "key": "624cd7cedd06ebde81f529f5f05cd5ba792caf6c",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-009",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 174,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00097545,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"야외 지진 시 머리 보호는 핵심 수칙이며, 나머지 보기는 명백한 위험 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "야외 지진 시 머리 보호는 핵심 수칙이며, 나머지 보기는 명백한 위험 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.057Z"
+}

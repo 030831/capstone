@@ -1,0 +1,31 @@
+{
+ "key": "1f9e35bc768e85da4ebe207b44e30f15d56a27f8",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-118",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 559,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 101,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017727,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(1번)은 어른 몰래 혼자 칼 사용을 허용하는 위험 행동으로, 공식 근거의 금지 행동과 일치하며 안전 정답은 0번이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(1번)은 어른 몰래 혼자 칼 사용을 허용하는 위험 행동으로, 공식 근거의 금지 행동과 일치하며 안전 정답은 0번이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.413Z"
+}

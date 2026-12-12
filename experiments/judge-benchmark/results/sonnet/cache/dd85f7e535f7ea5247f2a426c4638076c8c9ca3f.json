@@ -1,0 +1,31 @@
+{
+ "key": "dd85f7e535f7ea5247f2a426c4638076c8c9ca3f",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-066",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 187,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 75,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010099500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(손잡이 잡고 안전선 안쪽)은 에스컬레이터 안전 수칙에 부합하며 정답이 1개로 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(손잡이 잡고 안전선 안쪽)은 에스컬레이터 안전 수칙에 부합하며 정답이 1개로 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.448Z"
+}

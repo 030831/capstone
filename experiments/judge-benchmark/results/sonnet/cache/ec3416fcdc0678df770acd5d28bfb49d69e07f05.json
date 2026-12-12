@@ -1,0 +1,31 @@
+{
+ "key": "ec3416fcdc0678df770acd5d28bfb49d69e07f05",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-075",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 230,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 77,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00108945,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"집중호우 시 지하차도 진입 금지, 높은 곳·실내 대피가 정답으로 안전 수칙에 부합하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "집중호우 시 지하차도 진입 금지, 높은 곳·실내 대피가 정답으로 안전 수칙에 부합하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.039Z"
+}

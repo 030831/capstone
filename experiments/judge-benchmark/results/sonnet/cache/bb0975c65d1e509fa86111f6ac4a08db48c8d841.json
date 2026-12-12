@@ -1,0 +1,31 @@
+{
+ "key": "bb0975c65d1e509fa86111f6ac4a08db48c8d841",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-110",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 72,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00112545,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"껍질째 달걀 전자레인지 가열 시 폭발 위험은 공인된 안전 수칙과 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "껍질째 달걀 전자레인지 가열 시 폭발 위험은 공인된 안전 수칙과 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.407Z"
+}

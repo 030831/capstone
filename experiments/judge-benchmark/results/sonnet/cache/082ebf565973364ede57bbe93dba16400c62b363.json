@@ -1,0 +1,31 @@
+{
+ "key": "082ebf565973364ede57bbe93dba16400c62b363",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-028",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 502,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 86,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015747,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 스마트폰 보지 않고 주변 차를 살피며 걷기로 공식 근거와 일치하며, 나머지 보기는 명백한 위험 행동이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 스마트폰 보지 않고 주변 차를 살피며 걷기로 공식 근거와 일치하며, 나머지 보기는 명백한 위험 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.511Z"
+}

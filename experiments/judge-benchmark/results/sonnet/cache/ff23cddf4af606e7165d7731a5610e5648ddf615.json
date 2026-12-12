@@ -1,0 +1,31 @@
+{
+ "key": "ff23cddf4af606e7165d7731a5610e5648ddf615",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-087",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 166,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 82,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00103095,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[2] '아무 말 없이 지켜보기만 한다'도 하면 안 되는 위험 행동으로 정답 후보가 2개 이상 존재함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[2] '아무 말 없이 지켜보기만 한다'도 하면 안 되는 위험 행동으로 정답 후보가 2개 이상 존재함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.048Z"
+}

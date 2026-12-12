@@ -1,0 +1,31 @@
+{
+ "key": "579941e57c782dbe4bccf492b020bf6c71fea3ba",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-043",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 68,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00097545,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답이 혼합 금지+환기 수칙에 부합하며 오답 보기는 명백히 잘못된 행동으로 구성됨.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답이 혼합 금지+환기 수칙에 부합하며 오답 보기는 명백히 잘못된 행동으로 구성됨.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.428Z"
+}

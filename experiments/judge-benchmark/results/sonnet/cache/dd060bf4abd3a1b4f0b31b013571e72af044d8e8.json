@@ -1,0 +1,31 @@
+{
+ "key": "dd060bf4abd3a1b4f0b31b013571e72af044d8e8",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-003",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 212,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 67,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00098745,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"지진 시 즉시 계단 이동은 위험 행동이며, 정답은 보기[0]이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "지진 시 즉시 계단 이동은 위험 행동이며, 정답은 보기[0]이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.506Z"
+}

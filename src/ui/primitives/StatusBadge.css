@@ -1,0 +1,72 @@
+/* StatusBadge: 색은 src/ui/tokens.css 의 --badge-* 만 씁니다. */
+
+.ui-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-sizing: border-box;
+  min-height: 26px;
+  padding: 2px 10px;
+  border: 1px solid var(--badge-line);
+  border-radius: 999px;
+  background: var(--badge-bg);
+  color: var(--badge-ink);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-bold);
+  line-height: 1.3;
+  white-space: nowrap;
+  word-break: keep-all;
+}
+
+.ui-badge.is-sm {
+  min-height: 22px;
+  padding: 1px 8px;
+  gap: 4px;
+}
+
+.ui-badge-icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+}
+
+.ui-badge-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.ui-badge.is-neutral {
+  --badge-bg: var(--badge-neutral-bg);
+  --badge-ink: var(--badge-neutral-ink);
+  --badge-line: var(--badge-neutral-line);
+}
+.ui-badge.is-leaf {
+  --badge-bg: var(--badge-leaf-bg);
+  --badge-ink: var(--badge-leaf-ink);
+  --badge-line: var(--badge-leaf-line);
+}
+.ui-badge.is-water {
+  --badge-bg: var(--badge-water-bg);
+  --badge-ink: var(--badge-water-ink);
+  --badge-line: var(--badge-water-line);
+}
+.ui-badge.is-plum {
+  --badge-bg: var(--badge-plum-bg);
+  --badge-ink: var(--badge-plum-ink);
+  --badge-line: var(--badge-plum-line);
+}
+.ui-badge.is-tangerine {
+  --badge-bg: var(--badge-tangerine-bg);
+  --badge-ink: var(--badge-tangerine-ink);
+  --badge-line: var(--badge-tangerine-line);
+}
+.ui-badge.is-ink {
+  --badge-bg: var(--badge-ink-bg);
+  --badge-ink: var(--badge-ink-ink);
+  --badge-line: var(--badge-ink-line);
+}
+.ui-badge.is-blocked {
+  --badge-bg: var(--badge-blocked-bg);
+  --badge-ink: var(--badge-blocked-ink);
+  --badge-line: var(--badge-blocked-line);
+}

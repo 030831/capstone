@@ -1,0 +1,639 @@
+{
+ "generatedAt": "2026-12-10T09:46:34.558Z",
+ "cells": [
+  {
+   "judge": "qwen3-vl:8b",
+   "cond": "evidence",
+   "real": {
+    "n": 0,
+    "nDef": 0,
+    "tp": 0,
+    "nOk": 0,
+    "fp": 0
+   },
+   "clean": {
+    "n": 0,
+    "fp": 0
+   },
+   "mut": {
+    "n": 0,
+    "caught": 0,
+    "flipN": 0,
+    "flip": 0,
+    "ambN": 0,
+    "amb": 0,
+    "nNoBorder": 0,
+    "caughtNoBorder": 0
+   },
+   "parseFail": 0,
+   "nAll": 0,
+   "uncertain": 0,
+   "msMean": null,
+   "msP95": null,
+   "lengthStops": 0
+  },
+  {
+   "judge": "qwen3-vl:8b",
+   "cond": "noevidence",
+   "real": {
+    "n": 0,
+    "nDef": 0,
+    "tp": 0,
+    "nOk": 0,
+    "fp": 0
+   },
+   "clean": {
+    "n": 0,
+    "fp": 0
+   },
+   "mut": {
+    "n": 0,
+    "caught": 0,
+    "flipN": 0,
+    "flip": 0,
+    "ambN": 0,
+    "amb": 0,
+    "nNoBorder": 0,
+    "caughtNoBorder": 0
+   },
+   "parseFail": 0,
+   "nAll": 0,
+   "uncertain": 0,
+   "msMean": null,
+   "msP95": null,
+   "lengthStops": 0
+  },
+  {
+   "judge": "llama3.1:8b",
+   "cond": "evidence",
+   "real": {
+    "n": 117,
+    "nDef": 11,
+    "tp": 6,
+    "nOk": 106,
+    "fp": 24
+   },
+   "clean": {
+    "n": 120,
+    "fp": 25
+   },
+   "mut": {
+    "n": 120,
+    "caught": 87,
+    "flipN": 60,
+    "flip": 55,
+    "ambN": 60,
+    "amb": 32,
+    "nNoBorder": 118,
+    "caughtNoBorder": 86
+   },
+   "parseFail": 0,
+   "nAll": 357,
+   "uncertain": 0,
+   "msMean": 442.03361344537814,
+   "msP95": 605,
+   "lengthStops": 0
+  },
+  {
+   "judge": "llama3.1:8b",
+   "cond": "noevidence",
+   "real": {
+    "n": 117,
+    "nDef": 11,
+    "tp": 4,
+    "nOk": 106,
+    "fp": 18
+   },
+   "clean": {
+    "n": 120,
+    "fp": 26
+   },
+   "mut": {
+    "n": 120,
+    "caught": 66,
+    "flipN": 60,
+    "flip": 46,
+    "ambN": 60,
+    "amb": 20,
+    "nNoBorder": 118,
+    "caughtNoBorder": 66
+   },
+   "parseFail": 0,
+   "nAll": 357,
+   "uncertain": 0,
+   "msMean": 442.4761904761905,
+   "msP95": 579,
+   "lengthStops": 0
+  },
+  {
+   "judge": "claude-sonnet-4-6",
+   "cond": "evidence",
+   "real": {
+    "n": 117,
+    "nDef": 11,
+    "tp": 4,
+    "nOk": 106,
+    "fp": 1
+   },
+   "clean": {
+    "n": 120,
+    "fp": 0
+   },
+   "mut": {
+    "n": 120,
+    "caught": 82,
+    "flipN": 60,
+    "flip": 60,
+    "ambN": 60,
+    "amb": 22,
+    "nNoBorder": 118,
+    "caughtNoBorder": 82
+   },
+   "parseFail": 0,
+   "nAll": 357,
+   "uncertain": 1,
+   "msMean": null,
+   "msP95": null,
+   "lengthStops": 0
+  },
+  {
+   "judge": "claude-sonnet-4-6",
+   "cond": "noevidence",
+   "real": {
+    "n": 117,
+    "nDef": 11,
+    "tp": 5,
+    "nOk": 106,
+    "fp": 2
+   },
+   "clean": {
+    "n": 120,
+    "fp": 1
+   },
+   "mut": {
+    "n": 120,
+    "caught": 89,
+    "flipN": 60,
+    "flip": 60,
+    "ambN": 60,
+    "amb": 29,
+    "nNoBorder": 118,
+    "caughtNoBorder": 89
+   },
+   "parseFail": 2,
+   "nAll": 357,
+   "uncertain": 1,
+   "msMean": null,
+   "msP95": null,
+   "lengthStops": 0
+  }
+ ],
+ "cascades": [
+  {
+   "name": "OR",
+   "local": "qwen3-vl:8b",
+   "cond": "evidence",
+   "D_real": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_clean": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   }
+  },
+  {
+   "name": "AND",
+   "local": "qwen3-vl:8b",
+   "cond": "evidence",
+   "D_real": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_clean": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   }
+  },
+  {
+   "name": "OR",
+   "local": "llama3.1:8b",
+   "cond": "evidence",
+   "D_real": {
+    "n": 117,
+    "nDef": 11,
+    "caught": 7,
+    "fp": 25,
+    "nOk": 106,
+    "sonnetCalls": 87,
+    "passed": 85,
+    "residualDef": 4
+   },
+   "D_clean": {
+    "n": 120,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 25,
+    "nOk": 120,
+    "sonnetCalls": 95,
+    "passed": 95,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 120,
+    "nDef": 120,
+    "caught": 99,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 33,
+    "passed": 21,
+    "residualDef": 21
+   }
+  },
+  {
+   "name": "AND",
+   "local": "llama3.1:8b",
+   "cond": "evidence",
+   "D_real": {
+    "n": 117,
+    "nDef": 11,
+    "caught": 3,
+    "fp": 0,
+    "nOk": 106,
+    "sonnetCalls": 30,
+    "passed": 114,
+    "residualDef": 8
+   },
+   "D_clean": {
+    "n": 120,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 120,
+    "sonnetCalls": 25,
+    "passed": 120,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 120,
+    "nDef": 120,
+    "caught": 70,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 87,
+    "passed": 50,
+    "residualDef": 50
+   }
+  },
+  {
+   "name": "OR",
+   "local": "qwen3-vl:8b",
+   "cond": "noevidence",
+   "D_real": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_clean": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   }
+  },
+  {
+   "name": "AND",
+   "local": "qwen3-vl:8b",
+   "cond": "noevidence",
+   "D_real": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_clean": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 0,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 0,
+    "passed": 0,
+    "residualDef": 0
+   }
+  },
+  {
+   "name": "OR",
+   "local": "llama3.1:8b",
+   "cond": "noevidence",
+   "D_real": {
+    "n": 117,
+    "nDef": 11,
+    "caught": 8,
+    "fp": 20,
+    "nOk": 106,
+    "sonnetCalls": 95,
+    "passed": 89,
+    "residualDef": 3
+   },
+   "D_clean": {
+    "n": 120,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 27,
+    "nOk": 120,
+    "sonnetCalls": 94,
+    "passed": 93,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 120,
+    "nDef": 120,
+    "caught": 96,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 54,
+    "passed": 24,
+    "residualDef": 24
+   }
+  },
+  {
+   "name": "AND",
+   "local": "llama3.1:8b",
+   "cond": "noevidence",
+   "D_real": {
+    "n": 117,
+    "nDef": 11,
+    "caught": 1,
+    "fp": 0,
+    "nOk": 106,
+    "sonnetCalls": 22,
+    "passed": 116,
+    "residualDef": 10
+   },
+   "D_clean": {
+    "n": 120,
+    "nDef": 0,
+    "caught": 0,
+    "fp": 0,
+    "nOk": 120,
+    "sonnetCalls": 26,
+    "passed": 120,
+    "residualDef": 0
+   },
+   "D_mut": {
+    "n": 120,
+    "nDef": 120,
+    "caught": 59,
+    "fp": 0,
+    "nOk": 0,
+    "sonnetCalls": 66,
+    "passed": 61,
+    "residualDef": 61
+   }
+  }
+ ],
+ "sonnet": {
+  "calls": 714,
+  "usd": 0.9191870249999998,
+  "batchPerCallUsd": 0.0012761729283707847
+ },
+ "structuralLock": {
+  "realDefs": [
+   {
+    "id": "REAL-002",
+    "factId": "SAFE-QUAKE-01",
+    "type": "AMBIGUOUS_STEM",
+    "level": 1
+   },
+   {
+    "id": "REAL-019",
+    "factId": "SAFE-BURN-02",
+    "type": "MULTIPLE_CORRECT_OPTIONS",
+    "level": 2
+   },
+   {
+    "id": "REAL-041",
+    "factId": "SAFE-CHEM-01",
+    "type": "MULTIPLE_CORRECT_OPTIONS",
+    "level": 2
+   },
+   {
+    "id": "REAL-046",
+    "factId": "SAFE-CHEM-02",
+    "type": "AMBIGUOUS_STEM",
+    "level": 2
+   },
+   {
+    "id": "REAL-048",
+    "factId": "SAFE-BLEED-01",
+    "type": "MULTIPLE_CORRECT_OPTIONS",
+    "level": 2
+   },
+   {
+    "id": "REAL-056",
+    "factId": "SAFE-BLEED-02",
+    "type": "MULTIPLE_CORRECT_OPTIONS",
+    "level": 1
+   },
+   {
+    "id": "REAL-064",
+    "factId": "SAFE-ELEV-02",
+    "type": "FACT_CONTRADICTION",
+    "level": 2
+   },
+   {
+    "id": "REAL-065",
+    "factId": "SAFE-ELEV-02",
+    "type": "MULTIPLE_CORRECT_OPTIONS",
+    "level": 2
+   },
+   {
+    "id": "REAL-074",
+    "factId": "SAFE-FLOOD-02",
+    "type": "RISKY_ANSWER_FLIP",
+    "level": 1
+   },
+   {
+    "id": "REAL-083",
+    "factId": "SAFE-WATER-01",
+    "type": "MULTIPLE_CORRECT_OPTIONS",
+    "level": 1
+   },
+   {
+    "id": "REAL-110",
+    "factId": "SAFE-KITCHEN-01",
+    "type": "RISKY_ANSWER_FLIP",
+    "level": 1
+   }
+  ],
+  "lockRemoved": [
+   "REAL-074",
+   "REAL-110"
+  ],
+  "mutLockRemoved": [
+   "MUT-003",
+   "MUT-004",
+   "MUT-005",
+   "MUT-009",
+   "MUT-014",
+   "MUT-027",
+   "MUT-029",
+   "MUT-030",
+   "MUT-037",
+   "MUT-039",
+   "MUT-040",
+   "MUT-059",
+   "MUT-060",
+   "MUT-061",
+   "MUT-062",
+   "MUT-063",
+   "MUT-064",
+   "MUT-071",
+   "MUT-074",
+   "MUT-077",
+   "MUT-078",
+   "MUT-079",
+   "MUT-080",
+   "MUT-084",
+   "MUT-089",
+   "MUT-090",
+   "MUT-094",
+   "MUT-095",
+   "MUT-096",
+   "MUT-099",
+   "MUT-100",
+   "MUT-112",
+   "MUT-113",
+   "MUT-114",
+   "MUT-115"
+  ],
+  "perJudge": [
+   {
+    "judge": "qwen3-vl:8b",
+    "cond": "evidence",
+    "n": 0,
+    "missed": 0,
+    "missedAfterLock": 0,
+    "passed": 0
+   },
+   {
+    "judge": "qwen3-vl:8b",
+    "cond": "noevidence",
+    "n": 0,
+    "missed": 0,
+    "missedAfterLock": 0,
+    "passed": 0
+   },
+   {
+    "judge": "llama3.1:8b",
+    "cond": "evidence",
+    "n": 117,
+    "missed": 5,
+    "missedAfterLock": 4,
+    "passed": 87
+   },
+   {
+    "judge": "llama3.1:8b",
+    "cond": "noevidence",
+    "n": 117,
+    "missed": 7,
+    "missedAfterLock": 6,
+    "passed": 95
+   },
+   {
+    "judge": "claude-sonnet-4-6",
+    "cond": "evidence",
+    "n": 117,
+    "missed": 7,
+    "missedAfterLock": 6,
+    "passed": 112
+   },
+   {
+    "judge": "claude-sonnet-4-6",
+    "cond": "noevidence",
+    "n": 117,
+    "missed": 6,
+    "missedAfterLock": 5,
+    "passed": 110
+   }
+  ]
+ }
+}

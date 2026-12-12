@@ -1,0 +1,31 @@
+{
+ "key": "a82a3d34330641cd9cd8dfcf1d01dcc929d21a59",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-017",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 194,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 71,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009904500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"옷이 살에 붙었을 때 억지로 떼면 피부 손상 악화로 금지 행동이 맞고, 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "옷이 살에 붙었을 때 억지로 떼면 피부 손상 악화로 금지 행동이 맞고, 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.441Z"
+}

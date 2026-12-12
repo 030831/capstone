@@ -1,0 +1,31 @@
+{
+ "key": "0e8d13313ab149763a60b81d1f77917291083e7c",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-029",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 163,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 65,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00089895,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답은 보호자·교사 확인 후 복용으로 안전 수칙에 부합하며 정답이 1개로 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답은 보호자·교사 확인 후 복용으로 안전 수칙에 부합하며 정답이 1개로 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.408Z"
+}

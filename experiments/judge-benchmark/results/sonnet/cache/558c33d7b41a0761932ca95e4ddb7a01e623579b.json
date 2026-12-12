@@ -1,0 +1,31 @@
+{
+ "key": "558c33d7b41a0761932ca95e4ddb7a01e623579b",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-002",
+ "model": "claude-sonnet-4-6",
+ "mode": "sync",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 436,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 95,
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0030864,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"FACT_CONTRADICTION\",\"detail\":\"공식 근거의 위험 행동 예시에 '의자에 숨기'는 없으며, 탁자 아래 대피가 공식 안전 행동이므로 정답 보기가 근거와 불일치합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "FACT_CONTRADICTION",
+  "detail": "공식 근거의 위험 행동 예시에 '의자에 숨기'는 없으며, 탁자 아래 대피가 공식 안전 행동이므로 정답 보기가 근거와 불일치합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:46:53.859Z"
+}

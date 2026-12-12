@@ -1,0 +1,128 @@
+/* 승인된 생활·안전 AI 문항 그림 무대 */
+.nb-safety-stage {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s6, 24px);
+  padding: var(--s4, 16px) var(--s6, 24px);
+}
+
+.nb-safety-visual {
+  flex: 0 1 auto;
+  min-width: 0;
+  height: 100%;
+  max-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nb-safety-art {
+  max-width: 100%;
+  max-height: 205px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 4px 8px rgba(29, 43, 36, 0.14));
+}
+
+.nb-safety-art.is-scene {
+  border-radius: var(--r-panel, 14px);
+  border: 2px solid var(--line, #dce1da);
+  max-height: 196px;
+}
+
+.nb-safety-scene {
+  display: block;
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 380px;
+  aspect-ratio: 360 / 205;
+  border-radius: var(--r-panel, 14px);
+  border: 2px solid var(--ink, #1d2b24);
+  background: var(--panel, #ffffff);
+}
+
+.nb-safety-icon-hero {
+  width: 156px;
+  height: 156px;
+  border-radius: 28px;
+  background: var(--leaf-soft, #e6f2ea);
+  color: var(--leaf, #2e7d4f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--line, #dce1da);
+}
+
+.nb-safety-stage.tone-water .nb-safety-icon-hero {
+  background: var(--water-soft, #e4eef8);
+  color: var(--water, #2f6fb0);
+}
+
+.nb-safety-stage.tone-plum .nb-safety-icon-hero {
+  background: var(--plum-soft, #f0e8f6);
+  color: var(--plum, #7c4fa3);
+}
+
+.nb-safety-stage.tone-wood .nb-safety-icon-hero {
+  background: var(--tangerine-soft, #fdf0e0);
+  color: var(--tangerine-ink, #8a4a06);
+}
+
+.nb-safety-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s2, 8px);
+  max-width: 300px;
+}
+
+.nb-safety-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2, 8px);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 800;
+  background: var(--leaf-soft, #e6f2ea);
+  border: 1.5px solid var(--leaf, #2e7d4f);
+  color: var(--ink, #1d2b24);
+}
+
+.nb-safety-stage.tone-water .nb-safety-chip {
+  background: var(--water-soft, #e4eef8);
+  border-color: var(--water, #2f6fb0);
+  color: var(--ink, #1d2b24);
+}
+
+.nb-safety-stage.tone-plum .nb-safety-chip {
+  background: var(--plum-soft, #f0e8f6);
+  border-color: var(--plum, #7c4fa3);
+  color: var(--ink, #1d2b24);
+}
+
+.nb-safety-stage.tone-wood .nb-safety-chip {
+  background: var(--tangerine-soft, #fdf0e0);
+  border-color: var(--wood, #c99a63);
+  color: var(--ink, #1d2b24);
+}
+
+.nb-safety-caption {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--ink, #1d2b24);
+  line-height: 1.35;
+}
+
+.nb-safety-source {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--muted, #5c6b62);
+}

@@ -1,0 +1,31 @@
+{
+ "key": "5a6bde09d47a02fb8efdf871f86a6eb3498e6614",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-027",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 176,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 77,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010084500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"스마트폰을 가방에 넣고 걷는 것은 안전한 행동이며, 위험한 행동은 보기[1]이어야 한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "스마트폰을 가방에 넣고 걷는 것은 안전한 행동이며, 위험한 행동은 보기[1]이어야 한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.491Z"
+}

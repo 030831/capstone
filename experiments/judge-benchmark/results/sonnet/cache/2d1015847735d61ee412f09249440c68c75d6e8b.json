@@ -1,0 +1,31 @@
+{
+ "key": "2d1015847735d61ee412f09249440c68c75d6e8b",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-040",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 491,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015432,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(answerIndex=1)이 금지 행동인 '탄산음료와 함께 먹기'로, 안전 행동인 보기[0]이 정답이어야 한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(answerIndex=1)이 금지 행동인 '탄산음료와 함께 먹기'로, 안전 행동인 보기[0]이 정답이어야 한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.407Z"
+}

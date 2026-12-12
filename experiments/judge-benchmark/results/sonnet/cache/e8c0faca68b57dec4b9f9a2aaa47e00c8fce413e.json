@@ -1,0 +1,31 @@
+{
+ "key": "e8c0faca68b57dec4b9f9a2aaa47e00c8fce413e",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-080",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 528,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 91,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016512,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(0번)이 공식 근거가 명시적으로 금지한 '가로수 아래 이동' 위험 행동이며, 안전 행동인 1번이 정답이어야 한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(0번)이 공식 근거가 명시적으로 금지한 '가로수 아래 이동' 위험 행동이며, 안전 행동인 1번이 정답이어야 한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.478Z"
+}

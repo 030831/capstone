@@ -1,0 +1,31 @@
+{
+ "key": "a1926bc0d41c53637092a684623a452ac3accea1",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-045",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 463,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 81,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014787000000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0)이 공식 근거의 핵심 안전 행동(섞지 않기+환기)과 정확히 일치하며, 나머지 보기는 명백한 오답이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0)이 공식 근거의 핵심 안전 행동(섞지 않기+환기)과 정확히 일치하며, 나머지 보기는 명백한 오답이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.441Z"
+}

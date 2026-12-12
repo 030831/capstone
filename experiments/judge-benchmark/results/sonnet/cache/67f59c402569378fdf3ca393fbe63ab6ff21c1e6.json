@@ -1,0 +1,31 @@
+{
+ "key": "67f59c402569378fdf3ca393fbe63ab6ff21c1e6",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-014",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 180,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 63,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00090945,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"화상 처치 원칙(흐르는 찬물 15분 이상)과 정확히 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "화상 처치 원칙(흐르는 찬물 15분 이상)과 정확히 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.033Z"
+}

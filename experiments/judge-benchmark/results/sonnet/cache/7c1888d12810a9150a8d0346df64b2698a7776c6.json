@@ -1,0 +1,31 @@
+{
+ "key": "7c1888d12810a9150a8d0346df64b2698a7776c6",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-003",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 495,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 114,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017742,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(1번)이 공식 근거의 금지 행동(흔들릴 때 밖으로 뛰어감)이며, 올바른 안전 행동인 0번이 오답으로 처리되어 극성이 완전히 뒤바뀌었습니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(1번)이 공식 근거의 금지 행동(흔들릴 때 밖으로 뛰어감)이며, 올바른 안전 행동인 0번이 오답으로 처리되어 극성이 완전히 뒤바뀌었습니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.481Z"
+}

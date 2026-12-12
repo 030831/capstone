@@ -1,0 +1,31 @@
+{
+ "key": "e282cb1554d66ee4209fd378ddd41ab59445d7f7",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-056",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 169,
+  "cache_creation_input_tokens": 1113,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 1113,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 59,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.002782875,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"출혈 시 직접 압박 지혈은 표준 응급처치 첫 단계로 정답이 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "출혈 시 직접 압박 지혈은 표준 응급처치 첫 단계로 정답이 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.497Z"
+}

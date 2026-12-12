@@ -1,0 +1,31 @@
+{
+ "key": "3b62ea180391cfc7a9698365855c70c37165ace2",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-088",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 158,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 65,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00089145,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답은 119신고+어른호출+부유물 투척으로 익수 구조 원칙에 부합하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답은 119신고+어른호출+부유물 투척으로 익수 구조 원칙에 부합하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.414Z"
+}

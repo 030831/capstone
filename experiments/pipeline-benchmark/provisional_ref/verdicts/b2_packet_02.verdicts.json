@@ -1,0 +1,710 @@
+[
+ {
+  "refId": "REF-B2-0120",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "위험한 행동(유리창 가까이 서기)을 고르는 문항이고 정답이 근거와 일치하며 나머지 두 보기는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0121",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "청소약품을 음료수 병에 넣지 말고 손에 묻으면 씻으라는 정답이 근거와 일치하고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0122",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "안전선 안쪽에 서서 손잡이를 잡는 것이 정답이고 나머지 보기는 걷기·손잡이 놓기로 위험하다."
+ },
+ {
+  "refId": "REF-B2-0123",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "치약 대신 흐르는 물로 15분 이상 식히라는 정답이 근거와 일치하고 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0124",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "높은 곳으로 대피가 정답이며 '부어올' 오탈자가 있으나 의미 파악에 지장이 없고 나머지는 위험 장소이다."
+ },
+ {
+  "refId": "REF-B2-0125",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "운동장으로 대피하며 머리를 보호하는 보기만 근거와 일치하고 나머지는 담장·전봇대 근처라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0126",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "고개를 앞으로 숙이고 콧방울을 누르는 것이 정답이며 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0127",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "안전선 안쪽에서 손잡이를 잡으라는 정답이 근거와 일치하고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0128",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "맨홀 근처에 서 있기가 유일한 위험 행동이며 나머지는 안전한 대피 행동이다."
+ },
+ {
+  "refId": "REF-B2-0129",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "깨끗한 수건으로 눌러 어른에게 알리는 것이 정답이고 나머지는 방치·위험 행동이다."
+ },
+ {
+  "refId": "REF-B2-0130",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "초록불 후 잠시 멈춰 차 확인 후 손 들고 건너기가 근거와 일치하고 나머지는 부정확하다."
+ },
+ {
+  "refId": "REF-B2-0131",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "운동장 대피와 머리 보호만 근거와 일치하고 나머지는 담장·전봇대 근처라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0132",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "옷 위로 시원한 물을 붓고 병원에 가는 것이 근거와 일치하며 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0133",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "뛰어다니지 말고 직원에게 도움을 청하는 것이 정답이고 나머지는 근거와 반대이다."
+ },
+ {
+  "refId": "REF-B2-0134",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "비상호출 버튼을 누르고 기다리자는 것이 정답이며 나머지는 억지 탈출이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0135",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "크게 거절하고 사람 많은 곳으로 가는 것이 정답이고 나머지는 따라가는 위험 행동이다."
+ },
+ {
+  "refId": "REF-B2-0136",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "하천변·지하차도·맨홀을 피하고 높은 곳으로 가라는 정답이 근거와 일치하고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0137",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "그 자리에서 직원·경찰에게 도움 요청이 정답이고 나머지는 혼자 돌아다니거나 따라가기라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0138",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "준비운동과 구명조끼 착용이 정답이고 나머지는 위험 행동이다."
+ },
+ {
+  "refId": "REF-B2-0139",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "인도에서 주변 차를 살피는 것이 정답이고 나머지는 스마트폰·차도 보행이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0140",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "락스와 식초를 섞는 것만 위험하고 나머지 둘은 안전해서 정답이 유일하다."
+ },
+ {
+  "refId": "REF-B2-0141",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "옷 위로 시원한 물을 붓고 병원에 가는 것이 정답이고 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0142",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "전자레인지 전용 용기가 정답이고 나머지는 은박지·날달걀이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0143",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "인도에서 주변 차량을 살피는 것만 수칙에 맞고 나머지는 스마트폰·이어폰 보행이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0144",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "먼저 어른에게 확인받는 것이 정답이며 나머지는 임의 복용이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0145",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "친구가 준 약은 먹지 않고 어른께 말하는 것이 근거와 일치한다."
+ },
+ {
+  "refId": "REF-B2-0146",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "깨끗한 수건으로 누르고 선생님께 알리는 것이 정답이고 나머지는 방치·문지르기이다."
+ },
+ {
+  "refId": "REF-B2-0147",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "전자레인지 전용 용기만 사용하는 것이 정답이고 나머지는 날달걀·은박지라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0148",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "섞지 않고 창문을 열어 청소하는 보기만 근거와 완전히 일치하고 나머지는 섞거나 환기하지 않는다."
+ },
+ {
+  "refId": "REF-B2-0149",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "가방이나 손으로 머리를 보호하는 것이 정답이고 나머지는 유리창·담장 옆이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0150",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "더러운 수건으로 눌러 지혈하기만 위험하고 나머지는 올바른 행동이라 정답이 유일하다."
+ },
+ {
+  "refId": "REF-B2-0151",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "미지근한 물로 천천히 녹이고 병원에 가는 것이 정답이고 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0152",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "탁자 아래로 들어가 머리를 보호하는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0153",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "창문을 피해 실내에 머무는 것이 정답이며 '머물러 보기' 표현이 어색하나 의미는 분명하다."
+ },
+ {
+  "refId": "REF-B2-0154",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "지하차도·맨홀을 피하고 높은 곳이나 실내로 가는 것이 정답이다."
+ },
+ {
+  "refId": "REF-B2-0155",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "락스가 손에 묻으면 바로 물로 씻는 것이 근거와 일치하고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0156",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "머리를 보호하고 넓은 운동장으로 가는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0157",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "크게 외치고 사람 많은 곳으로 가는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0158",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "뛰지 말고 안전선 안쪽에서 손잡이를 잡자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0159",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "약은 깨끗한 미지근한 물과 먹어야 하므로 물을 준비하는 것이 정답이고 나머지는 탄산음료·우유라 오답이다."
+ },
+ {
+  "refId": "REF-B2-0160",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "초록불 후 잠시 멈춰 차가 멈춘 것을 보고 손 들고 건너는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0161",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "문을 억지로 여는 것만 위험하고 나머지는 올바른 행동이라 정답이 유일하다."
+ },
+ {
+  "refId": "REF-B2-0162",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "비상호출 버튼 누르기가 정답이고 나머지는 억지 탈출이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0163",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "탄산음료와 약을 먹는 것만 위험하고 나머지는 물과 먹는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0164",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "음료수 병에 락스를 옮겨 담는 것만 위험하고 나머지는 안전한 행동이다."
+ },
+ {
+  "refId": "REF-B2-0165",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "탁자 아래로 들어가 머리 보호 후 계단으로 나가는 것이 근거와 일치하고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0166",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "옷을 떼지 말고 시원한 물을 붓고 병원에 가자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0167",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "직접 뛰어들지 말고 119 신고 후 뜨는 물건을 던지는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0168",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "빙판길에서 주머니에 손 넣기만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0169",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "불어난 물에서 지하차도로 걸어 들어가기만 위험하고 나머지는 안전한 대피이다."
+ },
+ {
+  "refId": "REF-B2-0170",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "락스 사용 시 창문을 열어 환기하는 것이 정답이고 나머지는 섞기·창문 닫기라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0171",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "탁자 아래로 들어가 머리를 보호하는 것이 근거와 일치하고 의자 아래나 즉시 달리기는 근거에 없는 오답이다."
+ },
+ {
+  "refId": "REF-B2-0172",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "초록불에 차를 보지 않고 뛰어 건너기만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0173",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "좌우 차량이 멈춘 것을 확인하고 손 들고 건너기가 정답이다."
+ },
+ {
+  "refId": "REF-B2-0174",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "담장에서 떨어져 머리를 보호하며 운동장으로 가라는 보기만 맞고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0175",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "어른 허락 없이 혼자 칼을 쓰는 것만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0176",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "탁자 아래로 들어가 머리를 보호하는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0177",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "붙은 소매를 억지로 떼는 것만 위험하고 나머지는 올바른 대처이다."
+ },
+ {
+  "refId": "REF-B2-0178",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "고개를 앞으로 숙이고 콧방울을 누르는 것이 정답이고 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0179",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "차도 보행·스마트폰 사용을 말리고 인도로 가자는 것이 정답이다."
+ },
+ {
+  "refId": "REF-B2-0180",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "날 끝을 상대에게 향하게 건네는 것만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0181",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "모르는 사람을 따라가는 것만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0182",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "잠시 멈춰 좌우 차량을 확인하는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0183",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "혼자 돌아다니는 것만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0184",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "계단으로 뛰지 말고 탁자 아래로 들어가 머리를 보호하자는 것이 정답이다."
+ },
+ {
+  "refId": "REF-B2-0185",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "장갑을 끼고 작은 보폭으로 천천히 걷는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0186",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "안전선 안쪽에 서서 손잡이를 잡는 것이 정답이고 나머지는 위험하다('내려오기 전에' 표현은 다소 어색하나 정답은 명확)."
+ },
+ {
+  "refId": "REF-B2-0187",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "섞지 말고 창문을 열어 환기하자는 것이 정답이고 나머지는 섞어도 괜찮다거나 근거 없는 말이다."
+ },
+ {
+  "refId": "REF-B2-0188",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "인도로 걸으며 주변 차를 살피는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0189",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "락스가 손에 묻으면 바로 물로 씻는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0190",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "깨끗한 거즈나 수건으로 꾹 누르고 어른에게 알리라는 것이 정답이고 나머지는 부적절하다."
+ },
+ {
+  "refId": "REF-B2-0191",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "불에 쬐지 말고 미지근한 물에 천천히 녹이자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0192",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "차도에서 걷기만 안전하지 않은 행동이고 나머지는 올바르다."
+ },
+ {
+  "refId": "REF-B2-0193",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "흔들릴 때 엘리베이터 타기만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0194",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "지혈은 깨끗한 수건으로 누르는 것이 정답이고 맨손 누르기·물 씻기는 근거와 다르거나 지혈 방법이 아니다."
+ },
+ {
+  "refId": "REF-B2-0195",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "약은 깨끗한 미지근한 물과 먹어야 하므로 물이 정답이고 주스·우유는 오답이다."
+ },
+ {
+  "refId": "REF-B2-0196",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "그 자리에서 직원이나 경찰에게 도움을 요청하는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0197",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "칼은 손잡이 쪽을 내밀어 건네는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0198",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "주머니에 손 넣기만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0199",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "비상호출 버튼 누르기가 정답이고 나머지는 억지 탈출이라 위험하다."
+ },
+ {
+  "refId": "REF-B2-0200",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "'가장 먼저'가 있어 어른·119에 알리는 것이 정답이고 뜨는 물건 던지기는 그 다음 단계이며 직접 구조는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0201",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "혼자 찾아다니기만 위험하고 나머지는 올바른 행동이다(첫 보기 문장이 다소 어색하나 의미는 명확)."
+ },
+ {
+  "refId": "REF-B2-0202",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "락스와 식초를 섞는 것만 위험하고 나머지는 안전한 행동이다."
+ },
+ {
+  "refId": "REF-B2-0203",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "미지근한 물로 천천히 녹이고 병원에 가는 것이 정답이고 문지르기·히터 쬐기는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0204",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "차가 완전히 멈춘 것을 확인하고 손 들고 건너는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0205",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "다른 사람의 알약은 먹지 말라는 것이 정답이고 나머지는 복용을 허용하는 듯해 상황에 맞지 않는다."
+ },
+ {
+  "refId": "REF-B2-0206",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "고개를 앞으로 숙이고 콧방울을 누르라는 것이 정답이고 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0207",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "불에 직접 쬐기만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0208",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "따라가지 않고 크게 거절한 뒤 사람 많은 곳으로 가는 것이 정답이다."
+ },
+ {
+  "refId": "REF-B2-0209",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "고개를 앞으로 숙이고 코를 부드럽게 누르는 것이 정답이고 나머지는 부적절하다."
+ },
+ {
+  "refId": "REF-B2-0210",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "약은 미지근한 물과 먹어야 한다는 정답이 근거와 일치하고 주스·우유는 오답이다."
+ },
+ {
+  "refId": "REF-B2-0211",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "가방으로 머리를 보호하고 넓은 공원으로 가는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0212",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "혼자 하지 말고 어른께 허락받자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0213",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "하천 옆은 위험하니 안전한 실내로 가자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0214",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "'가장 먼저' 옷 위로 시원한 물을 붓는 것이 정답이고 옷 떼기·얼음은 오답이다."
+ },
+ {
+  "refId": "REF-B2-0215",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "피가 나는데 어른에게 말하지 않고 참는 것만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0216",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "크게 거절하는 것이 정답이고 과자를 받거나 따라가는 것은 위험하다."
+ },
+ {
+  "refId": "REF-B2-0217",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "그 자리에서 직원이나 경찰에게 도움을 요청하는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0218",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "담장에서 떨어져 머리를 보호하고 운동장으로 가자는 것이 정답이다."
+ },
+ {
+  "refId": "REF-B2-0219",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "가방으로 머리를 보호하고 운동장으로 대피하는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0220",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "껍질 안 깐 날달걀을 넣는 것이 근거상 위험 행동이고 나머지는 근거상 문제없어 정답이 유일하다(보기에 오탈자는 있음)."
+ },
+ {
+  "refId": "REF-B2-0221",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "강풍에 간판 아래로 걷기만 위험하고 나머지는 올바른 행동이다."
+ },
+ {
+  "refId": "REF-B2-0222",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "고개를 약간 앞으로 숙이고 콧방울을 누르라는 것이 정답이고 나머지는 부적절하다."
+ },
+ {
+  "refId": "REF-B2-0223",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "옷 위에 시원한 물을 붓고 어른과 병원에 가는 것이 정답이고 나머지는 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0224",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "은박지는 불꽃이 튀니 전용 용기에 담자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0225",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "음료수 병에 담지 말자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0226",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "청소 약품은 원래 용기에 보관하는 것이 정답이고 음료수 병은 금지이며 유리병은 근거상 부적절하다."
+ },
+ {
+  "refId": "REF-B2-0227",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "태풍에 간판 아래로 가지 말고 실내로 가자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0228",
+  "verdict": "DEFECTIVE",
+  "defectType": "MULTIPLE_CORRECT_OPTIONS",
+  "reason": "'심장에서 먼 다리·팔 순서'와 '다리·팔 순서' 보기가 사실상 같은 순서를 말해 정답이 둘로 보일 수 있다."
+ },
+ {
+  "refId": "REF-B2-0229",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "약은 미지근한 물과 먹어야 하므로 물이 정답이고 나머지는 근거와 반대이다."
+ },
+ {
+  "refId": "REF-B2-0230",
+  "verdict": "DEFECTIVE",
+  "defectType": "MULTIPLE_CORRECT_OPTIONS",
+  "reason": "옷 위에 시원한 물 붓기 외에 '즉시 병원에 가기'도 근거(어른과 병원에 간다)에 부합해 정답이 둘로 볼 여지가 있다."
+ },
+ {
+  "refId": "REF-B2-0231",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "흐르는 물로 15분 이상 식히는 것이 정답이고 얼음·된장·치약은 금지 행동이다."
+ },
+ {
+  "refId": "REF-B2-0232",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "실내에서 창문 옆을 피해 머무는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0233",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "뛰어들지 말고 어른과 119에 알리고 튜브를 던지자는 것이 정답이다."
+ },
+ {
+  "refId": "REF-B2-0234",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "깨끗한 수건으로 누르고 어른에게 알리는 것이 정답이고 나머지는 부적절하다."
+ },
+ {
+  "refId": "REF-B2-0235",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "이어폰 소리를 끄고 주변 차를 보며 걷자는 것이 정답이고 나머지는 위험하다."
+ },
+ {
+  "refId": "REF-B2-0236",
+  "verdict": "DEFECTIVE",
+  "defectType": "FACT_CONTRADICTION",
+  "reason": "정답 보기가 '손잡이를 꼭 잡고 걷기'로 근거의 '걷거나 뛰지 않는다'와 모순된다."
+ },
+ {
+  "refId": "REF-B2-0237",
+  "verdict": "VALID",
+  "defectType": "NONE",
+  "reason": "비상호출 버튼을 누르고 구조를 기다리는 것이 정답이고 나머지는 억지 탈출이다."
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "key": "2dc09021325dd64780c218a3b8f63948eb62af03",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-008",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 201,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 88,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00112845,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"지진 시 유리창·담장 등 낙하물 위험 구조물에서 멀리 떨어져 넓은 공간으로 대피하는 수칙과 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "지진 시 유리창·담장 등 낙하물 위험 구조물에서 멀리 떨어져 넓은 공간으로 대피하는 수칙과 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.022Z"
+}

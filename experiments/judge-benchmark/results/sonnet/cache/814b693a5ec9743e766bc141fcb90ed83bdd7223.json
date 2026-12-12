@@ -1,0 +1,31 @@
+{
+ "key": "814b693a5ec9743e766bc141fcb90ed83bdd7223",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-037",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 161,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 96,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00112845,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"질문은 '하면 안 되는 행동'을 묻지만 정답(0번)은 올바른 복약 행동이고, 위험 행동인 1번(주스로 복용)이 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "질문은 '하면 안 되는 행동'을 묻지만 정답(0번)은 올바른 복약 행동이고, 위험 행동인 1번(주스로 복용)이 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.419Z"
+}

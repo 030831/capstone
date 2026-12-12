@@ -1,0 +1,31 @@
+{
+ "key": "5c4f583d69d5b360cd5c0b3209afd5e3dc1b09d7",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-086",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 201,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 82,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010834500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 [2]도 정답 요건(직접 뛰어들지 않고 119·어른 신고 후 부유물 투척)을 충족하여 정답이 2개다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기 [2]도 정답 요건(직접 뛰어들지 않고 119·어른 신고 후 부유물 투척)을 충족하여 정답이 2개다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.009Z"
+}

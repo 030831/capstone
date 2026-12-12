@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="classic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>테마 실험실 - 4개 테마 + classic 미리보기</title>
+<!-- themes_v3.css 인라인 시작 (build_inline.mjs가 갱신) -->
+<style id="inline-themes">
+/* ==========================================================================
+   themes_v3.css - 3단계 디자인 토큰 시스템 (라이트 모드 전용)
+   Layer 1: Primitive  (원시 색상)      -> :root
+   Layer 2: Semantic   (용도별 별칭)    -> [data-theme="..."]
+   Layer 3: Component  (컴포넌트 토큰)  -> [data-theme="..."]
+   테마: linear-crisp(A) / toss-clean-airy(B) / magicschool-studio(C)
+         / classdojo-tactile(D) / classic(호환용)
+   ========================================================================== */
+
+/* ---------- Layer 1: Primitive ---------- */
+:root {
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+
+  --color-stone-50: #fafaf9;
+  --color-stone-100: #f5f5f4;
+  --color-stone-200: #e7e5e4;
+  --color-stone-300: #d6d3d1;
+  --color-stone-500: #78716c;
+  --color-stone-600: #57534e;
+  --color-stone-700: #44403c;
+  --color-stone-800: #292524;
+  --color-stone-900: #1c1917;
+
+  --color-indigo-50: #eef2ff;
+  --color-indigo-100: #e0e7ff;
+  --color-indigo-200: #c7d2fe;
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-700: #4338ca;
+  --color-indigo-800: #3730a3;
+  --color-indigo-900: #312e81;
+
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-200: #bfdbfe;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+  --color-blue-800: #1e40af;
+  --color-blue-900: #1e3a8a;
+
+  --color-teal-50: #f0fdfa;
+  --color-teal-100: #ccfbf1;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #0f766e;
+  --color-teal-800: #115e59;
+  --color-teal-900: #134e4a;
+
+  --color-purple-50: #faf5ff;
+  --color-purple-100: #f3e8ff;
+  --color-purple-200: #e9d5ff;
+  --color-purple-600: #9333ea;
+  --color-purple-700: #7e22ce;
+  --color-purple-800: #6b21a8;
+  --color-purple-900: #581c87;
+
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-600: #16a34a;
+  --color-green-700: #15803d;
+  --color-green-800: #166534;
+  --color-green-900: #14532d;
+
+  --color-red-50: #fef2f2;
+  --color-red-100: #fee2e2;
+  --color-red-600: #dc2626;
+  --color-red-700: #b91c1c;
+  --color-red-800: #991b1b;
+  --color-red-900: #7f1d1d;
+
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-200: #fde68a;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-700: #b45309;
+  --color-amber-800: #92400e;
+  --color-amber-900: #78350f;
+
+  --color-orange-50: #fff7ed;
+  --color-orange-100: #ffedd5;
+  --color-orange-600: #ea580c;
+  --color-orange-700: #c2410c;
+  --color-orange-800: #9a3412;
+
+  --color-pink-50: #fdf2f8;
+  --color-pink-100: #fce7f3;
+  --color-pink-700: #be185d;
+}
+
+/* ==========================================================================
+   A: Linear Crisp - 날카롭고 미니멀, 무채색 + 인디고 포인트
+   ========================================================================== */
+[data-theme="linear-crisp"] {
+  /* Layer 2: Semantic */
+  --color-bg-primary: var(--color-gray-50);
+  --color-bg-secondary: var(--color-white);
+  --color-bg-tertiary: var(--color-gray-100);
+  --color-bg-overlay: rgba(17, 24, 39, 0.60);
+
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-700);
+  --color-text-tertiary: var(--color-gray-600);
+  --color-text-inverse: var(--color-white);
+  --color-text-link: var(--color-indigo-700);
+
+  --color-accent: var(--color-indigo-600);
+  --color-accent-hover: var(--color-indigo-700);
+  --color-accent-active: var(--color-indigo-800);
+
+  --color-status-success-bg: var(--color-green-50);
+  --color-status-success-text: var(--color-green-800);
+  --color-status-danger-bg: var(--color-red-50);
+  --color-status-danger-text: var(--color-red-800);
+  --color-status-warning-bg: var(--color-amber-50);
+  --color-status-warning-text: var(--color-amber-900);
+  --color-status-info-bg: var(--color-blue-50);
+  --color-status-info-text: var(--color-blue-800);
+
+  --color-border: var(--color-gray-200);
+  --color-border-strong: var(--color-gray-400);
+  --color-border-subtle: var(--color-gray-100);
+
+  --color-button-primary-bg: var(--color-indigo-600);
+  --color-button-primary-text: var(--color-white);
+  --color-button-primary-hover: var(--color-indigo-700);
+  --color-button-secondary-bg: var(--color-white);
+  --color-button-secondary-text: var(--color-gray-900);
+  --color-button-secondary-hover: var(--color-gray-100);
+  --color-button-ghost-text: var(--color-indigo-700);
+  --color-button-ghost-hover: var(--color-indigo-50);
+
+  --color-badge-safe-bg: var(--color-green-100);
+  --color-badge-safe-text: var(--color-green-800);
+  --color-badge-danger-bg: var(--color-red-100);
+  --color-badge-danger-text: var(--color-red-800);
+  --color-badge-warning-bg: var(--color-amber-100);
+  --color-badge-warning-text: var(--color-amber-900);
+  --color-badge-info-bg: var(--color-blue-100);
+  --color-badge-info-text: var(--color-blue-800);
+
+  --color-input-bg: var(--color-white);
+  --color-input-text: var(--color-gray-900);
+  --color-input-placeholder: var(--color-gray-600);
+  --color-input-border: var(--color-gray-500);
+  --color-input-focus-ring: var(--color-indigo-600);
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-lg: 17px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Layer 3: Component */
+  --font-family: "Inter", "Pretendard", -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
+  --card-bg: var(--color-bg-secondary);
+  --card-text: var(--color-text-primary);
+  --card-border: var(--color-border);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --card-radius: var(--radius-lg);
+  --card-padding: var(--space-md);
+  --header-bg-from: var(--color-bg-primary);
+  --header-bg-to: var(--color-bg-primary);
+  --header-bg: var(--color-bg-primary);
+  --header-text: var(--color-text-primary);
+  --header-height: 56px;
+  --button-radius: var(--radius-md);
+  --button-height: 36px;
+  --button-shadow: none;
+  --button-border-width: 1px;
+  --badge-radius: var(--radius-sm);
+  --input-radius: var(--radius-md);
+  --input-height: 36px;
+  --input-border-width: 1px;
+}
+
+/* ==========================================================================
+   B: Toss Clean Airy - 밝고 넓은 여백, 둥글고 친근함
+   ========================================================================== */
+[data-theme="toss-clean-airy"] {
+  --color-bg-primary: var(--color-white);
+  --color-bg-secondary: var(--color-gray-50);
+  --color-bg-tertiary: var(--color-gray-100);
+  --color-bg-overlay: rgba(25, 31, 40, 0.50);
+
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-700);
+  --color-text-tertiary: var(--color-gray-600);
+  --color-text-inverse: var(--color-white);
+  --color-text-link: var(--color-blue-700);
+
+  --color-accent: var(--color-blue-600);
+  --color-accent-hover: var(--color-blue-700);
+  --color-accent-active: var(--color-blue-800);
+
+  --color-status-success-bg: var(--color-green-50);
+  --color-status-success-text: var(--color-green-800);
+  --color-status-danger-bg: var(--color-red-50);
+  --color-status-danger-text: var(--color-red-800);
+  --color-status-warning-bg: var(--color-amber-50);
+  --color-status-warning-text: var(--color-amber-900);
+  --color-status-info-bg: var(--color-blue-50);
+  --color-status-info-text: var(--color-blue-900);
+
+  --color-border: var(--color-gray-200);
+  --color-border-strong: var(--color-gray-400);
+  --color-border-subtle: var(--color-gray-100);
+
+  --color-button-primary-bg: var(--color-blue-600);
+  --color-button-primary-text: var(--color-white);
+  --color-button-primary-hover: var(--color-blue-700);
+  --color-button-secondary-bg: var(--color-blue-50);
+  --color-button-secondary-text: var(--color-blue-800);
+  --color-button-secondary-hover: var(--color-blue-100);
+  --color-button-ghost-text: var(--color-gray-700);
+  --color-button-ghost-hover: var(--color-gray-100);
+
+  --color-badge-safe-bg: var(--color-green-100);
+  --color-badge-safe-text: var(--color-green-800);
+  --color-badge-danger-bg: var(--color-red-100);
+  --color-badge-danger-text: var(--color-red-800);
+  --color-badge-warning-bg: var(--color-amber-100);
+  --color-badge-warning-text: var(--color-amber-900);
+  --color-badge-info-bg: var(--color-blue-100);
+  --color-badge-info-text: var(--color-blue-800);
+
+  --color-input-bg: var(--color-gray-50);
+  --color-input-text: var(--color-gray-900);
+  --color-input-placeholder: var(--color-gray-600);
+  --color-input-border: var(--color-gray-500);
+  --color-input-focus-ring: var(--color-blue-600);
+
+  --space-xs: 4px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+
+  --font-size-xs: 13px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 26px;
+  --font-size-3xl: 34px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  --font-family: "Pretendard", "Toss Product Sans", -apple-system, "Noto Sans KR", sans-serif;
+  --card-bg: var(--color-bg-secondary);
+  --card-text: var(--color-text-primary);
+  --card-border: transparent;
+  --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --card-radius: var(--radius-lg);
+  --card-padding: var(--space-md);
+  --header-bg-from: var(--color-bg-primary);
+  --header-bg-to: var(--color-bg-primary);
+  --header-bg: var(--color-bg-primary);
+  --header-text: var(--color-text-primary);
+  --header-height: 64px;
+  --button-radius: var(--radius-md);
+  --button-height: 48px;
+  --button-shadow: none;
+  --button-border-width: 0px;
+  --badge-radius: var(--radius-full);
+  --input-radius: var(--radius-md);
+  --input-height: 48px;
+  --input-border-width: 1px;
+}
+
+/* ==========================================================================
+   C: MagicSchool Studio - 따뜻하고 교육적, 부드러운 그라데이션
+   ========================================================================== */
+[data-theme="magicschool-studio"] {
+  --color-bg-primary: var(--color-stone-50);
+  --color-bg-secondary: var(--color-white);
+  --color-bg-tertiary: var(--color-purple-50);
+  --color-bg-overlay: rgba(59, 7, 100, 0.55);
+
+  --color-text-primary: var(--color-stone-900);
+  --color-text-secondary: var(--color-stone-700);
+  --color-text-tertiary: var(--color-stone-600);
+  --color-text-inverse: var(--color-white);
+  --color-text-link: var(--color-purple-700);
+
+  --color-accent: var(--color-purple-700);
+  --color-accent-hover: var(--color-purple-800);
+  --color-accent-active: var(--color-purple-900);
+
+  --color-status-success-bg: var(--color-green-50);
+  --color-status-success-text: var(--color-green-800);
+  --color-status-danger-bg: var(--color-red-50);
+  --color-status-danger-text: var(--color-red-800);
+  --color-status-warning-bg: var(--color-orange-50);
+  --color-status-warning-text: var(--color-orange-800);
+  --color-status-info-bg: var(--color-purple-50);
+  --color-status-info-text: var(--color-purple-900);
+
+  --color-border: var(--color-stone-200);
+  --color-border-strong: var(--color-stone-500);
+  --color-border-subtle: var(--color-stone-100);
+
+  --color-button-primary-bg: var(--color-purple-700);
+  --color-button-primary-text: var(--color-white);
+  --color-button-primary-hover: var(--color-purple-800);
+  --color-button-secondary-bg: var(--color-purple-100);
+  --color-button-secondary-text: var(--color-purple-900);
+  --color-button-secondary-hover: var(--color-purple-200);
+  --color-button-ghost-text: var(--color-purple-800);
+  --color-button-ghost-hover: var(--color-purple-50);
+
+  --color-badge-safe-bg: var(--color-green-100);
+  --color-badge-safe-text: var(--color-green-800);
+  --color-badge-danger-bg: var(--color-red-100);
+  --color-badge-danger-text: var(--color-red-800);
+  --color-badge-warning-bg: var(--color-orange-100);
+  --color-badge-warning-text: var(--color-orange-800);
+  --color-badge-info-bg: var(--color-purple-100);
+  --color-badge-info-text: var(--color-purple-900);
+
+  --color-input-bg: var(--color-white);
+  --color-input-text: var(--color-stone-900);
+  --color-input-placeholder: var(--color-stone-600);
+  --color-input-border: var(--color-stone-500);
+  --color-input-focus-ring: var(--color-purple-700);
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 28px;
+  --space-xl: 40px;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 36px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --font-family: "Nunito", "Pretendard", "Noto Sans KR", -apple-system, sans-serif;
+  --card-bg: var(--color-bg-secondary);
+  --card-text: var(--color-text-primary);
+  --card-border: var(--color-purple-200);
+  --card-shadow: 0 4px 14px rgba(126, 34, 206, 0.12);
+  --card-radius: var(--radius-lg);
+  --card-padding: var(--space-md);
+  --header-bg-from: var(--color-purple-800);
+  --header-bg-to: var(--color-indigo-800);
+  --header-bg: linear-gradient(135deg, var(--header-bg-from), var(--header-bg-to));
+  --header-text: var(--color-white);
+  --header-height: 64px;
+  --button-radius: var(--radius-md);
+  --button-height: 44px;
+  --button-shadow: 0 2px 6px rgba(126, 34, 206, 0.25);
+  --button-border-width: 0px;
+  --badge-radius: var(--radius-full);
+  --input-radius: var(--radius-md);
+  --input-height: 44px;
+  --input-border-width: 1px;
+}
+
+/* ==========================================================================
+   D: ClassDojo Tactile - 놀이처럼 굵고 대비가 높으며, 눌리는 입체감
+   ========================================================================== */
+[data-theme="classdojo-tactile"] {
+  --color-bg-primary: var(--color-teal-50);
+  --color-bg-secondary: var(--color-white);
+  --color-bg-tertiary: var(--color-teal-100);
+  --color-bg-overlay: rgba(19, 78, 74, 0.65);
+
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-800);
+  --color-text-tertiary: var(--color-gray-700);
+  --color-text-inverse: var(--color-white);
+  --color-text-link: var(--color-blue-800);
+
+  --color-accent: var(--color-teal-700);
+  --color-accent-hover: var(--color-teal-800);
+  --color-accent-active: var(--color-teal-900);
+
+  --color-status-success-bg: var(--color-green-100);
+  --color-status-success-text: var(--color-green-900);
+  --color-status-danger-bg: var(--color-red-100);
+  --color-status-danger-text: var(--color-red-900);
+  --color-status-warning-bg: var(--color-amber-200);
+  --color-status-warning-text: var(--color-amber-900);
+  --color-status-info-bg: var(--color-blue-100);
+  --color-status-info-text: var(--color-blue-900);
+
+  --color-border: var(--color-gray-700);
+  --color-border-strong: var(--color-gray-900);
+  --color-border-subtle: var(--color-teal-100);
+
+  --color-button-primary-bg: var(--color-teal-700);
+  --color-button-primary-text: var(--color-white);
+  --color-button-primary-hover: var(--color-teal-800);
+  --color-button-secondary-bg: var(--color-white);
+  --color-button-secondary-text: var(--color-gray-900);
+  --color-button-secondary-hover: var(--color-amber-100);
+  --color-button-ghost-text: var(--color-teal-800);
+  --color-button-ghost-hover: var(--color-teal-100);
+
+  --color-badge-safe-bg: var(--color-green-100);
+  --color-badge-safe-text: var(--color-green-900);
+  --color-badge-danger-bg: var(--color-red-100);
+  --color-badge-danger-text: var(--color-red-900);
+  --color-badge-warning-bg: var(--color-amber-200);
+  --color-badge-warning-text: var(--color-amber-900);
+  --color-badge-info-bg: var(--color-blue-100);
+  --color-badge-info-text: var(--color-blue-900);
+
+  --color-input-bg: var(--color-white);
+  --color-input-text: var(--color-gray-900);
+  --color-input-placeholder: var(--color-gray-700);
+  --color-input-border: var(--color-gray-900);
+  --color-input-focus-ring: var(--color-blue-700);
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+
+  --font-size-xs: 13px;
+  --font-size-sm: 15px;
+  --font-size-base: 17px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 30px;
+  --font-size-3xl: 38px;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  --font-family: "Baloo 2", "Pretendard", "Noto Sans KR", -apple-system, sans-serif;
+  --card-bg: var(--color-bg-secondary);
+  --card-text: var(--color-text-primary);
+  --card-border: var(--color-gray-900);
+  --card-shadow: 0 5px 0 var(--color-gray-900);
+  --card-radius: var(--radius-lg);
+  --card-padding: var(--space-md);
+  --header-bg-from: var(--color-teal-800);
+  --header-bg-to: var(--color-teal-800);
+  --header-bg: var(--color-teal-800);
+  --header-text: var(--color-white);
+  --header-height: 64px;
+  --button-radius: var(--radius-md);
+  --button-height: 52px;
+  --button-shadow: 0 4px 0 var(--color-gray-900);
+  --button-border-width: 2px;
+  --badge-radius: var(--radius-full);
+  --input-radius: var(--radius-md);
+  --input-height: 52px;
+  --input-border-width: 2px;
+}
+
+/* ==========================================================================
+   classic - 호환용 기본값 (중립, 안전)
+   ========================================================================== */
+[data-theme="classic"] {
+  --color-bg-primary: var(--color-white);
+  --color-bg-secondary: var(--color-gray-50);
+  --color-bg-tertiary: var(--color-gray-100);
+  --color-bg-overlay: rgba(0, 0, 0, 0.50);
+
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-700);
+  --color-text-tertiary: var(--color-gray-600);
+  --color-text-inverse: var(--color-white);
+  --color-text-link: var(--color-blue-700);
+
+  --color-accent: var(--color-blue-700);
+  --color-accent-hover: var(--color-blue-800);
+  --color-accent-active: var(--color-blue-900);
+
+  --color-status-success-bg: var(--color-green-50);
+  --color-status-success-text: var(--color-green-800);
+  --color-status-danger-bg: var(--color-red-50);
+  --color-status-danger-text: var(--color-red-800);
+  --color-status-warning-bg: var(--color-amber-50);
+  --color-status-warning-text: var(--color-amber-900);
+  --color-status-info-bg: var(--color-blue-50);
+  --color-status-info-text: var(--color-blue-800);
+
+  --color-border: var(--color-gray-300);
+  --color-border-strong: var(--color-gray-500);
+  --color-border-subtle: var(--color-gray-200);
+
+  --color-button-primary-bg: var(--color-blue-700);
+  --color-button-primary-text: var(--color-white);
+  --color-button-primary-hover: var(--color-blue-800);
+  --color-button-secondary-bg: var(--color-gray-100);
+  --color-button-secondary-text: var(--color-gray-900);
+  --color-button-secondary-hover: var(--color-gray-200);
+  --color-button-ghost-text: var(--color-blue-700);
+  --color-button-ghost-hover: var(--color-blue-50);
+
+  --color-badge-safe-bg: var(--color-green-100);
+  --color-badge-safe-text: var(--color-green-800);
+  --color-badge-danger-bg: var(--color-red-100);
+  --color-badge-danger-text: var(--color-red-800);
+  --color-badge-warning-bg: var(--color-amber-100);
+  --color-badge-warning-text: var(--color-amber-900);
+  --color-badge-info-bg: var(--color-blue-100);
+  --color-badge-info-text: var(--color-blue-800);
+
+  --color-input-bg: var(--color-white);
+  --color-input-text: var(--color-gray-900);
+  --color-input-placeholder: var(--color-gray-600);
+  --color-input-border: var(--color-gray-500);
+  --color-input-focus-ring: var(--color-blue-700);
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --font-family: -apple-system, "Segoe UI", "Noto Sans KR", Roboto, sans-serif;
+  --card-bg: var(--color-bg-primary);
+  --card-text: var(--color-text-primary);
+  --card-border: var(--color-border);
+  --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.10);
+  --card-radius: var(--radius-md);
+  --card-padding: var(--space-md);
+  --header-bg-from: var(--color-bg-secondary);
+  --header-bg-to: var(--color-bg-secondary);
+  --header-bg: var(--color-bg-secondary);
+  --header-text: var(--color-text-primary);
+  --header-height: 56px;
+  --button-radius: var(--radius-md);
+  --button-height: 40px;
+  --button-shadow: none;
+  --button-border-width: 1px;
+  --badge-radius: var(--radius-sm);
+  --input-radius: var(--radius-md);
+  --input-height: 40px;
+  --input-border-width: 1px;
+}
+
+</style>
+<!-- themes_v3.css 인라인 끝 -->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", "Noto Sans KR", sans-serif; background: #eef0f3; color: #111827; }
+  .lab-top { position: sticky; top: 0; z-index: 5; background: #111827; color: #fff; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+  .lab-top h1 { font-size: 18px; margin: 0; flex: 1 1 280px; }
+  .lab-top label { font-size: 14px; display: flex; gap: 8px; align-items: center; cursor: pointer; }
+  .lab-top select { font: inherit; padding: 4px 8px; }
+  .lab-note { max-width: 1400px; margin: 16px auto 0; padding: 0 20px; font-size: 14px; color: #374151; }
+  .grid { max-width: 1800px; margin: 16px auto; padding: 0 20px 40px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .grayscale .grid { filter: grayscale(100%); }
+
+  /* 테마 열: 각 열이 자기 data-theme의 토큰을 사용한다 */
+  .col { background: var(--color-bg-primary); color: var(--color-text-primary); font-family: var(--font-family); font-size: var(--font-size-base);
+         border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.12); display: flex; flex-direction: column; }
+  .col-head { background: var(--header-bg); color: var(--header-text); min-height: var(--header-height); padding: var(--space-sm) var(--space-md); display: flex; flex-direction: column; justify-content: center; }
+  .col-head h2 { margin: 0; font-size: var(--font-size-lg); }
+  .col-head p { margin: 2px 0 0; font-size: var(--font-size-sm); opacity: .95; }
+  .col-body { padding: var(--space-md); display: flex; flex-direction: column; gap: var(--space-lg); }
+  .col h3 { margin: 0 0 var(--space-sm); font-size: var(--font-size-sm); color: var(--color-text-tertiary); letter-spacing: .02em; }
+
+  .sample { display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm); padding: var(--space-sm) var(--space-md); border-radius: var(--radius-sm); margin-bottom: var(--space-xs); font-size: var(--font-size-sm); }
+  .ratio { font-variant-numeric: tabular-nums; font-size: var(--font-size-xs); font-weight: 700; white-space: nowrap; }
+  .ratio.ok::after { content: " 통과"; }
+  .ratio.ng::after { content: " 실패"; }
+
+  .btn { font: inherit; font-size: var(--font-size-sm); font-weight: 700; min-height: var(--button-height); padding: 0 var(--space-md); border-radius: var(--button-radius);
+         border: var(--button-border-width) solid transparent; cursor: pointer; box-shadow: var(--button-shadow); }
+  .btn-primary { background: var(--color-button-primary-bg); color: var(--color-button-primary-text); border-color: var(--color-button-primary-bg); }
+  .btn-primary:hover { background: var(--color-button-primary-hover); }
+  .btn-secondary { background: var(--color-button-secondary-bg); color: var(--color-button-secondary-text); border-color: var(--color-border-strong); }
+  .btn-secondary:hover { background: var(--color-button-secondary-hover); }
+  .btn-ghost { background: transparent; color: var(--color-button-ghost-text); box-shadow: none; }
+  .btn-ghost:hover { background: var(--color-button-ghost-hover); }
+  .btn:focus-visible, .input:focus { outline: 3px solid var(--color-input-focus-ring); outline-offset: 2px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+  .btn-note { display: block; font-size: var(--font-size-xs); color: var(--color-text-tertiary); margin-top: var(--space-xs); }
+
+  .badge { display: inline-block; padding: 2px var(--space-sm); border-radius: var(--badge-radius); font-size: var(--font-size-xs); font-weight: 700; }
+  .badge-safe { background: var(--color-badge-safe-bg); color: var(--color-badge-safe-text); }
+  .badge-danger { background: var(--color-badge-danger-bg); color: var(--color-badge-danger-text); }
+  .badge-warning { background: var(--color-badge-warning-bg); color: var(--color-badge-warning-text); }
+  .badge-info { background: var(--color-badge-info-bg); color: var(--color-badge-info-text); }
+  .badge-row { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+
+  .card { background: var(--card-bg); color: var(--card-text); border: 1px solid var(--card-border); box-shadow: var(--card-shadow); border-radius: var(--card-radius); padding: var(--card-padding); }
+  .card h4 { margin: 0 0 var(--space-xs); font-size: var(--font-size-lg); }
+  .card p { margin: 0 0 var(--space-sm); font-size: var(--font-size-sm); color: var(--color-text-secondary); }
+  .card a { color: var(--color-text-link); font-size: var(--font-size-sm); }
+
+  .field label { display: block; font-size: var(--font-size-sm); font-weight: 700; margin-bottom: var(--space-xs); }
+  .input { width: 100%; min-height: var(--input-height); padding: 0 var(--space-md); font: inherit; font-size: var(--font-size-sm); background: var(--color-input-bg); color: var(--color-input-text);
+           border: var(--input-border-width) solid var(--color-input-border); border-radius: var(--input-radius); }
+  .input::placeholder { color: var(--color-input-placeholder); opacity: 1; }
+  .status { padding: var(--space-sm) var(--space-md); border-radius: var(--radius-sm); font-size: var(--font-size-sm); margin-bottom: var(--space-xs); border: 1px solid var(--color-border); }
+</style>
+</head>
+<body>
+<header class="lab-top">
+  <h1>테마 실험실: A / B / C / D + classic</h1>
+  <label><input type="checkbox" id="gray-toggle"> 흑백 보기 (grayscale 100%)</label>
+  <label>페이지 테마
+    <select id="page-theme"></select>
+  </label>
+</header>
+<p class="lab-note">각 숫자는 브라우저에서 실제 적용된 색으로 계산한 WCAG 2.1 대비(글자:배경)입니다. 일반 글자 4.5:1, 큰 글자 3:1 기준이며, 전체 수학 검증은 <code>verify_wcag_matrix.mjs</code>가 담당합니다.</p>
+<main class="grid" id="grid" aria-label="테마 비교"></main>
+
+<!-- theme_engine_v3.js 인라인 시작 -->
+<script id="inline-engine">
+/* theme_engine_v3.js - 바닐라 JS 테마 전환 엔진 (브라우저/Node 양쪽에서 로드 가능) */
+(function (root, factory) {
+  if (typeof module === "object" && module.exports) module.exports = factory();
+  else root.ThemeEngine = factory();
+})(typeof self !== "undefined" ? self : this, function () {
+  "use strict";
+
+  var THEMES = [
+    { id: "linear-crisp", alias: "A", name: "A: Linear Crisp", description: "날카롭고 미니멀한 무채색 + 인디고 포인트" },
+    { id: "toss-clean-airy", alias: "B", name: "B: Toss Clean Airy", description: "밝고 여백이 넓으며 둥글고 친근한 스타일" },
+    { id: "magicschool-studio", alias: "C", name: "C: MagicSchool Studio", description: "따뜻하고 교육적인 느낌, 부드러운 그라데이션" },
+    { id: "classdojo-tactile", alias: "D", name: "D: ClassDojo Tactile", description: "놀이처럼 굵고 대비가 높으며 눌리는 입체감" },
+    { id: "classic", alias: "classic", name: "classic", description: "호환용 기본값, 중립적이고 안전한 스타일" }
+  ];
+
+  function ThemeEngine(options) {
+    options = options || {};
+    this.storageKey = options.storageKey || "capstone.theme.v3";
+    this.defaultTheme = options.defaultTheme || "classic";
+    this.target = options.target || (typeof document !== "undefined" ? document.documentElement : null);
+    this.storage = options.storage !== undefined ? options.storage : this._detectStorage();
+    this._listeners = [];
+    this._current = null;
+
+    var saved = this._read();
+    this.setTheme(this._resolve(saved) || this._resolve(this.defaultTheme) || "classic", { persist: false });
+  }
+
+  ThemeEngine.prototype._detectStorage = function () {
+    try {
+      if (typeof localStorage !== "undefined") return localStorage;
+    } catch (e) { /* 접근 차단 환경 */ }
+    return null;
+  };
+
+  ThemeEngine.prototype._read = function () {
+    try { return this.storage ? this.storage.getItem(this.storageKey) : null; }
+    catch (e) { return null; }
+  };
+
+  ThemeEngine.prototype._write = function (value) {
+    try { if (this.storage) this.storage.setItem(this.storageKey, value); }
+    catch (e) { /* 저장 실패는 무시 (시크릿 모드 등) */ }
+  };
+
+  /** id 또는 별칭(A/B/C/D)을 정식 id로 바꾼다. 모르는 값이면 null. */
+  ThemeEngine.prototype._resolve = function (name) {
+    if (!name) return null;
+    var key = String(name).toLowerCase();
+    for (var i = 0; i < THEMES.length; i++) {
+      if (THEMES[i].id === key || THEMES[i].alias.toLowerCase() === key) return THEMES[i].id;
+    }
+    return null;
+  };
+
+  ThemeEngine.prototype.setTheme = function (themeName, opts) {
+    var id = this._resolve(themeName);
+    if (!id) throw new Error("알 수 없는 테마: " + themeName);
+    var persist = !(opts && opts.persist === false);
+    var previous = this._current;
+    this._current = id;
+    if (this.target && this.target.setAttribute) this.target.setAttribute("data-theme", id);
+    if (persist) this._write(id);
+    if (previous !== id) {
+      for (var i = 0; i < this._listeners.length; i++) {
+        try { this._listeners[i](id, previous); } catch (e) { /* 한 리스너 오류가 다른 리스너를 막지 않게 한다 */ }
+      }
+    }
+    return id;
+  };
+
+  ThemeEngine.prototype.getTheme = function () { return this._current; };
+
+  ThemeEngine.prototype.getAvailableThemes = function () {
+    return THEMES.map(function (t) { return { id: t.id, alias: t.alias, name: t.name, description: t.description }; });
+  };
+
+  /** 콜백 등록. 해제 함수를 돌려준다. */
+  ThemeEngine.prototype.onThemeChange = function (callback) {
+    if (typeof callback !== "function") throw new TypeError("callback은 함수여야 합니다");
+    var list = this._listeners;
+    list.push(callback);
+    return function unsubscribe() {
+      var idx = list.indexOf(callback);
+      if (idx >= 0) list.splice(idx, 1);
+    };
+  };
+
+  ThemeEngine.THEMES = THEMES;
+  return ThemeEngine;
+});
+
+</script>
+<!-- theme_engine_v3.js 인라인 끝 -->
+<script>
+(function () {
+  var engine = new ThemeEngine({ storageKey: "capstone.theme.lab" });
+  var grid = document.getElementById("grid");
+
+  // WCAG 2.1 상대 휘도와 대비
+  function parse(c) {
+    c = c.trim();
+    var m = c.match(/^#([0-9a-f]{6})$/i);
+    if (m) { var n = parseInt(m[1], 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+    m = c.match(/rgba?\(([^)]+)\)/);
+    if (m) return m[1].split(",").slice(0, 3).map(Number);
+    return null;
+  }
+  function lum(rgb) {
+    return rgb.map(function (v) { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); })
+      .reduce(function (a, v, i) { return a + v * [0.2126, 0.7152, 0.0722][i]; }, 0);
+  }
+  function ratio(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
+  function token(el, name) { return getComputedStyle(el).getPropertyValue(name).trim(); }
+
+  var TEXT_SAMPLES = [
+    ["본문 글자 (text-primary)", "--color-text-primary", "--color-bg-primary"],
+    ["보조 글자 (text-secondary)", "--color-text-secondary", "--color-bg-primary"],
+    ["3차 글자 (text-tertiary)", "--color-text-tertiary", "--color-bg-tertiary"],
+    ["링크 (text-link)", "--color-text-link", "--color-bg-secondary"],
+    ["반전 글자 (text-inverse)", "--color-text-inverse", "--color-accent"]
+  ];
+  var STATUS = [["안전 / 성공", "success"], ["위험 / 오류", "danger"], ["주의", "warning"], ["안내", "info"]];
+
+  function html(t) {
+    var s = '<div class="col-head"><h2>' + t.name + '</h2><p>' + t.description + '</p></div><div class="col-body">';
+    s += '<section><h3>글자 샘플과 대비</h3>';
+    TEXT_SAMPLES.forEach(function (r) {
+      s += '<div class="sample" data-fg="' + r[1] + '" data-bg="' + r[2] + '" style="color:var(' + r[1] + ');background:var(' + r[2] + ')"><span>' + r[0] + '</span><span class="ratio"></span></div>';
+    });
+    STATUS.forEach(function (r) {
+      s += '<div class="sample" data-fg="--color-status-' + r[1] + '-text" data-bg="--color-status-' + r[1] + '-bg" style="color:var(--color-status-' + r[1] + '-text);background:var(--color-status-' + r[1] + '-bg)"><span>' + r[0] + ' 상태</span><span class="ratio"></span></div>';
+    });
+    s += '</section><section><h3>버튼</h3><div class="btn-row">' +
+      '<button class="btn btn-primary" data-fg="--color-button-primary-text" data-bg="--color-button-primary-bg">주요</button>' +
+      '<button class="btn btn-secondary" data-fg="--color-button-secondary-text" data-bg="--color-button-secondary-bg">보조</button>' +
+      '<button class="btn btn-ghost" data-fg="--color-button-ghost-text" data-bg="--color-bg-primary">고스트</button></div>' +
+      '<span class="btn-note" data-pairs="1"></span></section>';
+    s += '<section><h3>배지</h3><div class="badge-row">' +
+      '<span class="badge badge-safe" data-fg="--color-badge-safe-text" data-bg="--color-badge-safe-bg">안전</span>' +
+      '<span class="badge badge-danger" data-fg="--color-badge-danger-text" data-bg="--color-badge-danger-bg">위험</span>' +
+      '<span class="badge badge-warning" data-fg="--color-badge-warning-text" data-bg="--color-badge-warning-bg">주의</span>' +
+      '<span class="badge badge-info" data-fg="--color-badge-info-text" data-bg="--color-badge-info-bg">안내</span></div>' +
+      '<span class="btn-note" data-badges="1"></span></section>';
+    s += '<section><h3>카드</h3><div class="card"><h4>횡단보도 건너기</h4><p>초록불이 켜지면 좌우를 살피고 천천히 건너요.</p><a href="#" onclick="return false">자세히 보기</a></div></section>';
+    s += '<section><h3>입력창</h3><div class="field"><label>이름 쓰기</label><input class="input" type="text" placeholder="여기에 입력하세요"></div>' +
+      '<span class="btn-note" data-input="1"></span></section></div>';
+    return s;
+  }
+
+  function fillRatios(col) {
+    col.querySelectorAll(".sample").forEach(function (el) {
+      var r = ratio(parse(token(col, el.dataset.fg)), parse(token(col, el.dataset.bg)));
+      var span = el.querySelector(".ratio");
+      span.textContent = r.toFixed(2) + ":1";
+      span.className = "ratio " + (r >= 4.5 ? "ok" : "ng");
+    });
+    function line(pairs) {
+      return pairs.map(function (p) {
+        var r = ratio(parse(token(col, p[1])), parse(token(col, p[2])));
+        return p[0] + " " + r.toFixed(2) + ":1 " + (r >= 4.5 ? "통과" : "실패");
+      }).join(" / ");
+    }
+    col.querySelector("[data-pairs]").textContent = line([
+      ["주요", "--color-button-primary-text", "--color-button-primary-bg"],
+      ["보조", "--color-button-secondary-text", "--color-button-secondary-bg"],
+      ["고스트", "--color-button-ghost-text", "--color-bg-primary"]]);
+    col.querySelector("[data-badges]").textContent = line([
+      ["안전", "--color-badge-safe-text", "--color-badge-safe-bg"],
+      ["위험", "--color-badge-danger-text", "--color-badge-danger-bg"],
+      ["주의", "--color-badge-warning-text", "--color-badge-warning-bg"],
+      ["안내", "--color-badge-info-text", "--color-badge-info-bg"]]);
+    col.querySelector("[data-input]").textContent = line([
+      ["입력 글자", "--color-input-text", "--color-input-bg"],
+      ["안내 문구", "--color-input-placeholder", "--color-input-bg"]]) +
+      " / 테두리 " + ratio(parse(token(col, "--color-input-border")), parse(token(col, "--color-input-bg"))).toFixed(2) + ":1 (기준 3:1)";
+  }
+
+  engine.getAvailableThemes().forEach(function (t) {
+    var col = document.createElement("section");
+    col.className = "col";
+    col.setAttribute("data-theme", t.id);
+    col.innerHTML = html(t);
+    grid.appendChild(col);
+    fillRatios(col);
+  });
+
+  var sel = document.getElementById("page-theme");
+  engine.getAvailableThemes().forEach(function (t) {
+    var o = document.createElement("option"); o.value = t.id; o.textContent = t.name; sel.appendChild(o);
+  });
+  sel.value = engine.getTheme();
+  sel.addEventListener("change", function () { engine.setTheme(sel.value); });
+  engine.onThemeChange(function (id) { sel.value = id; });
+
+  document.getElementById("gray-toggle").addEventListener("change", function (e) {
+    document.body.classList.toggle("grayscale", e.target.checked);
+  });
+})();
+</script>
+</body>
+</html>

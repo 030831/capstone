@@ -1,0 +1,31 @@
+{
+ "key": "cde51286ce3ff8f5ff8edbe5b3c47c892dd021fb",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-082",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 148,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 63,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00086145,
+ "text": "{\"status\":\"UNCERTAIN\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"구명조끼 착용도 입수 전 필수 안전 행동으로, 정답 유일성이 불명확함.\"}",
+ "verdict": {
+  "status": "UNCERTAIN",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "구명조끼 착용도 입수 전 필수 안전 행동으로, 정답 유일성이 불명확함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.460Z"
+}

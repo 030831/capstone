@@ -1,0 +1,31 @@
+{
+ "key": "3ca78717d284fd984ff6c450d0722c861df1e1f6",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-031",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 89,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014817,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답 [0]은 공식 근거의 금지 행동(다른 사람의 약 먹지 않기)과 정확히 일치하며, 나머지 보기는 오답으로 명확히 구분된다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답 [0]은 공식 근거의 금지 행동(다른 사람의 약 먹지 않기)과 정확히 일치하며, 나머지 보기는 오답으로 명확히 구분된다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.409Z"
+}

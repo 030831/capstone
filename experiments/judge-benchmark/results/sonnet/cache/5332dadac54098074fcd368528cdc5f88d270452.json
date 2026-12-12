@@ -1,0 +1,31 @@
+{
+ "key": "5332dadac54098074fcd368528cdc5f88d270452",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-029",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 227,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 92,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00119745,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답[1]이 이어폰 음악을 크게 들으며 차도 옆 보행으로 명백한 위험 행동이며, 안전 행동인 [0]이 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답[1]이 이어폰 음악을 크게 들으며 차도 옆 보행으로 명백한 위험 행동이며, 안전 행동인 [0]이 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.516Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "606d92ae5f8e43aede061da77f22512e866357e8",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-004",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 462,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 79,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014622,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"공식 근거상 흔들리는 중 계단 이동은 금지이며, 정답은 [0] 탁자 아래 머리 보호여야 한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "공식 근거상 흔들리는 중 계단 이동은 금지이며, 정답은 [0] 탁자 아래 머리 보호여야 한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.446Z"
+}

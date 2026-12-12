@@ -8,10 +8,21 @@
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
     "test": "node --test tests/*.test.mjs",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "build:play": "node multiplication-worksheet/worksheets/build-play.mjs",
+    "test:e2e:play": "PLAY_E2E=1 playwright test tests/e2e/play.spec.js",
+    "test:e2e:student": "STUDENT_E2E=1 playwright test tests/e2e/student.spec.js",
+    "test:e2e:teacher": "TEACHER_E2E=1 playwright test tests/e2e/teacher.spec.js",
+    "test:e2e:teacherapp": "TEACHERAPP_E2E=1 playwright test tests/e2e/teacherapp.spec.js tests/e2e/teacherapp-live.spec.js tests/e2e/teacherapp-roster.spec.js",
+    "test:e2e:teacher-pipeline": "TEACHER_PIPELINE_E2E=1 playwright test tests/e2e/teacher-pipeline.spec.js",
+    "test:e2e:portal": "PORTAL_E2E=1 playwright test tests/e2e/portal.spec.js",
+    "test:e2e:demo-tour": "DEMO_TOUR_E2E=1 playwright test tests/e2e/demo-tour.spec.js",
+    "test:e2e:human-eval": "HUMAN_EVAL_E2E=1 playwright test tests/e2e/human-eval-export.spec.js",
+    "test:e2e:auth-security": "AUTH_E2E=1 playwright test tests/e2e/auth-security.spec.js"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
+    "qrcode": "^1.5.4",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
@@ -20,6 +31,7 @@
     "@playwright/test": "^1.56.1",
     "@vitejs/plugin-react": "^5.1.0",
     "prettier": "^3.9.10",
+    "sharp": "^0.35.6",
     "vite": "^7.2.2"
   }
 }

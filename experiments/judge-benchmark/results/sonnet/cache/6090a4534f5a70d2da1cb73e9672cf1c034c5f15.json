@@ -1,0 +1,31 @@
+{
+ "key": "6090a4534f5a70d2da1cb73e9672cf1c034c5f15",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-110",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 603,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017112,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0)은 껍질째 달걀 금지라는 공식 근거와 일치하며, 오답 보기 1·2는 명백한 위험 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0)은 껍질째 달걀 금지라는 공식 근거와 일치하며, 오답 보기 1·2는 명백한 위험 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.483Z"
+}

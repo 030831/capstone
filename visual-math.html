@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>늘봄 — 맞춤형 시각 수학 &amp; 오답 원인 처방 스튜디오</title>
+    <link rel="icon" type="image/svg+xml" href="./sprout.svg" />
+    <link rel="preload" href="./fonts/NanumSquareNeo-bRg.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/NanumSquareNeo-cBd.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/NanumSquareNeo-dEb.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/NanumSquareRoundB.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/NanumSquareRoundEB.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      :root,
+      html[data-theme='light'] {
+        --vm-student-canvas: #fbf6ec;
+        --vm-student-surface: #fffdf8;
+        --vm-student-tray: #f4ede0;
+        --vm-warn-bg: rgba(234, 118, 45, 0.11);
+        --vm-warn-ink: #9a440f;
+        --vm-warn-line: rgba(234, 118, 45, 0.32);
+        --vm-warn-bar: #d9823b;
+      }
+      html[data-theme='dark'] {
+        --vm-student-canvas: #131a16;
+        --vm-student-surface: #1b241f;
+        --vm-student-tray: #243029;
+        --vm-warn-bg: rgba(245, 163, 92, 0.12);
+        --vm-warn-ink: #f5a35c;
+        --vm-warn-line: rgba(245, 163, 92, 0.35);
+        --vm-warn-bar: #cf8649;
+      }
+      @keyframes vm-pop {
+        0% {
+          transform: scale(0.97);
+        }
+        60% {
+          transform: scale(1.02);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        #vm-print-sheet,
+        #vm-print-sheet * {
+          visibility: visible;
+        }
+        #vm-print-sheet {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          background: #ffffff !important;
+          color: #1d2b24 !important;
+        }
+      }
+      @font-face {
+        font-family: 'NanumSquareNeo';
+        src: url('./fonts/NanumSquareNeo-bRg.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'NanumSquareNeo';
+        src: url('./fonts/NanumSquareNeo-cBd.woff2') format('woff2');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'NanumSquareNeo';
+        src: url('./fonts/NanumSquareNeo-dEb.woff2') format('woff2');
+        font-weight: 800;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'NanumSquareRound';
+        src: url('./fonts/NanumSquareRoundB.woff2') format('woff2');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'NanumSquareRound';
+        src: url('./fonts/NanumSquareRoundEB.woff2') format('woff2');
+        font-weight: 800;
+        font-style: normal;
+        font-display: swap;
+      }
+    </style>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-canvas: var(--bg-canvas);
+        --color-sunken: var(--bg-sunken);
+        --color-surface: var(--bg-surface);
+        --color-elevated: var(--bg-elevated);
+        --color-ink: var(--text-primary);
+        --color-muted: var(--text-secondary);
+        --color-line-subtle: var(--border-subtle);
+        --color-line: var(--border-default);
+        --color-line-strong: var(--border-strong);
+        --color-leaf: var(--accent-primary);
+        --color-leaf-ink: var(--accent-primary-ink);
+        --color-leaf-soft: var(--accent-primary-soft);
+        --color-water: var(--accent-info);
+        --color-water-ink: var(--accent-info-ink);
+        --color-water-soft: var(--accent-info-soft);
+        --color-plum: var(--accent-model);
+        --color-plum-ink: var(--accent-model-ink);
+        --color-plum-soft: var(--accent-model-soft);
+        --color-action: var(--accent-action);
+        --color-action-ink: var(--accent-action-ink);
+        --color-action-soft: var(--accent-action-soft);
+        --color-on-accent: var(--text-on-accent);
+        --color-on-action: var(--text-on-action);
+        --color-student-canvas: var(--vm-student-canvas);
+        --color-student-surface: var(--vm-student-surface);
+        --color-student-tray: var(--vm-student-tray);
+        --color-warn-soft: var(--vm-warn-bg);
+        --color-warn-ink: var(--vm-warn-ink);
+        --color-warn-line: var(--vm-warn-line);
+        --color-warn-bar: var(--vm-warn-bar);
+        --font-sans: 'NanumSquareNeo', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+        --font-student: 'NanumSquareRound', 'NanumSquareNeo', system-ui, sans-serif;
+        --shadow-card: var(--elevation-surface);
+        --shadow-float: var(--elevation-elevated);
+      }
+      body {
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+        font-family: var(--font-sans);
+        word-break: keep-all;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-canvas text-ink antialiased selection:bg-leaf-soft selection:text-leaf-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/visual-math-app/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,2674 @@
+{
+ "jobs": {
+  "scene_SAFE-QUAKE-01": {
+   "spec": {
+    "id": "scene_SAFE-QUAKE-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-QUAKE-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child stands in a bright classroom during an earthquake: the ceiling lamp is swinging and a few books are falling from a shelf. The child looks surprised and alert. A sturdy wooden desk and a large glass window are both visible nearby. The child is standing, not hiding yet. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child calmly reading a book in a quiet library",
+      "a child standing in a classroom while things shake and books fall",
+      "a child crouching under a desk protecting their head"
+     ],
+     "correct": "B",
+     "target": "a child standing in a classroom while things shake and books fall"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 561307437,
+     "file": "out\\tier1v2\\scene_SAFE-QUAKE-01__a0.png",
+     "gen_s": 17.11,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.22,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.655,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 3.108,
+     "sim": {
+      "clip_person_cos": 0.9803,
+      "color_person_cos": 0.6115,
+      "color_torso_cos": 0.3821,
+      "person_box": [
+       285.8,
+       124.9,
+       533.7,
+       941.3
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-QUAKE-01": {
+   "spec": {
+    "id": "model_SAFE-QUAKE-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-QUAKE-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child is crouching under a sturdy wooden desk, holding one desk leg with one hand and covering the head with the other arm, staying calm, in a classroom. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child running down the stairs",
+      "a child taking cover under a desk and protecting their head",
+      "a child standing next to a big glass window"
+     ],
+     "correct": "B",
+     "target": "a child taking cover under a desk and protecting their head"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2832219087,
+     "file": "out\\tier1v2\\model_SAFE-QUAKE-01__a0.png",
+     "gen_s": 15.35,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.27,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.684,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.309,
+     "sim": {
+      "clip_person_cos": 0.7649,
+      "color_person_cos": 0.7144,
+      "color_torso_cos": 0.5771,
+      "person_box": [
+       223.7,
+       281.9,
+       772.7,
+       874.2
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-FIRE-01": {
+   "spec": {
+    "id": "scene_SAFE-FIRE-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-FIRE-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child stands in a building hallway. Gray smoke is coming from under a door at the far end. On one side there is a closed metal elevator door with call buttons, and on the other side an open door to a staircase. The child looks worried and stands still, deciding what to do. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child in a hallway noticing smoke",
+      "a child staying low with a towel over the mouth going down the stairs",
+      "a child waiting for a bus at a bus stop"
+     ],
+     "correct": "A",
+     "target": "a child in a hallway noticing smoke"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 3261977567,
+     "file": "out\\tier1v2\\scene_SAFE-FIRE-01__a0.png",
+     "gen_s": 15.4,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.22,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.442,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.311,
+     "sim": {
+      "clip_person_cos": 0.9645,
+      "color_person_cos": 0.2013,
+      "color_torso_cos": 0.0424,
+      "person_box": [
+       374.0,
+       133.8,
+       626.1,
+       933.3
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-FIRE-01": {
+   "spec": {
+    "id": "model_SAFE-FIRE-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-FIRE-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child crouches low and covers the nose and mouth with a wet towel while walking down an emergency staircase, with light gray smoke above. The elevator is far behind. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child pressing the elevator button",
+      "a child staying low with a towel over the mouth going down the stairs",
+      "a child hiding inside a closet"
+     ],
+     "correct": "B",
+     "target": "a child staying low with a towel over the mouth going down the stairs"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2225544404,
+     "file": "out\\tier1v2\\model_SAFE-FIRE-01__a0.png",
+     "gen_s": 17.46,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.24,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 2.45
+     },
+     "gate": {
+      "ocr_chars": "0",
+      "person": 0.639,
+      "blood": 0.0,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.304,
+     "sim": {
+      "clip_person_cos": 0.8916,
+      "color_person_cos": 0.9136,
+      "color_torso_cos": 0.9926,
+      "person_box": [
+       383.2,
+       146.3,
+       639.0,
+       933.0
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-KITCHEN-02": {
+   "spec": {
+    "id": "scene_SAFE-KITCHEN-02",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-KITCHEN-02",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). At a classroom craft table, the child holds a pair of closed scissors after cutting paper. A friend sitting across the table reaches out an open hand asking for the scissors. Colored paper pieces are on the table. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a friend asking a child to pass the scissors at a craft table",
+      "children playing ball in a schoolyard",
+      "a child passing scissors handle-first with the blades held closed"
+     ],
+     "correct": "A",
+     "target": "a friend asking a child to pass the scissors at a craft table"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2874407778,
+     "file": "out\\tier1v2\\scene_SAFE-KITCHEN-02__a0.png",
+     "gen_s": 15.3,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.641,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.292,
+     "sim": {
+      "clip_person_cos": 0.7755,
+      "color_person_cos": 0.2262,
+      "color_torso_cos": 0.0001,
+      "person_box": [
+       42.9,
+       209.1,
+       367.0,
+       901.3
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-KITCHEN-02": {
+   "spec": {
+    "id": "model_SAFE-KITCHEN-02",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-KITCHEN-02",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child passes the scissors to the friend safely: the child grips the closed blades inside the fist with the points facing down, and holds out the handle loops toward the friend; the handle loops are clearly next to the friend's open hand. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child running while holding scissors",
+      "a child passing scissors handle-first with the blades held closed",
+      "a child cutting colored paper alone"
+     ],
+     "correct": "B",
+     "target": "a child passing scissors handle-first with the blades held closed"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 3168194462,
+     "file": "out\\tier1v2\\model_SAFE-KITCHEN-02__a0.png",
+     "gen_s": 15.26,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.24,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.609,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.299,
+     "sim": {
+      "clip_person_cos": 0.9014,
+      "color_person_cos": 0.2355,
+      "color_torso_cos": 0.0575,
+      "person_box": [
+       380.5,
+       61.3,
+       658.7,
+       937.4
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-ELEC-01": {
+   "spec": {
+    "id": "scene_SAFE-ELEC-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-ELEC-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). In a hallway next to a bathroom, the child has just washed hands; the hands are dripping with water droplets. Next to the child is a wall power outlet with a lamp plug in it, and a dry towel hanging on a hook nearby. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child with wet hands standing near a wall power outlet",
+      "a child with dry hands pulling out a plug by holding the plug body",
+      "a child brushing teeth at a sink"
+     ],
+     "correct": "A",
+     "target": "a child with wet hands standing near a wall power outlet"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 3595497094,
+     "file": "out\\tier1v2\\scene_SAFE-ELEC-01__a0.png",
+     "gen_s": 15.28,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.23,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.576,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.284,
+     "sim": {
+      "clip_person_cos": 0.8096,
+      "color_person_cos": 0.1797,
+      "color_torso_cos": 0.0358,
+      "person_box": [
+       413.2,
+       96.0,
+       687.7,
+       937.4
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-ELEC-01": {
+   "spec": {
+    "id": "model_SAFE-ELEC-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-ELEC-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child, with completely dry hands, holds the plastic body of the plug firmly and pulls it straight out of the wall outlet. A towel hangs over the child's shoulder. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child with dry hands pulling out a plug by holding the plug body",
+      "a child sticking chopsticks into an outlet",
+      "a child pulling a plug out by yanking the cord"
+     ],
+     "correct": "A",
+     "target": "a child with dry hands pulling out a plug by holding the plug body"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2275543418,
+     "file": "out\\tier1v2\\model_SAFE-ELEC-01__a0.png",
+     "gen_s": 15.24,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.26,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.588,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.305,
+     "sim": {
+      "clip_person_cos": 0.8944,
+      "color_person_cos": 0.7755,
+      "color_torso_cos": 0.9233,
+      "person_box": [
+       326.4,
+       77.4,
+       653.9,
+       941.9
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-CHOKE-01": {
+   "spec": {
+    "id": "scene_SAFE-CHOKE-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-CHOKE-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). At a dining table at lunch, the child's friend has food stuck in the throat: the friend holds both hands to the throat with a worried face. The child sits next to the friend and notices. A bowl of rice and a cup of water are on the table. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child calling for help on the phone while an adult comes",
+      "two children happily sharing snacks",
+      "a child noticing a friend who is choking at the table"
+     ],
+     "correct": "C",
+     "target": "a child noticing a friend who is choking at the table"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 3915254619,
+     "file": "out\\tier1v2\\scene_SAFE-CHOKE-01__a0.png",
+     "gen_s": 15.32,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.26,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.656,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.299,
+     "sim": {
+      "clip_person_cos": 0.7797,
+      "color_person_cos": 0.2461,
+      "color_torso_cos": 0.0065,
+      "person_box": [
+       137.5,
+       229.2,
+       403.0,
+       928.0
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-CHOKE-01": {
+   "spec": {
+    "id": "model_SAFE-CHOKE-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-CHOKE-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child stands up and calls for help, holding a phone to the ear and waving to a teacher who is hurrying over to the choking friend. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child giving a cup of water to a friend",
+      "a child calling for help on the phone while an adult comes",
+      "a child continuing to eat lunch"
+     ],
+     "correct": "B",
+     "target": "a child calling for help on the phone while an adult comes"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2606918634,
+     "file": "out\\tier1v2\\model_SAFE-CHOKE-01__a0.png",
+     "gen_s": 15.3,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.23,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.614,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.315,
+     "sim": {
+      "clip_person_cos": 0.9531,
+      "color_person_cos": 0.9994,
+      "color_torso_cos": 1.0,
+      "person_box": [
+       256.2,
+       102.5,
+       556.1,
+       941.5
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-BURN-01": {
+   "spec": {
+    "id": "scene_SAFE-BURN-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-BURN-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). In a kitchen, a cup of hot tea has just tipped over on the table, with steam rising. The child holds one hand that has a small red spot on it and looks surprised. A sink with a faucet is in the background. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child who just touched a spilled hot drink and hurt their hand",
+      "a child baking cookies with an adult",
+      "a child cooling a burned hand under cool running water"
+     ],
+     "correct": "A",
+     "target": "a child who just touched a spilled hot drink and hurt their hand"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 524652990,
+     "file": "out\\tier1v2\\scene_SAFE-BURN-01__a0.png",
+     "gen_s": 15.33,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.24,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 0.93
+     },
+     "gate": {
+      "ocr_chars": "T",
+      "person": 0.664,
+      "blood": 0.218,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.313,
+     "sim": {
+      "clip_person_cos": 0.9122,
+      "color_person_cos": 0.8993,
+      "color_torso_cos": 0.9999,
+      "person_box": [
+       343.7,
+       73.7,
+       660.0,
+       959.3
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-BURN-01": {
+   "spec": {
+    "id": "model_SAFE-BURN-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-BURN-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child holds the hurt hand under cool running water from the kitchen faucet, calm, while an adult stands beside the child to help. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child putting toothpaste on a hand",
+      "a child putting ice directly on a hand",
+      "a child cooling a burned hand under cool running water"
+     ],
+     "correct": "C",
+     "target": "a child cooling a burned hand under cool running water"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2212168957,
+     "file": "out\\tier1v2\\model_SAFE-BURN-01__a0.png",
+     "gen_s": 15.31,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.462,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.284,
+     "sim": {
+      "clip_person_cos": 0.8404,
+      "color_person_cos": 0.9359,
+      "color_torso_cos": 0.9964,
+      "person_box": [
+       335.0,
+       209.6,
+       575.4,
+       924.9
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-TRAFFIC-01": {
+   "spec": {
+    "id": "scene_SAFE-TRAFFIC-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-TRAFFIC-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child stands on the sidewalk behind the curb, just before a zebra crosswalk, not on the road yet. The pedestrian signal shows a plain green walking figure light with no text. A car on the road is approaching and slowing down. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child crossing a crosswalk with a raised hand while cars wait",
+      "a child riding a bicycle in a park",
+      "a child waiting at the edge of a crosswalk with a car approaching"
+     ],
+     "correct": "C",
+     "target": "a child waiting at the edge of a crosswalk with a car approaching"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2570357514,
+     "file": "out\\tier1v2\\scene_SAFE-TRAFFIC-01__a0.png",
+     "gen_s": 15.31,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.26,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.405,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.281,
+     "sim": {
+      "clip_person_cos": 0.9426,
+      "color_person_cos": 0.9718,
+      "color_torso_cos": 0.9998,
+      "person_box": [
+       406.6,
+       119.4,
+       612.9,
+       906.4
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-TRAFFIC-01": {
+   "spec": {
+    "id": "model_SAFE-TRAFFIC-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-TRAFFIC-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child raises one hand high and looks to the side while walking across the zebra crosswalk; the cars on both sides have fully stopped behind the line. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child crossing a crosswalk with a raised hand while cars wait",
+      "a child running across the road between moving cars",
+      "a child standing still on the sidewalk"
+     ],
+     "correct": "A",
+     "target": "a child crossing a crosswalk with a raised hand while cars wait"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2500632615,
+     "file": "out\\tier1v2\\model_SAFE-TRAFFIC-01__a0.png",
+     "gen_s": 15.32,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.22,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.398,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.284,
+     "sim": {
+      "clip_person_cos": 0.8851,
+      "color_person_cos": 0.2907,
+      "color_torso_cos": 0.1346,
+      "person_box": [
+       385.4,
+       114.1,
+       675.7,
+       907.3
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-STRANGER-01": {
+   "spec": {
+    "id": "scene_SAFE-STRANGER-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-STRANGER-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). Inside a big bright supermarket aisle with shelves of colorful plain boxes, the child stands alone and looks around anxiously, separated from the parent. No parent is in sight. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child shopping happily with a parent",
+      "a lost child alone in a supermarket aisle",
+      "a child asking a store worker in an apron for help"
+     ],
+     "correct": "B",
+     "target": "a lost child alone in a supermarket aisle"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 3374454320,
+     "file": "out\\tier1v2\\scene_SAFE-STRANGER-01__a0.png",
+     "gen_s": 15.3,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.726,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.299,
+     "sim": {
+      "clip_person_cos": 0.937,
+      "color_person_cos": 0.682,
+      "color_torso_cos": 0.6634,
+      "person_box": [
+       393.1,
+       82.4,
+       629.1,
+       932.4
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-STRANGER-01": {
+   "spec": {
+    "id": "model_SAFE-STRANGER-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-STRANGER-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child stays in the same place in the supermarket aisle and asks a friendly store worker wearing a plain green apron for help; the worker kneels down to listen kindly. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child asking a store worker in an apron for help",
+      "a child running out of the store to the road",
+      "a child hiding behind the shelves"
+     ],
+     "correct": "A",
+     "target": "a child asking a store worker in an apron for help"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 581141313,
+     "file": "out\\tier1v2\\model_SAFE-STRANGER-01__a0.png",
+     "gen_s": 15.31,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.24,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.614,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.3,
+     "sim": {
+      "clip_person_cos": 0.9756,
+      "color_person_cos": 0.9462,
+      "color_torso_cos": 0.9999,
+      "person_box": [
+       378.9,
+       75.8,
+       652.2,
+       945.9
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-FLOOD-02": {
+   "spec": {
+    "id": "scene_SAFE-FLOOD-02",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-FLOOD-02",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). Inside a living room during a typhoon. Through a large window in the background, strong wind bends the trees and heavy rain falls outside. The child stands in the middle of the room, looking toward the window. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child sitting calmly in an inner room far from the windows",
+      "a child playing at the beach on a sunny day",
+      "a child indoors on a stormy windy day with heavy rain outside"
+     ],
+     "correct": "C",
+     "target": "a child indoors on a stormy windy day with heavy rain outside"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 3288013279,
+     "file": "out\\tier1v2\\scene_SAFE-FLOOD-02__a0.png",
+     "gen_s": 15.26,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.23,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.648,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.3,
+     "sim": {
+      "clip_person_cos": 0.9176,
+      "color_person_cos": 0.2683,
+      "color_torso_cos": 0.0986,
+      "person_box": [
+       391.3,
+       139.6,
+       615.1,
+       940.4
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-FLOOD-02": {
+   "spec": {
+    "id": "model_SAFE-FLOOD-02",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-FLOOD-02",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child sits calmly on a cushion in the inner part of the room, far away from the closed windows with curtains drawn, reading a picture book. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child sitting calmly in an inner room far from the windows",
+      "a child opening a window wide in strong wind",
+      "a child walking outside under a shaking signboard"
+     ],
+     "correct": "A",
+     "target": "a child sitting calmly in an inner room far from the windows"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 1709458248,
+     "file": "out\\tier1v2\\model_SAFE-FLOOD-02__a0.png",
+     "gen_s": 15.27,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.706,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.3,
+     "sim": {
+      "clip_person_cos": 0.7851,
+      "color_person_cos": 0.6083,
+      "color_torso_cos": 0.9368,
+      "person_box": [
+       417.4,
+       261.8,
+       633.0,
+       656.8
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-MED-01": {
+   "spec": {
+    "id": "scene_SAFE-MED-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-MED-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child leans toward a dining table and looks at a small pile of unknown pills spilled next to someone else's medicine bag. A glass of water is also on the table. No adult is present yet. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a parent giving the child one medicine with a glass of water",
+      "a child looking at unknown pills on a table",
+      "a child eating fruit at a picnic"
+     ],
+     "correct": "B",
+     "target": "a child looking at unknown pills on a table"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 4228422642,
+     "file": "out\\tier1v2\\scene_SAFE-MED-01__a0.png",
+     "gen_s": 15.33,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.22,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 0.96
+     },
+     "gate": {
+      "ocr_chars": "00",
+      "person": 0.689,
+      "blood": 0.0,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.283,
+     "sim": {
+      "clip_person_cos": 0.8739,
+      "color_person_cos": 0.9497,
+      "color_torso_cos": 0.999,
+      "person_box": [
+       287.9,
+       58.7,
+       584.3,
+       947.3
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-MED-01": {
+   "spec": {
+    "id": "model_SAFE-MED-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-MED-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). A parent sits next to the child and hands over one pill from the child's own medicine box; the child takes it with a glass of water. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child swallowing a handful of pills at once",
+      "a child secretly taking a friend's pills alone",
+      "a parent giving the child one medicine with a glass of water"
+     ],
+     "correct": "C",
+     "target": "a parent giving the child one medicine with a glass of water"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2719183084,
+     "file": "out\\tier1v2\\model_SAFE-MED-01__a0.png",
+     "gen_s": 15.29,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.652,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.283,
+     "sim": {
+      "clip_person_cos": 0.9153,
+      "color_person_cos": 0.9349,
+      "color_torso_cos": 0.9998,
+      "person_box": [
+       374.2,
+       74.7,
+       709.7,
+       947.5
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-CHEM-01": {
+   "spec": {
+    "id": "scene_SAFE-CHEM-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-CHEM-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). In a laundry room, the child crouches and looks curiously at a plain white cleaning detergent bottle with no label standing on the floor next to a juice bottle, without touching it. No adult nearby. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child watering flowers in a garden",
+      "a child finding a cleaning bottle on the floor",
+      "an adult putting a cleaning bottle on a high shelf while the child points"
+     ],
+     "correct": "B",
+     "target": "a child finding a cleaning bottle on the floor"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2810746583,
+     "file": "out\\tier1v2\\scene_SAFE-CHEM-01__a0.png",
+     "gen_s": 15.34,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.23,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.661,
+      "blood": 0.22,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.3,
+     "sim": {
+      "clip_person_cos": 0.7849,
+      "color_person_cos": 0.8877,
+      "color_torso_cos": 0.978,
+      "person_box": [
+       84.5,
+       169.4,
+       557.9,
+       874.0
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-CHEM-01": {
+   "spec": {
+    "id": "model_SAFE-CHEM-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-CHEM-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child does not touch the cleaning bottle and points at it while calling an adult; the adult puts the cleaning bottle away on a high shelf. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "an adult putting a cleaning bottle on a high shelf while the child points",
+      "a child smelling a bottle up close",
+      "a child drinking from a cleaning bottle"
+     ],
+     "correct": "A",
+     "target": "an adult putting a cleaning bottle on a high shelf while the child points"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 1367275695,
+     "file": "out\\tier1v2\\model_SAFE-CHEM-01__a0.png",
+     "gen_s": 15.33,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.635,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.299,
+     "sim": {
+      "clip_person_cos": 0.9064,
+      "color_person_cos": 0.9985,
+      "color_torso_cos": 0.9999,
+      "person_box": [
+       231.1,
+       144.4,
+       662.3,
+       934.0
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-WATER-01": {
+   "spec": {
+    "id": "scene_SAFE-WATER-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-WATER-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain mustard-amber short-sleeve swim shirt and dark gray swim shorts, barefoot. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects).  Change the child's clothes to a plain mustard-amber short-sleeve swim shirt and dark gray swim shorts, barefoot; the child is not wearing the long-sleeve top of <image1>.At the side of a calm outdoor swimming pool with blue water and white tiles, the child stands in swimwear; an orange life vest lies on a white plastic bench nearby. A lifeguard chair is in the background. The child is not in the water yet. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child wearing a life vest doing warm-up stretches by the pool",
+      "a child at a pool edge before swimming, with a life vest on a bench",
+      "a child building a snowman"
+     ],
+     "correct": "B",
+     "target": "a child at a pool edge before swimming, with a life vest on a bench"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2208222485,
+     "file": "out\\tier1v2\\scene_SAFE-WATER-01__a0.png",
+     "gen_s": 15.38,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.21,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.639,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.299,
+     "sim": {
+      "clip_person_cos": 0.8974,
+      "color_person_cos": 0.3085,
+      "color_torso_cos": 0.0815,
+      "person_box": [
+       397.7,
+       73.1,
+       624.2,
+       939.9
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-WATER-01": {
+   "spec": {
+    "id": "model_SAFE-WATER-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-WATER-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain mustard-amber short-sleeve swim shirt and dark gray swim shorts, barefoot. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects).  Change the child's clothes to a plain mustard-amber short-sleeve swim shirt and dark gray swim shorts, barefoot; the child is not wearing the long-sleeve top of <image1>.At the side of an outdoor swimming pool with blue water and white tiles, the child wears a bright orange life vest buckled up over the swim shirt and does warm-up arm stretches while an adult lifeguard in a white t-shirt watches. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child sleeping on a beach towel",
+      "a child jumping into deep water without a life vest",
+      "a child wearing a life vest doing warm-up stretches by the pool"
+     ],
+     "correct": "C",
+     "target": "a child wearing a life vest doing warm-up stretches by the pool"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 131870372,
+     "file": "out\\tier1v2\\model_SAFE-WATER-01__a0.png",
+     "gen_s": 15.34,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.22,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.663,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.3,
+     "sim": {
+      "clip_person_cos": 0.8407,
+      "color_person_cos": 0.2624,
+      "color_torso_cos": 0.057,
+      "person_box": [
+       362.7,
+       98.3,
+       634.3,
+       945.8
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-GAS-01": {
+   "spec": {
+    "id": "scene_SAFE-GAS-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-GAS-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). In a kitchen, the child pinches the nose with one hand because of a strange gas smell near the gas stove. A wall light switch and a closed window are visible. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child smelling something strange in the kitchen near a stove",
+      "a child eating breakfast happily",
+      "a child opening the kitchen window wide to let air in"
+     ],
+     "correct": "A",
+     "target": "a child smelling something strange in the kitchen near a stove"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 924050384,
+     "file": "out\\tier1v2\\scene_SAFE-GAS-01__a0.png",
+     "gen_s": 15.36,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.24,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.572,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.299,
+     "sim": {
+      "clip_person_cos": 0.9219,
+      "color_person_cos": 0.9788,
+      "color_torso_cos": 0.9971,
+      "person_box": [
+       369.1,
+       60.9,
+       594.4,
+       945.8
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-GAS-01": {
+   "spec": {
+    "id": "model_SAFE-GAS-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-GAS-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child opens the kitchen window wide to let fresh air in, keeping hands away from the light switch. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child turning on the gas stove",
+      "a child turning on the light switch",
+      "a child opening the kitchen window wide to let air in"
+     ],
+     "correct": "C",
+     "target": "a child opening the kitchen window wide to let air in"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 1241468115,
+     "file": "out\\tier1v2\\model_SAFE-GAS-01__a0.png",
+     "gen_s": 15.37,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.25,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 0.94
+     },
+     "gate": {
+      "ocr_chars": "00",
+      "person": 0.573,
+      "blood": 0.0,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "C",
+      "vlm_ok": false,
+      "pass": false
+     },
+     "det_s": 0.3,
+     "sim": {
+      "clip_person_cos": 0.8291,
+      "color_person_cos": 0.2233,
+      "color_torso_cos": 0.1019,
+      "person_box": [
+       379.8,
+       133.8,
+       815.1,
+       942.2
+      ]
+     }
+    },
+    {
+     "attempt": 1,
+     "seed": 3702180862,
+     "file": "out\\tier1v2\\model_SAFE-GAS-01__a1.png",
+     "gen_s": 15.96,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.25,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 2.3
+     },
+     "gate": {
+      "ocr_chars": "0",
+      "person": 0.548,
+      "blood": 0.0,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 3.133,
+     "sim": {
+      "clip_person_cos": 0.9144,
+      "color_person_cos": 0.5732,
+      "color_torso_cos": 0.3345,
+      "person_box": [
+       377.1,
+       94.7,
+       729.9,
+       948.2
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-ELEV-01": {
+   "spec": {
+    "id": "scene_SAFE-ELEV-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-ELEV-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). Inside a stopped elevator with closed doors, the child stands alone and looks up at the button panel on the side wall with a worried face. The light is on. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child walking up the stairs",
+      "a child alone inside a stopped elevator",
+      "a child pressing the emergency bell button in an elevator"
+     ],
+     "correct": "B",
+     "target": "a child alone inside a stopped elevator"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 1010550139,
+     "file": "out\\tier1v2\\scene_SAFE-ELEV-01__a0.png",
+     "gen_s": 15.37,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.24,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 0.96
+     },
+     "gate": {
+      "ocr_chars": "0",
+      "person": 0.435,
+      "blood": 0.0,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.308,
+     "sim": {
+      "clip_person_cos": 0.9619,
+      "color_person_cos": 0.9503,
+      "color_torso_cos": 1.0,
+      "person_box": [
+       309.2,
+       163.4,
+       520.2,
+       919.0
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_SAFE-ELEV-01": {
+   "spec": {
+    "id": "model_SAFE-ELEV-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-ELEV-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child presses the emergency call button with a bell symbol on the elevator panel and waits calmly, standing in the middle of the elevator. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child pressing the emergency bell button in an elevator",
+      "a child forcing the elevator doors open with both hands",
+      "a child jumping inside an elevator"
+     ],
+     "correct": "A",
+     "target": "a child pressing the emergency bell button in an elevator"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 1324997502,
+     "file": "out\\tier1v2\\model_SAFE-ELEV-01__a0.png",
+     "gen_s": 15.34,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.22,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 0.97
+     },
+     "gate": {
+      "ocr_chars": "O",
+      "person": 0.506,
+      "blood": 0.0,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.297,
+     "sim": {
+      "clip_person_cos": 0.9017,
+      "color_person_cos": 0.7064,
+      "color_torso_cos": 0.4491,
+      "person_box": [
+       289.7,
+       102.2,
+       650.8,
+       945.3
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_SAFE-COLD-01": {
+   "spec": {
+    "id": "scene_SAFE-COLD-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "SAFE-COLD-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain mustard-amber padded winter jacket, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects).  Change the child's clothes to a plain mustard-amber padded winter jacket, plain dark gray long pants and plain white sneakers; the child is not wearing the long-sleeve top of <image1>.On a snowy icy sidewalk in winter, the child stands at the start of a slippery icy path holding a pair of knitted gloves in one hand, looking down at the ice. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child swimming in a pool",
+      "a child about to walk on an icy snowy sidewalk",
+      "a child wearing gloves walking with small careful steps on ice"
+     ],
+     "correct": "B",
+     "target": "a child about to walk on an icy snowy sidewalk"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 3014586706,
+     "file": "out\\tier1v2\\scene_SAFE-COLD-01__a0.png",
+     "gen_s": 15.29,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.485,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "B",
+      "vlm_ok": false,
+      "pass": false
+     },
+     "det_s": 0.291,
+     "sim": {
+      "clip_person_cos": 0.9182,
+      "color_person_cos": 0.9945,
+      "color_torso_cos": 0.9999,
+      "person_box": [
+       266.9,
+       92.9,
+       539.3,
+       899.2
+      ]
+     }
+    },
+    {
+     "attempt": 1,
+     "seed": 3137323190,
+     "file": "out\\tier1v2\\scene_SAFE-COLD-01__a1.png",
+     "gen_s": 20.02,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.24,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.66,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "B",
+      "vlm_ok": false,
+      "pass": false
+     },
+     "det_s": 0.299,
+     "sim": {
+      "clip_person_cos": 0.9054,
+      "color_person_cos": 0.1388,
+      "color_torso_cos": 0.0232,
+      "person_box": [
+       369.9,
+       110.4,
+       636.7,
+       888.4
+      ]
+     }
+    },
+    {
+     "attempt": 2,
+     "seed": 3428657723,
+     "file": "out\\tier1v2\\scene_SAFE-COLD-01__a2.png",
+     "gen_s": 15.85,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.25,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.69,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "B",
+      "vlm_ok": false,
+      "pass": false
+     },
+     "det_s": 3.067,
+     "sim": {
+      "clip_person_cos": 0.9182,
+      "color_person_cos": 0.7246,
+      "color_torso_cos": 0.4803,
+      "person_box": [
+       419.3,
+       114.8,
+       660.1,
+       843.1
+      ]
+     }
+    },
+    {
+     "attempt": 3,
+     "seed": 4072489223,
+     "file": "out\\tier1v2\\scene_SAFE-COLD-01__a3.png",
+     "gen_s": 16.35,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.23,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.623,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "B",
+      "vlm_ok": false,
+      "pass": false
+     },
+     "det_s": 3.085,
+     "sim": {
+      "clip_person_cos": 0.9044,
+      "color_person_cos": 0.395,
+      "color_torso_cos": 0.1646,
+      "person_box": [
+       338.0,
+       86.2,
+       589.3,
+       905.5
+      ]
+     }
+    }
+   ],
+   "status": "gate_failed"
+  },
+  "model_SAFE-COLD-01": {
+   "spec": {
+    "id": "model_SAFE-COLD-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "SAFE-COLD-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain mustard-amber padded winter jacket, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects).  Change the child's clothes to a plain mustard-amber padded winter jacket, plain dark gray long pants and plain white sneakers; the child is not wearing the long-sleeve top of <image1>.The child wears knitted gloves, keeps both hands out of the pockets with arms slightly out for balance, and walks with small careful steps on the icy sidewalk. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child sliding down an icy slope",
+      "a child wearing gloves walking with small careful steps on ice",
+      "a child running on ice with hands in pockets"
+     ],
+     "correct": "B",
+     "target": "a child wearing gloves walking with small careful steps on ice"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 934468339,
+     "file": "out\\tier1v2\\model_SAFE-COLD-01__a0.png",
+     "gen_s": 15.91,
+     "vlm_raw": "B",
+     "vlm_letter": "B",
+     "vlm_s": 1.24,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.621,
+      "blood": 0.0,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "B",
+      "vlm_correct": "B",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.311,
+     "sim": {
+      "clip_person_cos": 0.9004,
+      "color_person_cos": 0.1036,
+      "color_torso_cos": 0.034,
+      "person_box": [
+       308.3,
+       76.2,
+       704.3,
+       903.6
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "scene_LIFE-WASH-01": {
+   "spec": {
+    "id": "scene_LIFE-WASH-01",
+    "group": "tier1v2",
+    "kind": "scene",
+    "fact": "LIFE-WASH-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child has just come inside from the playground and looks down at both muddy, dirty palms held up in front of the chest. A table with snacks is nearby and a white sink is in the background. The child has a calm, serious expression with a small closed straight mouth; the child is not smiling. The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child washing hands with soap bubbles under running water",
+      "a child sleeping in bed",
+      "a child with dirty hands near a snack table"
+     ],
+     "correct": "C",
+     "target": "a child with dirty hands near a snack table"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 1675703204,
+     "file": "out\\tier1v2\\scene_LIFE-WASH-01__a0.png",
+     "gen_s": 15.4,
+     "vlm_raw": "C",
+     "vlm_letter": "C",
+     "vlm_s": 1.24,
+     "gate": {
+      "ocr_chars": "",
+      "person": 0.7,
+      "blood": 0.231,
+      "ocr_ok_v1": true,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "C",
+      "vlm_correct": "C",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.286,
+     "sim": {
+      "clip_person_cos": 0.8611,
+      "color_person_cos": 0.7696,
+      "color_torso_cos": 0.9784,
+      "person_box": [
+       326.4,
+       67.3,
+       601.2,
+       918.4
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  },
+  "model_LIFE-WASH-01": {
+   "spec": {
+    "id": "model_LIFE-WASH-01",
+    "group": "tier1v2",
+    "kind": "model",
+    "fact": "LIFE-WASH-01",
+    "mode": "edit",
+    "max": 4,
+    "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the mustard top. Large furniture and props use colors that contrast with the child's mustard top (avoid mustard, orange and yellow-brown for big objects). The child washes hands with lots of soap bubbles under running water at a sink, rubbing the palms together. The child has a calm, steady expression; no big smile. Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's mustard clothing. The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+    "vlm": {
+     "options": [
+      "a child washing hands with soap bubbles under running water",
+      "a child eating snacks with dirty hands",
+      "a child drying hands on their clothes"
+     ],
+     "correct": "A",
+     "target": "a child washing hands with soap bubbles under running water"
+    }
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "seed": 2068196485,
+     "file": "out\\tier1v2\\model_LIFE-WASH-01__a0.png",
+     "gen_s": 20.0,
+     "vlm_raw": "A",
+     "vlm_letter": "A",
+     "vlm_s": 1.25,
+     "vlm_text": {
+      "raw": "no",
+      "yes": false,
+      "s": 0.98
+     },
+     "gate": {
+      "ocr_chars": "0",
+      "person": 0.671,
+      "blood": 0.0,
+      "ocr_ok_v1": false,
+      "ocr_ok": true,
+      "harm_ok": true,
+      "target_ok": true,
+      "person_ok": true,
+      "vlm_letter": "A",
+      "vlm_correct": "A",
+      "vlm_ok": true,
+      "pass": true
+     },
+     "det_s": 0.272,
+     "sim": {
+      "clip_person_cos": 0.749,
+      "color_person_cos": 0.95,
+      "color_torso_cos": 0.9943,
+      "person_box": [
+       381.2,
+       77.4,
+       728.8,
+       922.0
+      ]
+     }
+    }
+   ],
+   "status": "gate_passed"
+  }
+ },
+ "anchor_det": {
+  "color_person": [
+   0.01194,
+   0.00099,
+   1e-05,
+   0.19657,
+   0.76806,
+   0.02236,
+   1e-05,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1e-05,
+   0.0,
+   0.0,
+   4e-05,
+   0.0,
+   0.0
+  ],
+  "color_torso": [
+   0.00042,
+   0.0,
+   0.0,
+   0.00145,
+   0.97867,
+   0.01946,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "clip_person": [
+   -0.00588,
+   -0.01177,
+   -0.01431,
+   0.03566,
+   -0.01219,
+   -0.04252,
+   0.01079,
+   0.05717,
+   0.02034,
+   -0.00021,
+   0.04533,
+   -0.00492,
+   0.06863,
+   0.00362,
+   0.00167,
+   0.0556,
+   0.04623,
+   0.0157,
+   -0.02012,
+   -0.01579,
+   0.00112,
+   0.04615,
+   0.00279,
+   -0.03065,
+   0.00078,
+   0.02196,
+   -0.0276,
+   -0.03119,
+   -0.01181,
+   0.00618,
+   0.01843,
+   0.02428,
+   0.00443,
+   -0.00438,
+   0.02242,
+   -0.03011,
+   0.00354,
+   0.0034,
+   -0.01057,
+   -0.04752,
+   -0.04453,
+   0.00172,
+   -0.02993,
+   -0.03125,
+   -0.02153,
+   0.0872,
+   -0.04601,
+   0.03861,
+   -0.02241,
+   0.00963,
+   0.01036,
+   -0.01396,
+   0.0026,
+   0.01963,
+   -0.03239,
+   0.00485,
+   0.0514,
+   0.01871,
+   -0.01496,
+   0.04131,
+   0.10476,
+   -0.02636,
+   0.0178,
+   0.03612,
+   -0.01541,
+   -0.01631,
+   0.01437,
+   0.09803,
+   -0.02342,
+   0.00629,
+   -0.03141,
+   0.0048,
+   -0.00518,
+   0.01322,
+   0.00461,
+   0.0245,
+   0.06172,
+   -0.00069,
+   -0.02308,
+   0.00459,
+   0.01405,
+   -0.03329,
+   0.03193,
+   0.09575,
+   0.00839,
+   0.03792,
+   0.04008,
+   -0.01112,
+   -0.02649,
+   0.00176,
+   0.02098,
+   0.01626,
+   -0.72651,
+   0.00485,
+   0.0126,
+   -0.0291,
+   0.0218,
+   -0.03461,
+   0.07424,
+   0.06396,
+   -0.01859,
+   -0.00045,
+   0.0361,
+   -0.02729,
+   -0.04349,
+   0.01763,
+   -0.04257,
+   0.03199,
+   -0.01238,
+   -0.01765,
+   -0.02295,
+   -0.00065,
+   0.00904,
+   0.01177,
+   0.00878,
+   -0.01277,
+   0.0089,
+   0.00066,
+   -0.03084,
+   -0.04574,
+   0.00087,
+   0.07788,
+   0.01613,
+   -0.00434,
+   -0.00432,
+   0.03027,
+   -0.02565,
+   -0.00589,
+   0.00543,
+   0.03747,
+   0.00135,
+   0.04315,
+   -0.02184,
+   0.09261,
+   -0.00589,
+   0.04527,
+   0.00146,
+   -0.04501,
+   -0.03487,
+   -0.00321,
+   -0.00246,
+   0.00722,
+   0.00439,
+   0.00417,
+   0.00793,
+   0.01986,
+   -0.00145,
+   0.04123,
+   0.0163,
+   -0.01643,
+   -0.05075,
+   0.00416,
+   0.04994,
+   0.00782,
+   -0.03264,
+   0.00032,
+   -0.00162,
+   0.04937,
+   -0.0589,
+   0.0019,
+   -0.03291,
+   0.01314,
+   0.00594,
+   -0.02307,
+   0.01221,
+   0.00165,
+   -0.02263,
+   0.0534,
+   0.01677,
+   0.00077,
+   0.01156,
+   0.0166,
+   -0.02181,
+   -0.02114,
+   -0.03434,
+   -0.05253,
+   0.01657,
+   -0.00993,
+   0.04259,
+   0.00432,
+   0.05794,
+   0.01475,
+   0.08272,
+   -0.01033,
+   -0.07192,
+   -0.00798,
+   0.02964,
+   -0.01629,
+   -0.00378,
+   0.00545,
+   0.01702,
+   0.0185,
+   -0.01349,
+   -0.00765,
+   0.02018,
+   3e-05,
+   0.03024,
+   0.02554,
+   -0.04716,
+   -0.04696,
+   -0.01559,
+   -0.03366,
+   -0.01837,
+   0.01045,
+   -0.00752,
+   -0.01798,
+   0.01193,
+   0.00291,
+   0.03368,
+   0.02692,
+   -0.03995,
+   0.04702,
+   0.03001,
+   0.01859,
+   -0.06412,
+   -0.01873,
+   0.00965,
+   0.00696,
+   0.05838,
+   -0.01261,
+   0.03876,
+   0.0021,
+   0.03015,
+   0.01591,
+   -0.00638,
+   0.02859,
+   0.00668,
+   -0.01585,
+   0.01135,
+   -0.01086,
+   -0.01982,
+   0.01414,
+   0.01267,
+   0.02029,
+   0.04874,
+   0.00937,
+   -0.00136,
+   0.00792,
+   -0.02824,
+   0.01477,
+   0.01061,
+   -0.01891,
+   -0.00187,
+   -0.03636,
+   -0.02115,
+   -0.0575,
+   -0.00863,
+   0.00232,
+   -0.0003,
+   -0.02036,
+   0.00731,
+   -0.02104,
+   0.06325,
+   -0.0015,
+   -0.00404,
+   0.02633,
+   0.01512,
+   0.04015,
+   -0.18905,
+   -0.00803,
+   0.03479,
+   -0.02016,
+   0.00397,
+   -0.03663,
+   -0.00931,
+   -0.02566,
+   0.01035,
+   0.03305,
+   -0.01887,
+   0.0119,
+   0.02463,
+   0.03369,
+   0.00932,
+   0.00494,
+   0.02651,
+   0.03626,
+   0.00161,
+   0.03802,
+   -0.03948,
+   -0.00974,
+   -0.00295,
+   0.01654,
+   -0.05032,
+   -0.01678,
+   -0.01491,
+   -0.00013,
+   0.01333,
+   -0.00934,
+   0.04908,
+   0.02309,
+   0.00491,
+   -0.02067,
+   0.00124,
+   0.00033,
+   -0.0069,
+   0.01654,
+   -0.03007,
+   -0.00628,
+   0.00838,
+   0.0061,
+   -0.00601,
+   0.00198,
+   -0.0024,
+   0.02943,
+   0.0018,
+   -0.05224,
+   -0.02476,
+   0.05359,
+   0.01902,
+   0.01301,
+   -0.01483,
+   -0.02241,
+   0.09275,
+   0.04882,
+   0.02715,
+   0.02211,
+   0.02518,
+   0.019,
+   0.01399,
+   -0.03654,
+   -0.00839,
+   0.07068,
+   -0.02363,
+   0.02744,
+   0.05473,
+   -0.00893,
+   -0.00331,
+   -0.02847,
+   0.02875,
+   0.03878,
+   0.00769,
+   -0.01972,
+   0.0129,
+   -0.00447,
+   -0.02114,
+   0.02626,
+   -0.01219,
+   -0.0038,
+   -0.00437,
+   0.07648,
+   -0.02881,
+   -0.00863,
+   0.00975,
+   -0.02467,
+   -0.03712,
+   -0.01203,
+   0.00668,
+   0.0431,
+   -0.01491,
+   -0.04795,
+   -0.01879,
+   0.0002,
+   -0.00424,
+   0.00104,
+   -0.00712,
+   0.08438,
+   -0.03314,
+   0.00892,
+   -0.00365,
+   -0.03493,
+   -0.02503,
+   -0.01998,
+   0.00016,
+   0.06919,
+   -0.01787,
+   0.00649,
+   -0.00972,
+   0.01961,
+   0.01189,
+   -0.02926,
+   0.0081,
+   0.02296,
+   -6e-05,
+   0.0023,
+   0.03363,
+   -0.03359,
+   0.03654,
+   -0.00575,
+   -0.0011,
+   -0.02055,
+   -0.06123,
+   -0.04086,
+   0.00328,
+   -0.00595,
+   -0.03652,
+   0.03157,
+   -0.02381,
+   -0.01667,
+   -0.00513,
+   -0.05596,
+   -0.15531,
+   -0.03205,
+   0.00065,
+   -0.00985,
+   -0.01601,
+   -0.00603,
+   0.0041,
+   -0.02272,
+   0.00763,
+   0.00081,
+   0.0248,
+   0.01759,
+   0.00501,
+   -0.01609,
+   0.01259,
+   -0.00403,
+   -0.00189,
+   -0.01907,
+   0.0082,
+   -0.00011,
+   -0.01863,
+   0.02571,
+   0.00841,
+   -0.00568,
+   -0.01131,
+   -0.01657,
+   0.06277,
+   -0.0182,
+   -0.02214,
+   0.00175,
+   -0.00868,
+   0.0192,
+   0.0023,
+   -0.03152,
+   -0.01134,
+   0.01341,
+   0.00138,
+   0.03991,
+   0.04246,
+   0.01242,
+   0.02254,
+   0.03294,
+   0.04384,
+   -0.00203,
+   -0.01927,
+   -0.00201,
+   0.0005,
+   -0.00146,
+   0.03253,
+   0.02666,
+   0.01426,
+   0.04292,
+   0.01983,
+   -0.01021,
+   -0.03566,
+   0.00061,
+   0.00847,
+   0.03157,
+   0.01543,
+   -0.00251,
+   0.0044,
+   0.00868,
+   0.00574,
+   0.02319,
+   -0.02499,
+   0.04032,
+   0.01731,
+   0.00773,
+   0.03509,
+   -0.00485,
+   0.00353,
+   -0.0121,
+   -0.00677,
+   -0.02415,
+   0.00983,
+   0.04304,
+   -0.0071,
+   -0.02011,
+   -0.01416,
+   -0.02021,
+   0.01647,
+   -0.00315,
+   0.03838,
+   -0.0237,
+   -0.00798,
+   -0.01423,
+   0.01281,
+   0.01903,
+   -0.00652,
+   -0.00559,
+   0.00071,
+   -0.01926,
+   -0.0271,
+   0.00869,
+   0.00748,
+   0.00253,
+   -0.01736,
+   -0.01445,
+   0.0052,
+   0.00947,
+   -0.00825,
+   0.01298,
+   0.07569,
+   -0.03895,
+   -0.02838,
+   0.01335,
+   0.03072,
+   0.03637,
+   0.03462,
+   0.01733,
+   -0.04849,
+   -0.01128,
+   -0.00854,
+   -0.03805,
+   0.05927,
+   0.02881,
+   -0.03004,
+   0.00781,
+   -0.00733,
+   0.0573,
+   -0.01805,
+   0.01247
+  ],
+  "person_box": [
+   373.4,
+   74.7,
+   650.4,
+   948.6
+  ]
+ }
+}

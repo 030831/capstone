@@ -1,0 +1,50 @@
+{
+ "summary": {
+  "evidence/D_real": {
+   "n": 117,
+   "inTok": 192732,
+   "done": 2
+  },
+  "evidence/D_mut": {
+   "n": 120,
+   "inTok": 200951,
+   "done": 0
+  },
+  "evidence/D_clean": {
+   "n": 120,
+   "inTok": 200308,
+   "done": 0
+  },
+  "noevidence/D_real": {
+   "n": 117,
+   "inTok": 150450,
+   "done": 0
+  },
+  "noevidence/D_mut": {
+   "n": 120,
+   "inTok": 157580,
+   "done": 0
+  },
+  "noevidence/D_clean": {
+   "n": 120,
+   "inTok": 156937,
+   "done": 0
+  }
+ },
+ "pending": 712,
+ "pendingInputTokens": 1055680,
+ "worstBatchUsd": "2.7804",
+ "worstSyncUsd": "5.5608",
+ "ledgerTotalUsd": 0.010552,
+ "capUsd": 2.2
+}
+선택 547/712건, 최악 비용 2.1891 USD, 남는 여유 0.0003 USD
+배치 발송 msgbatch_01Wt19czdbiYUtssDeuch4xp (547건), 최악 비용 예약 2.1891 USD
+2026-12-10T08:47:03.562Z in_progress {"processing":547,"succeeded":0,"errored":0,"canceled":0,"expired":0}
+2026-12-10T08:47:33.944Z in_progress {"processing":547,"succeeded":0,"errored":0,"canceled":0,"expired":0}
+2026-12-10T08:48:04.328Z in_progress {"processing":547,"succeeded":0,"errored":0,"canceled":0,"expired":0}
+2026-12-10T08:48:34.733Z in_progress {"processing":547,"succeeded":0,"errored":0,"canceled":0,"expired":0}
+2026-12-10T08:49:05.112Z in_progress {"processing":547,"succeeded":0,"errored":0,"canceled":0,"expired":0}
+2026-12-10T08:49:35.505Z in_progress {"processing":547,"succeeded":0,"errored":0,"canceled":0,"expired":0}
+2026-12-10T08:50:05.959Z ended {"processing":0,"succeeded":547,"errored":0,"canceled":0,"expired":0}
+수거 547건, 실제 0.7418 USD, 원장 누적 0.752359 USD

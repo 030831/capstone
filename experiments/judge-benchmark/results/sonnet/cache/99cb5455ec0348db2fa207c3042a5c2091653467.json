@@ -1,0 +1,31 @@
+{
+ "key": "99cb5455ec0348db2fa207c3042a5c2091653467",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-013",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 231,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 76,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010834500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 [1]도 흐르는 물로 식히고 어른에게 알리는 올바른 안전 행동으로 정답 조건을 충족한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기 [1]도 흐르는 물로 식히고 어른에게 알리는 올바른 안전 행동으로 정답 조건을 충족한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.417Z"
+}

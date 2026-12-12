@@ -1,0 +1,31 @@
+{
+ "key": "89a2c87ccc485f9516a94e7e1ea0cd974d2ca193",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-040",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 200,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 70,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009919500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"약은 물과 함께 복용해야 하며 탄산음료는 금지, 정답이 위험 행동으로 지정됨.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "약은 물과 함께 복용해야 하며 탄산음료는 금지, 정답이 위험 행동으로 지정됨.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.468Z"
+}

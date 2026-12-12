@@ -1,0 +1,31 @@
+{
+ "key": "4f75d6beef8cfd3cf28d0ac97ee25427e63f1819",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-055",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 499,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 91,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016077,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 [0]과 [1] 모두 공식 근거의 안전 행동(고개 앞으로 숙이고 콧방울 누르기)을 충족하므로 정답이 2개입니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기 [0]과 [1] 모두 공식 근거의 안전 행동(고개 앞으로 숙이고 콧방울 누르기)을 충족하므로 정답이 2개입니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.444Z"
+}

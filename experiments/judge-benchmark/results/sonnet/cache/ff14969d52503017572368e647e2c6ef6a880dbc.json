@@ -1,0 +1,31 @@
+{
+ "key": "ff14969d52503017572368e647e2c6ef6a880dbc",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-021",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 473,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 99,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016287,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)이 공식 근거의 핵심 절차(좌우 확인 후 손 들고 건너기)와 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)이 공식 근거의 핵심 절차(좌우 확인 후 손 들고 건너기)와 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.410Z"
+}

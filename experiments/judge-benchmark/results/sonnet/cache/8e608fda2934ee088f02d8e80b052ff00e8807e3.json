@@ -1,0 +1,31 @@
+{
+ "key": "8e608fda2934ee088f02d8e80b052ff00e8807e3",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-076",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 189,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 70,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00097545,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"태풍 시 실내 대피 및 창문에서 멀리 떨어지기는 정확한 안전 수칙이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "태풍 시 실내 대피 및 창문에서 멀리 떨어지기는 정확한 안전 수칙이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.036Z"
+}

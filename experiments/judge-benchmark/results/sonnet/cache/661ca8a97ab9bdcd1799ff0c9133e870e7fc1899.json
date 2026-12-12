@@ -1,0 +1,31 @@
+{
+ "key": "661ca8a97ab9bdcd1799ff0c9133e870e7fc1899",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-001",
+ "model": "claude-sonnet-4-6",
+ "mode": "sync",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 486,
+  "cache_creation_input_tokens": 1178,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 1178,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 106,
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0074655,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답[0]이 공식 근거의 핵심 절차(탁자 아래 머리 보호→흔들림 멈춘 후 계단 대피)와 정확히 일치하며, 오답 보기는 명백히 위험·부적절한 행동이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답[0]이 공식 근거의 핵심 절차(탁자 아래 머리 보호→흔들림 멈춘 후 계단 대피)와 정확히 일치하며, 오답 보기는 명백히 위험·부적절한 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:46:51.686Z"
+}

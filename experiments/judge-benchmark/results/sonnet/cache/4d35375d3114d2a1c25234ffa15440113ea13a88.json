@@ -1,0 +1,31 @@
+{
+ "key": "4d35375d3114d2a1c25234ffa15440113ea13a88",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-011",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 64,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008944500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"화상 시 흐르는 물로 15분 이상 냉각이 표준 처치이며 정답이 유일하고 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "화상 시 흐르는 물로 15분 이상 냉각이 표준 처치이며 정답이 유일하고 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.022Z"
+}

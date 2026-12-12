@@ -1,0 +1,31 @@
+{
+ "key": "b9249a763ba293b17c2f4281c1464020037417ff",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-043",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 458,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 97,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015912,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 공식 근거의 금지 행동(음료수 병에 담지 않음)과 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 오답 구조가 적절합니다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 공식 근거의 금지 행동(음료수 병에 담지 않음)과 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 오답 구조가 적절합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.473Z"
+}

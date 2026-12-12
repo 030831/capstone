@@ -1,5 +1,10 @@
 import { test, expect } from '@playwright/test';
 
+// 2026-12-10(S3): index.html 이 '늘봄 통합 시연 관문'(src/portal/)으로 바뀌어, 옛 소개 사이트의 #/design 화면
+// (2026-11 활동자료 설계 슬라이스, 폐기된 옛 방향)은 이 브랜치의 어떤 진입 화면에서도 열리지 않습니다.
+// 코드(src/design/)와 단위 테스트(tests/reducer·rules.test.mjs)는 보존하고, 화면 시험은 main 브랜치에서만 의미가 있어 건너뜁니다.
+test.skip(true, '옛 소개 사이트(#/design)는 index.html 에서 내려졌습니다. main 브랜치에서 실행합니다.');
+
 test('teacher can design a variant, see a review note, record it, and preview', async ({
   page,
 }) => {

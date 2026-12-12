@@ -1,0 +1,31 @@
+{
+ "key": "ad4ca607e8488123570f47b1211ecc4922b975ee",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-047",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 174,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 72,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009679500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[1]도 세제 후 눈 비비기로 명백히 위험한 행동이므로 정답이 2개 이상 존재한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[1]도 세제 후 눈 비비기로 명백히 위험한 행동이므로 정답이 2개 이상 존재한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.427Z"
+}

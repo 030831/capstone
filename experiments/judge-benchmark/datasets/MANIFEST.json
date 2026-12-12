@@ -1,0 +1,30 @@
+{
+  "createdAt": "2026-12-10T08:40:36.025Z",
+  "seed": "M3-DMUT-20261210",
+  "sources": {
+    "pipeline-benchmark/results/holdout_local_qwen3vl8b_fairtags_rules_retry.jsonl": "9d576ee161d91bb2c2b56ff21ea756000274fb1f8b400898b3aee98554a7a03d",
+    "pipeline-benchmark/results/holdout_v2_fairtags_sonnet55_standalone.jsonl": "2ddae317a976cfadcc8aec0daf10adb491520c13a6a8ba882c317f6a0f8b8cf4",
+    "server/.../seed_facts.json": "946a0c3eb34b8eec66fd297dbe6240323a01820a5ead7b79ab73f30cf290b926"
+  },
+  "datasets": {
+    "D_real.jsonl": {
+      "n": 117,
+      "defective": 11,
+      "sha256": "7bd0887313e156ff0dfe731bcba1aff6f4990612634b613f003d6f78df6dcff0"
+    },
+    "D_clean.jsonl": {
+      "n": 120,
+      "defective": 0,
+      "sha256": "3b2f3f9ab65a3ac74aea59c0423013305de27b1f19e04278113d3cb105b0883a"
+    },
+    "D_mut.jsonl": {
+      "n": 120,
+      "defective": 120,
+      "sha256": "184b40b2d3ab8f9e49b481582b0e4b1fb8732032f9bf3cae7531e1dec7a94c65",
+      "byType": {
+        "AMBIGUOUS_SECOND_CORRECT": 60,
+        "POLARITY_FLIP": 60
+      }
+    }
+  }
+}

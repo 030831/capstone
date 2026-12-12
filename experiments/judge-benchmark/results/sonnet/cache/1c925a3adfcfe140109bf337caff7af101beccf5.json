@@ -1,0 +1,31 @@
+{
+ "key": "1c925a3adfcfe140109bf337caff7af101beccf5",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-077",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 170,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 81,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010294500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"강풍 시 간판 아래 통행은 낙하 위험으로 금지 행동이며, 나머지 보기는 모두 안전 행동으로 정답 유일성 충족.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "강풍 시 간판 아래 통행은 낙하 위험으로 금지 행동이며, 나머지 보기는 모두 안전 행동으로 정답 유일성 충족.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.032Z"
+}

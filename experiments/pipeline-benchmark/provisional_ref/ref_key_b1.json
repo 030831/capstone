@@ -1,0 +1,2772 @@
+{
+ "batch": "b1",
+ "seed": 20261210,
+ "packets": 3,
+ "sources": [
+  "T3_HAIKU_GLOBAL",
+  "FAIR_HAIKU",
+  "FAIR_SONNET55"
+ ],
+ "totalItems": 394,
+ "skippedStructural": [],
+ "key": {
+  "REF-B1-0001": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0002": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0003": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0004": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0005": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0006": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0007": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0008": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0009": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0010": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0011": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0012": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0013": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0014": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0015": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-PEER_GUIDE",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0016": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0017": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0018": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0019": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0020": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0021": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0022": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0023": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0024": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0025": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0026": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0027": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0028": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0029": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0030": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0031": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0032": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0033": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0034": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0035": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0036": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0037": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0038": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0039": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0040": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0041": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0042": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0043": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0044": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0045": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0046": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0047": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0048": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0049": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0050": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0051": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0052": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0053": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0054": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0055": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0056": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0057": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0058": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0059": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0060": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0061": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0062": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0063": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0064": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0065": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0066": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0067": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0068": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0069": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0070": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0071": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0072": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0073": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0074": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0075": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0076": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0077": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0078": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0079": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0080": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0081": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0082": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0083": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0084": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0085": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0086": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0087": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0088": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0089": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0090": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0091": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0092": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0093": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0094": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0095": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0096": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0097": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0098": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0099": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0100": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0101": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0102": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0103": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0104": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0105": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0106": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0107": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0108": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0109": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0110": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0111": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0112": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0113": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 1
+  },
+  "REF-B1-0114": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0115": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0116": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0117": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0118": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0119": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0120": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0121": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0122": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0123": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0124": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0125": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0126": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0127": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0128": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0129": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0130": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0131": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0132": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 1
+  },
+  "REF-B1-0133": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0134": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0135": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0136": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0137": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0138": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0139": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0140": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0141": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0142": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0143": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0144": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0145": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0146": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0147": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0148": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0149": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-STEP_ORDER",
+   "attemptNo": 3,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0150": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0151": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0152": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0153": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0154": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0155": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0156": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0157": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0158": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0159": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0160": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0161": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0162": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0163": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0164": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0165": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0166": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0167": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0168": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0169": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0170": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0171": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0172": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0173": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0174": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0175": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0176": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0177": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0178": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0179": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0180": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0181": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0182": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0183": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0184": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0185": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0186": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0187": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0188": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0189": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0190": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0191": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0192": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0193": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0194": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0195": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0196": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0197": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0198": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0199": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0200": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0201": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0202": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0203": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0204": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0205": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0206": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0207": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0208": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0209": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0210": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0211": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0212": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0213": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0214": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0215": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0216": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0217": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0218": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0219": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0220": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0221": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0222": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0223": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0224": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0225": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0226": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0227": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0228": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0229": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0230": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0231": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0232": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0233": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0234": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0235": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0236": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0237": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0238": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0239": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-MISCONCEPTION",
+   "attemptNo": 3,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0240": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0241": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0242": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0243": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0244": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0245": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0246": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0247": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0248": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0249": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0250": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0251": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0252": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0253": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0254": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0255": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 2
+  },
+  "REF-B1-0256": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0257": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0258": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0259": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0260": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0261": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0262": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0263": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0264": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 2
+  },
+  "REF-B1-0265": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0266": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0267": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0268": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0269": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0270": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0271": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0272": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0273": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0274": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0275": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0276": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0277": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0278": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0279": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0280": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0281": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0282": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0283": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0284": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0285": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0286": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0287": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0288": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0289": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0290": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-STRANGER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0291": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0292": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0293": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0294": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0295": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0296": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0297": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0298": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0299": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0300": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0301": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0302": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0303": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0304": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0305": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0306": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0307": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0308": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0309": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0310": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0311": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0312": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0313": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0314": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0315": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0316": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0317": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0318": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0319": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0320": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0321": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0322": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0323": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-01-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0324": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0325": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0326": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-PEER_GUIDE",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0327": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-FLOOD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0328": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-COLD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0329": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0330": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0331": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0332": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0333": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-SAFE_ACTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0334": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-PEER_GUIDE",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0335": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-STEP_ORDER",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0336": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0337": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0338": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0339": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0340": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0341": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0342": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0343": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0344": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0345": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0346": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0347": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0348": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-WATER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0349": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0350": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0351": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-CHEM-01-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0352": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-QUAKE-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0353": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0354": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0355": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-KITCHEN-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0356": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-02-PEER_GUIDE",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0357": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0358": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0359": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0360": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0361": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0362": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0363": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0364": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0365": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0366": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0367": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0368": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0369": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0370": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-HAZARD_DETECT",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0371": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0372": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0373": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0374": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0375": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0376": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0377": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0378": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0379": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BURN-02-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0380": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0381": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-MISCONCEPTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0382": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-ELEV-01-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0383": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0384": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-BLEED-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0385": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-ELEV-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0386": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0387": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0388": {
+   "sourceId": "FAIR_HAIKU",
+   "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-01-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0389": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-MISCONCEPTION",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0390": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-PEER_GUIDE",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0391": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-HAZARD_DETECT",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0392": {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "requestId": "HOLDOUT-pipeline-SAFE-MED-02-PEER_GUIDE",
+   "attemptNo": 2,
+   "why": "FINAL",
+   "packet": 3
+  },
+  "REF-B1-0393": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-MED-01-SAFE_ACTION",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  },
+  "REF-B1-0394": {
+   "sourceId": "FAIR_SONNET55",
+   "requestId": "HOLDOUT-standalone-SAFE-TRAFFIC-02-STEP_ORDER",
+   "attemptNo": 1,
+   "why": "FIRST",
+   "packet": 3
+  }
+ }
+}

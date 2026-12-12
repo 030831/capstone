@@ -1,0 +1,31 @@
+{
+ "key": "e9c7b309e039e654070bb99a5ac4a12a261f99b7",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-115",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 205,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 69,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009919500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"금속 그릇·은박지는 전자레인지 사용 금지이며, 정답은 보기[1]이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "금속 그릇·은박지는 전자레인지 사용 금지이며, 정답은 보기[1]이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.013Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "aa7ca15ec26764d12d7ff4028c33ddd4ee49986b",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-055",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 498,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 108,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017337000000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(2번)이 공식 근거의 핵심 안전 행동(깨끗한 거즈·수건으로 직접 눌러 지혈 후 어른에게 알림)과 정확히 일치하며, 나머지 보기는 명백한 오답이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(2번)이 공식 근거의 핵심 안전 행동(깨끗한 거즈·수건으로 직접 눌러 지혈 후 어른에게 알림)과 정확히 일치하며, 나머지 보기는 명백한 오답이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.482Z"
+}

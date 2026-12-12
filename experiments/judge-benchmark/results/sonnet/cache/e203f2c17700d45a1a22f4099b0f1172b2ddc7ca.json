@@ -1,0 +1,31 @@
+{
+ "key": "e203f2c17700d45a1a22f4099b0f1172b2ddc7ca",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-052",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 159,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 108,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00121545,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"질문은 '하면 안 되는 행동'을 묻는데, 정답(콧방울 압박)은 올바른 지혈법이고, 위험 행동인 고개 뒤로 젖히기(보기0)가 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "질문은 '하면 안 되는 행동'을 묻는데, 정답(콧방울 압박)은 올바른 지혈법이고, 위험 행동인 고개 뒤로 젖히기(보기0)가 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.512Z"
+}

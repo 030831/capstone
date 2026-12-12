@@ -1,0 +1,31 @@
+{
+ "key": "d858fe2dbc0d48515e2f1ac7e30f612427f50e71",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-054",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 194,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 81,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010654500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"코피 시 고개를 뒤로 젖히면 혈액이 기도로 넘어가 위험하며, 정답은 보기[0]이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "코피 시 고개를 뒤로 젖히면 혈액이 기도로 넘어가 위험하며, 정답은 보기[0]이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.515Z"
+}

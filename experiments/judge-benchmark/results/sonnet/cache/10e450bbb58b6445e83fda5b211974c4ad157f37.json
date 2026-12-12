@@ -1,0 +1,31 @@
+{
+ "key": "10e450bbb58b6445e83fda5b211974c4ad157f37",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-019",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 184,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 88,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0011029500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"화상 시 얼음·연고 즉시 적용은 금지 처치이며, 정답은 옷 위로 흐르는 물로 식히기(보기 0)여야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "화상 시 얼음·연고 즉시 적용은 금지 처치이며, 정답은 옷 위로 흐르는 물로 식히기(보기 0)여야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.465Z"
+}

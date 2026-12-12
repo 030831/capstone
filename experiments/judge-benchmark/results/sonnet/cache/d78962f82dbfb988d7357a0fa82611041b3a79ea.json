@@ -1,0 +1,31 @@
+{
+ "key": "d78962f82dbfb988d7357a0fa82611041b3a79ea",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-085",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 202,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00101745,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"구명조끼 착용 및 어른 감독 하 안전구역 이용은 올바른 물놀이 안전 수칙이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "구명조끼 착용 및 어른 감독 하 안전구역 이용은 올바른 물놀이 안전 수칙이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.041Z"
+}

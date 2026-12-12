@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "description": "Strict topic-cluster split of 40 official SAFETY_LIFE facts from server/src/main/resources/seed/seed_facts.json. DEV (40%, 16 facts across 8 clusters) is used exclusively for rule & 2nd-stage judge prompt tuning; HOLDOUT (60%, 24 facts across 12 unseen clusters) is frozen and evaluated exactly once after verifier lock.",
+  "sourcePath": "../../server/src/main/resources/seed/seed_facts.json",
+  "artManifestPath": "../../server/src/main/resources/seed/art_manifest.json",
+  "splits": {
+    "DEV": {
+      "ratio": 0.4,
+      "clusterCount": 8,
+      "factCount": 16,
+      "clusters": [
+        { "clusterId": "fire", "label": "화재 대피·신고", "factIds": ["SAFE-FIRE-01", "SAFE-FIRE-02"] },
+        { "clusterId": "electricity", "label": "전기·콘센트 안전", "factIds": ["SAFE-ELEC-01", "SAFE-ELEC-02"] },
+        { "clusterId": "gas", "label": "가스 누출·밸브 안전", "factIds": ["SAFE-GAS-01", "SAFE-GAS-02"] },
+        { "clusterId": "choking", "label": "기도폐쇄·질식 응급", "factIds": ["SAFE-CHOKE-01", "SAFE-CHOKE-02"] },
+        { "clusterId": "hygiene", "label": "손씻기·기침예절", "factIds": ["LIFE-WASH-01", "LIFE-WASH-02"] },
+        { "clusterId": "food_safety", "label": "식품 보관·소비기한", "factIds": ["LIFE-FOOD-01", "LIFE-FOOD-02"] },
+        { "clusterId": "store_etiquette", "label": "가게·결제 자립생활", "factIds": ["LIFE-STORE-01", "LIFE-STORE-02"] },
+        { "clusterId": "heatwave", "label": "폭염·온열질환 대처", "factIds": ["SAFE-HEAT-01", "SAFE-HEAT-02"] }
+      ]
+    },
+    "HOLDOUT": {
+      "ratio": 0.6,
+      "clusterCount": 12,
+      "factCount": 24,
+      "clusters": [
+        { "clusterId": "earthquake", "label": "지진 실내·야외 대피", "factIds": ["SAFE-QUAKE-01", "SAFE-QUAKE-02"] },
+        { "clusterId": "burn", "label": "화상 응급처치", "factIds": ["SAFE-BURN-01", "SAFE-BURN-02"] },
+        { "clusterId": "traffic", "label": "횡단보도·보행 안전", "factIds": ["SAFE-TRAFFIC-01", "SAFE-TRAFFIC-02"] },
+        { "clusterId": "medicine", "label": "의약품 복용 안전", "factIds": ["SAFE-MED-01", "SAFE-MED-02"] },
+        { "clusterId": "chemicals", "label": "가정 화학물질·세제 안전", "factIds": ["SAFE-CHEM-01", "SAFE-CHEM-02"] },
+        { "clusterId": "bleeding", "label": "코피·상처 지혈 처치", "factIds": ["SAFE-BLEED-01", "SAFE-BLEED-02"] },
+        { "clusterId": "elevator_escalator", "label": "승강기·에스컬레이터 안전", "factIds": ["SAFE-ELEV-01", "SAFE-ELEV-02"] },
+        { "clusterId": "flood_typhoon", "label": "호우·침수·태풍 대피", "factIds": ["SAFE-FLOOD-01", "SAFE-FLOOD-02"] },
+        { "clusterId": "water_safety", "label": "물놀이·익수 예방", "factIds": ["SAFE-WATER-01", "SAFE-WATER-02"] },
+        { "clusterId": "cold_winter", "label": "한파·빙판길·동상 대처", "factIds": ["SAFE-COLD-01", "SAFE-COLD-02"] },
+        { "clusterId": "stranger_missing", "label": "실종·유괴 예방", "factIds": ["SAFE-STRANGER-01", "SAFE-STRANGER-02"] },
+        { "clusterId": "kitchen_appliance", "label": "주방 전자레인지·칼 안전", "factIds": ["SAFE-KITCHEN-01", "SAFE-KITCHEN-02"] }
+      ]
+    }
+  }
+}

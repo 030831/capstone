@@ -1,0 +1,31 @@
+{
+ "key": "c912def2e6ccdf8fbe76aff0649aa4c45a775dc7",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-016",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 487,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 102,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016722,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)이 공식 근거의 핵심 안전 행동(옷 위로 시원한 물, 병원 이동)과 일치하고, 오답 보기는 명백한 위험·부적절 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)이 공식 근거의 핵심 안전 행동(옷 위로 시원한 물, 병원 이동)과 일치하고, 오답 보기는 명백한 위험·부적절 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.444Z"
+}

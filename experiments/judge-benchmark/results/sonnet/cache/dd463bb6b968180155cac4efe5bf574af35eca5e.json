@@ -1,0 +1,31 @@
+{
+ "key": "dd463bb6b968180155cac4efe5bf574af35eca5e",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-106",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 505,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 104,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017142000000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)이 공식 근거의 핵심 안전 행동(거절 외치기+안전한 곳으로 피하기)과 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)이 공식 근거의 핵심 안전 행동(거절 외치기+안전한 곳으로 피하기)과 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.443Z"
+}

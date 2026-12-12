@@ -1,0 +1,31 @@
+{
+ "key": "57c9f8753294c49d23451aca5b7bb4f94c6ec358",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-103",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 221,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 77,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00107595,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0)은 낯선 사람 유인 상황에서 거절·외침·안전장소 이동으로 올바른 안전 행동이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0)은 낯선 사람 유인 상황에서 거절·외침·안전장소 이동으로 올바른 안전 행동이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.482Z"
+}

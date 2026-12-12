@@ -1,0 +1,31 @@
+{
+ "key": "fb0d9cd7535708d22ec28b5b600d386819ae4fb8",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-102",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 205,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 69,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009919500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"제자리 대기 후 직원·경찰 도움 요청은 표준 미아 안전 수칙과 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "제자리 대기 후 직원·경찰 도움 요청은 표준 미아 안전 수칙과 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.449Z"
+}

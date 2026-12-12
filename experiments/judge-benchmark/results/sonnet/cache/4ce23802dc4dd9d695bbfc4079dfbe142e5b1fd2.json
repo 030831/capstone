@@ -1,0 +1,31 @@
+{
+ "key": "4ce23802dc4dd9d695bbfc4079dfbe142e5b1fd2",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-007",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 175,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 80,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010294500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"담장 붕괴 위험으로 담장 근처 대피는 금지 행동이며, 나머지 보기는 올바른 대피 행동으로 정답 유일성 충족.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "담장 붕괴 위험으로 담장 근처 대피는 금지 행동이며, 나머지 보기는 올바른 대피 행동으로 정답 유일성 충족.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.409Z"
+}

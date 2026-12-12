@@ -1,0 +1,37 @@
+{
+  "COUNT_OFF_BY_ONE": {
+    "isNew": false,
+    "where": "count, match, split, join, make10 에서 정답과 1 차이",
+    "teacher": null
+  },
+  "COUNT_OFF_BY_TWO": {
+    "isNew": false,
+    "where": "count, match, split, join, make10 에서 정답과 2 차이",
+    "teacher": null
+  },
+  "COMPARE_OTHER_GROUP": {
+    "isNew": true,
+    "where": "compare 에서 반대쪽 모음",
+    "teacher": "반대쪽 모음을 골랐을 수 있습니다"
+  },
+  "OBJECT_OTHER_CATEGORY": {
+    "isNew": true,
+    "where": "same(같은 것 찾기)에서 다른 분류의 사물",
+    "teacher": "다른 종류의 사물을 골랐을 수 있습니다"
+  },
+  "OBJECT_SAME_CATEGORY": {
+    "isNew": true,
+    "where": "same(같은 것 찾기)에서 같은 분류의 다른 사물",
+    "teacher": "비슷한 종류의 다른 사물을 골랐을 수 있습니다"
+  },
+  "SAME_NOT_DIFFERENT": {
+    "isNew": true,
+    "where": "same(다른 것 찾기)에서 서로 같은 사물 가운데 하나",
+    "teacher": "서로 같은 것 가운데 하나를 골랐을 수 있습니다"
+  },
+  "QUANTITY_KIND_MIXED": {
+    "isNew": true,
+    "where": "exist 에서 다른 칸",
+    "teacher": "없음, 하나, 여럿을 바꿔 골랐을 수 있습니다"
+  }
+}

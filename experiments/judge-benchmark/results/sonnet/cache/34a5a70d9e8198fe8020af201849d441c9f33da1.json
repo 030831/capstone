@@ -1,0 +1,31 @@
+{
+ "key": "34a5a70d9e8198fe8020af201849d441c9f33da1",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-048",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 526,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 91,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016482,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)이 공식 근거의 혼합 금지·환기 원칙과 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 오답 구조가 적절합니다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)이 공식 근거의 혼합 금지·환기 원칙과 정확히 일치하며, 나머지 보기는 명백한 위험 행동으로 오답 구조가 적절합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.406Z"
+}

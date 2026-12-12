@@ -1,0 +1,138 @@
+/* EmptyState: 색은 src/ui/tokens.css 를 씁니다. 그림 색은 늘봄의 잎·물·종이뿐입니다. */
+
+.ui-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s4);
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: var(--s8) var(--s6);
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  /* 마지막 줄에 한두 낱말만 남지 않게 줄 길이를 고르게 나눕니다. */
+  text-wrap: balance;
+}
+
+.ui-empty.is-compact {
+  gap: var(--s3);
+  padding: var(--s4) var(--s4);
+}
+
+.ui-empty-art {
+  flex: none;
+  max-width: 100%;
+  height: auto;
+}
+
+.ui-empty-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 440px;
+}
+
+.ui-empty-title {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--text-body);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+}
+
+.ui-empty.is-compact .ui-empty-title {
+  font-size: var(--text-small);
+}
+
+.ui-empty-desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+
+.ui-empty-action {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s2);
+}
+
+/* 그림 */
+.il-shadow {
+  fill: rgba(29, 43, 36, 0.07);
+}
+.il-blob {
+  fill: var(--leaf-soft);
+}
+.il-line {
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.il-line-thin {
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+.il-nofill {
+  fill: none;
+}
+.il-paper {
+  fill: var(--surface-card);
+}
+.il-leaf {
+  fill: var(--leaf);
+}
+.il-water {
+  fill: var(--water-soft);
+}
+.il-accent {
+  fill: var(--leaf-deep);
+}
+.il-board {
+  fill: var(--leaf-deep);
+}
+.il-glass {
+  fill: var(--water-soft);
+}
+.il-plus {
+  stroke: #fff;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.il-chalk {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.9;
+}
+.il-chalk-accent {
+  stroke: var(--on-deep-muted);
+}
+.il-chalk-dark {
+  fill: none;
+  stroke: var(--line-strong);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.il-grid {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1.5;
+}
+.il-shine {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.il-handle {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 5;
+  stroke-linecap: round;
+}

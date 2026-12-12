@@ -1,0 +1,31 @@
+{
+ "key": "7ac0e7e6232c39debf10757190acb5ca4b28b1a6",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-006",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 470,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 99,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016242000000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0)은 공식 근거의 핵심 행동(넓은 공터 대피+머리 보호)과 일치하며, 오답 보기는 금지 행동(담장·전봇대 근처)으로 명확히 구분된다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0)은 공식 근거의 핵심 행동(넓은 공터 대피+머리 보호)과 일치하며, 오답 보기는 금지 행동(담장·전봇대 근처)으로 명확히 구분된다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.481Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "fc84fd68c830c3ec936fd63816d2a447b2dfb8df",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-094",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 146,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 76,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00095595,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"동상 시 불에 직접 쬐는 것은 금지 행동이며, 나머지 보기는 올바른 처치로 정답이 유일하고 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "동상 시 불에 직접 쬐는 것은 금지 행동이며, 나머지 보기는 올바른 처치로 정답이 유일하고 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.426Z"
+}

@@ -1,0 +1,52 @@
+{
+ "arms": {
+  "T0": {
+   "n": 15,
+   "formatOk": 10,
+   "lengthStops": 5,
+   "withThinking": 15,
+   "meanEval": 4697.466666666666,
+   "maxEval": 6000,
+   "meanWallSec": 36.087666666666664,
+   "maxWallSec": 49.464,
+   "rulePass": 8,
+   "fallbacks": 0
+  },
+  "T1": {
+   "n": 15,
+   "formatOk": 0,
+   "lengthStops": 15,
+   "withThinking": 15,
+   "meanEval": 1024,
+   "maxEval": 1024,
+   "meanWallSec": 7.525533333333334,
+   "maxWallSec": 7.731,
+   "rulePass": 0,
+   "fallbacks": 0
+  },
+  "T2": {
+   "n": 15,
+   "formatOk": 15,
+   "lengthStops": 0,
+   "withThinking": 15,
+   "meanEval": 5249.733333333334,
+   "maxEval": 10500,
+   "meanWallSec": 40.78473333333333,
+   "maxWallSec": 85.049,
+   "rulePass": 13,
+   "fallbacks": 0
+  },
+  "L": {
+   "n": 15,
+   "formatOk": 15,
+   "lengthStops": 0,
+   "withThinking": 0,
+   "meanEval": 152.2,
+   "maxEval": 190,
+   "meanWallSec": 1.335,
+   "maxWallSec": 4.099,
+   "rulePass": 14,
+   "fallbacks": 0
+  }
+ }
+}

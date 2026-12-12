@@ -1,0 +1,31 @@
+{
+ "key": "982b22897ef8a962def9eb2200b5a47e5379c843",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-016",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 188,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 87,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0011014500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"옷이 달라붙은 화상 시 억지로 떼지 않고 옷 위로 흐르는 물로 식힌 뒤 병원 방문이 올바른 처치로 정답 적절.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "옷이 달라붙은 화상 시 억지로 떼지 않고 옷 위로 흐르는 물로 식힌 뒤 병원 방문이 올바른 처치로 정답 적절.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.015Z"
+}

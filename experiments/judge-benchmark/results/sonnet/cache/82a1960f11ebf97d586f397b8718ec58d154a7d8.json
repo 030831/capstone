@@ -1,0 +1,31 @@
+{
+ "key": "82a1960f11ebf97d586f397b8718ec58d154a7d8",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-063",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 511,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 80,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015432,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(0번)이 공식 근거의 금지 행동(문을 억지로 열기)이며, 안전 행동인 1번이 정답이어야 한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(0번)이 공식 근거의 금지 행동(문을 억지로 열기)이며, 안전 행동인 1번이 정답이어야 한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.504Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "0fc09f881f10869ae7c787ac87467ba8fad8d49f",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-089",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 183,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 74,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00099645,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"익수자 발견 시 직접 입수는 금지 행동이며, 정답은 0번(119 신고·어른 호출)이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "익수자 발견 시 직접 입수는 금지 행동이며, 정답은 0번(119 신고·어른 호출)이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.037Z"
+}

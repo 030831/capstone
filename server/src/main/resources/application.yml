@@ -1,0 +1,81 @@
+spring:
+  application:
+    name: neulbom-server
+  datasource:
+    # DB 접속 정보는 기본값을 두지 않습니다. local/test 프로파일 파일이나 환경변수로 넣습니다.
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 5000
+  jpa:
+    open-in-view: false      # 트랜잭션 밖(화면 응답 만들 때)에서 DB를 읽지 않도록 끕니다.
+    hibernate:
+      ddl-auto: validate     # 표는 Flyway(V1__init.sql)로만 만들고, JPA는 표와 코드가 맞는지만 검사합니다.
+    properties:
+      hibernate:
+        default_batch_fetch_size: 100   # 문항의 빈칸·보기를 한 번에 몇 개씩 묶어 읽어서 쿼리 수를 줄입니다.
+        jdbc:
+          time_zone: Asia/Seoul
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: always
+
+neulbom:
+  jwt:
+    # 기본값이 없습니다. 환경변수 JWT_SECRET 이 없거나 32바이트보다 짧으면 서버가 시작하지 않습니다(JwtConfig).
+    secret: ${JWT_SECRET:}
+    access-token-ttl: ${JWT_ACCESS_TTL:PT30M}   # 교사 액세스 토큰 유효 시간(기본 30분). 만료되면 화면이 Refresh 쿠키로 새로 받습니다.
+    student-token-ttl: ${JWT_STUDENT_TTL:PT12H} # 학생 토큰(Refresh 없음). 수업 중 끊기지 않게 12시간.
+  auth:
+    refresh-token-ttl: P7D             # Refresh 토큰 하나의 유효 시간(쿠키 Max-Age=604800). 회전할 때마다 새로 7일.
+    refresh-cookie-secure: ${AUTH_REFRESH_COOKIE_SECURE:true}   # HTTPS 운영 기본 true. local·test 프로파일만 false.
+  demo:
+    login-enabled: ${DEMO_LOGIN_ENABLED:false}   # 로그인 화면 "시연 교사 계정으로 체험하기". 운영 기본 꺼짐.
+  rate-limit:
+    # 슬라이딩 윈도우 속도 제한(운영 기준). 넘으면 429 + Retry-After.
+    signup:           # 교사 가입: 원격 주소마다
+      max-requests: 10
+      window: PT1H
+    demo-login:       # 시연 계정 체험: 원격 주소마다
+      max-requests: 20
+      window: PT10M
+    pipeline:         # 문항 생성·고장 주입: 교사마다(주소마다 따로)
+      max-requests: 10
+      window: PT1M
+  seed:
+    teacher:
+      # 값이 있을 때만 시작 시 교사 계정을 한 번 만듭니다(local, test 프로파일에서 채움).
+      email: ""
+      password: ""
+      name: ""
+  pipeline:
+    # 다단계 콘텐츠 검증·자동 복구 파이프라인 설정
+    max-retries: ${PIPELINE_MAX_RETRIES:2}
+    cross-adapter: ${PIPELINE_CROSS_ADAPTER:deterministic}
+    cross-provider: ${PIPELINE_CROSS_PROVIDER:openai-compat}
+    # 비워 두면 PipelineProperties 가 provider 에 맞는 기본값(anthropic=Messages API·claude-sonnet-4-6, openai-compat=로컬 Ollama·qwen3:8b)을 씁니다.
+    cross-endpoint-url: ${PIPELINE_CROSS_ENDPOINT_URL:}
+    cross-model-name: ${PIPELINE_CROSS_MODEL_NAME:}
+    cross-timeout-ms: ${PIPELINE_CROSS_TIMEOUT_MS:30000}
+    cross-api-key: ${PIPELINE_CROSS_API_KEY:}
+    cross-api-key-file: ${PIPELINE_CROSS_API_KEY_FILE:}
+    # 문항 생성 어댑터(2차 심판과 별개). deterministic = 오프라인 규칙 조립, http = 실제 LLM
+    gen-adapter: ${PIPELINE_GEN_ADAPTER:deterministic}
+    gen-provider: ${PIPELINE_GEN_PROVIDER:openai-compat}
+    # 비워 두면 provider 에 맞는 기본값(anthropic=Messages API·claude-haiku-4-5-20251001, openai-compat=로컬 Ollama·qwen3:8b)
+    gen-endpoint-url: ${PIPELINE_GEN_ENDPOINT_URL:}
+    gen-model-name: ${PIPELINE_GEN_MODEL_NAME:}
+    gen-timeout-ms: ${PIPELINE_GEN_TIMEOUT_MS:60000}
+    gen-api-key: ${PIPELINE_GEN_API_KEY:}
+    gen-api-key-file: ${PIPELINE_GEN_API_KEY_FILE:}
+
+logging:
+  level:
+    kr.neulbom: INFO

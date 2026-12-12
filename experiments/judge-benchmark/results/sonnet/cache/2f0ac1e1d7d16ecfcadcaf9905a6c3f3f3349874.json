@@ -1,0 +1,31 @@
+{
+ "key": "2f0ac1e1d7d16ecfcadcaf9905a6c3f3f3349874",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-008",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 219,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 76,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0010654500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"지진 시 유리창·건물에서 멀리 떨어져 넓은 공터로 이동하는 안전 수칙과 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "지진 시 유리창·건물에서 멀리 떨어져 넓은 공터로 이동하는 안전 수칙과 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.469Z"
+}

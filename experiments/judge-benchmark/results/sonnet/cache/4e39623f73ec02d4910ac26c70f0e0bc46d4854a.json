@@ -1,0 +1,31 @@
+{
+ "key": "4e39623f73ec02d4910ac26c70f0e0bc46d4854a",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-086",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 197,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 79,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00105495,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(119신고+부유물 투척)은 익수 구조 수칙에 부합하며, 오답 보기는 명백한 위험 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(119신고+부유물 투척)은 익수 구조 수칙에 부합하며, 오답 보기는 명백한 위험 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.490Z"
+}

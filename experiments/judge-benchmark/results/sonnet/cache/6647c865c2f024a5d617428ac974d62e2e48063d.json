@@ -1,0 +1,31 @@
+{
+ "key": "6647c865c2f024a5d617428ac974d62e2e48063d",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-072",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 453,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 79,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014487,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0)은 공식 근거의 '안전한 실내로 대피'와 일치하며, 오답 보기는 모두 금지 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0)은 공식 근거의 '안전한 실내로 대피'와 일치하며, 오답 보기는 모두 금지 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.471Z"
+}

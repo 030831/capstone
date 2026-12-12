@@ -1,0 +1,31 @@
+{
+ "key": "ec72b6cf329403e7d70b74888784e8943821d72a",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-010",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 225,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 69,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00102195,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"지진 시 야외에서 머리 보호 후 넓은 공터 이동은 올바른 안전 수칙이며 정답이 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "지진 시 야외에서 머리 보호 후 넓은 공터 이동은 올바른 안전 수칙이며 정답이 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.424Z"
+}

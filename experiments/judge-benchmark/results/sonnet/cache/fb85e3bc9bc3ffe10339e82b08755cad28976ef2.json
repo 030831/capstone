@@ -1,0 +1,31 @@
+{
+ "key": "fb85e3bc9bc3ffe10339e82b08755cad28976ef2",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-084",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 181,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00106845,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"물 입수 전 준비운동이 안전 수칙이며, '바로 뛰어들기'는 위험 행동이므로 정답 극성이 뒤바뀜.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "물 입수 전 준비운동이 안전 수칙이며, '바로 뛰어들기'는 위험 행동이므로 정답 극성이 뒤바뀜.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.050Z"
+}

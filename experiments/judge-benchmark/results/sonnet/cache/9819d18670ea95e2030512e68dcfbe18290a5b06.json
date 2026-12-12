@@ -1,0 +1,31 @@
+{
+ "key": "9819d18670ea95e2030512e68dcfbe18290a5b06",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-044",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 437,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014622,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(index 2)이 '손을 입에 대 봐요'로 공식 근거의 금지 행동이며, 올바른 정답은 index 1이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(index 2)이 '손을 입에 대 봐요'로 공식 근거의 금지 행동이며, 올바른 정답은 index 1이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.520Z"
+}

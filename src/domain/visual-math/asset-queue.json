@@ -1,0 +1,1427 @@
+{
+  "version": "vm-queue-1",
+  "note": "오프라인 그림 생성 파이프라인 입력. 게이트 6개를 통과한 파일을 public/art/vm/<objectId>.webp 에 두고 build-asset-registry.mjs 를 다시 돌리면 레지스트리로 승격된다.",
+  "targetLongSide": 512,
+  "counts": {
+    "P0": 9,
+    "P1": 4,
+    "P2": 88,
+    "total": 101
+  },
+  "tickets": [
+    {
+      "objectId": "tangerine",
+      "en": "a tangerine",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "donut",
+      "en": "a donut",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "kimbap",
+      "en": "a triangle rice ball wrapped in seaweed",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "can",
+      "en": "a juice can with no label text",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cupnoodle",
+      "en": "a cup noodle with no label text",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "pencil",
+      "en": "a pencil",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "chair",
+      "en": "a chair",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "ball",
+      "en": "a ball",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "counter_chip",
+      "en": "a single round flat counting chip",
+      "targetLongSide": 512,
+      "priority": "P0",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "apple",
+      "en": "a red apple",
+      "targetLongSide": 512,
+      "priority": "P1",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "puppy",
+      "en": "a puppy",
+      "targetLongSide": 512,
+      "priority": "P1",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "car",
+      "en": "a car",
+      "targetLongSide": 512,
+      "priority": "P1",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "flower",
+      "en": "a flower",
+      "targetLongSide": 512,
+      "priority": "P1",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "banana",
+      "en": "a single yellow banana",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "strawberry",
+      "en": "a single strawberry",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "watermelon",
+      "en": "a whole watermelon",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "peach",
+      "en": "a peach",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "lemon",
+      "en": "a lemon",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "carrot",
+      "en": "a carrot",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "tomato",
+      "en": "a tomato",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "potato",
+      "en": "a potato",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "corn",
+      "en": "an ear of corn",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "eggplant",
+      "en": "an eggplant",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cucumber",
+      "en": "a cucumber",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "pumpkin",
+      "en": "a pumpkin",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "bread",
+      "en": "a bread roll",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cookie",
+      "en": "a round cookie",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "candy",
+      "en": "a wrapped candy",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "egg",
+      "en": "an egg",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "dumpling",
+      "en": "a dumpling",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cupcake",
+      "en": "a cupcake",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "icecream",
+      "en": "an ice cream cone",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "hamburger",
+      "en": "a hamburger",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cat",
+      "en": "a cat",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "rabbit",
+      "en": "a rabbit",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "bear",
+      "en": "a bear",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "chicken",
+      "en": "a chicken",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "duck",
+      "en": "a duck",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "pig",
+      "en": "a pig",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cow",
+      "en": "a cow",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "fish",
+      "en": "a fish",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "bird",
+      "en": "a small bird",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "butterfly",
+      "en": "a butterfly",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "turtle",
+      "en": "a turtle",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "bus",
+      "en": "a bus with no text",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "train",
+      "en": "a train engine",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "airplane",
+      "en": "an airplane",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "boat",
+      "en": "a small boat",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "bicycle",
+      "en": "a bicycle",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "truck",
+      "en": "a truck with no text",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "taxi",
+      "en": "a taxi with no text",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "helicopter",
+      "en": "a helicopter",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "motorcycle",
+      "en": "a motorcycle",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "colorpencil",
+      "en": "a colored pencil",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "crayon",
+      "en": "a crayon with no label",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "eraser",
+      "en": "an eraser with no text",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "ruler",
+      "en": "a plain ruler with no numbers",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "notebook",
+      "en": "a notebook with a blank cover",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "book",
+      "en": "a closed book with a blank cover",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "schoolbag",
+      "en": "a school backpack",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "pencilcase",
+      "en": "a pencil case",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "gluestick",
+      "en": "a glue stick with no label",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cup",
+      "en": "a cup",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "spoon",
+      "en": "a spoon",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "fork",
+      "en": "a fork",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "dish",
+      "en": "an empty plate",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "toothbrush",
+      "en": "a toothbrush",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "soap",
+      "en": "a bar of soap",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "umbrella",
+      "en": "an open umbrella",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "bowl",
+      "en": "an empty bowl",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "key",
+      "en": "a key",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "phone",
+      "en": "a telephone with no numbers",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "comb",
+      "en": "a comb",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "pot",
+      "en": "a cooking pot",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "pillow",
+      "en": "a pillow",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "hat",
+      "en": "a hat",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "tshirt",
+      "en": "a plain t-shirt",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "pants",
+      "en": "a pair of trousers drawn as one item",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "skirt",
+      "en": "a skirt",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "scarf",
+      "en": "a scarf",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "button",
+      "en": "a round button",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "ribbon",
+      "en": "a ribbon bow",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "ring",
+      "en": "a ring",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "balloon",
+      "en": "a balloon",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "block",
+      "en": "a toy block with no letters",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "doll",
+      "en": "a teddy bear doll",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "robot",
+      "en": "a toy robot",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "spinningtop",
+      "en": "a spinning top",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "kite",
+      "en": "a kite",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "drum",
+      "en": "a toy drum",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "yoyo",
+      "en": "a yo-yo",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "paperboat",
+      "en": "a paper boat",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "tree",
+      "en": "a tree",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "leaf",
+      "en": "a leaf",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "star",
+      "en": "a star shape",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "cloud",
+      "en": "a cloud",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "stone",
+      "en": "a stone",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "shell",
+      "en": "a seashell",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "snowman",
+      "en": "a snowman",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "mushroom",
+      "en": "a mushroom",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    },
+    {
+      "objectId": "acorn",
+      "en": "an acorn",
+      "targetLongSide": 512,
+      "priority": "P2",
+      "requiredGates": [
+        "detectedCount==1",
+        "ocrChars==\"\"",
+        "personScore==0",
+        "vlmNameMatch",
+        "hasAlpha",
+        "longSide>=512"
+      ]
+    }
+  ]
+}

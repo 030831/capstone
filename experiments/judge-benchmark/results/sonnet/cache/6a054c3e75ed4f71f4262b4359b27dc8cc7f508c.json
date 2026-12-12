@@ -1,0 +1,31 @@
+{
+ "key": "6a054c3e75ed4f71f4262b4359b27dc8cc7f508c",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-006",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 174,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 71,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009604500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"야외 지진 시 운동장 등 개방 공간으로 대피하며 머리 보호는 올바른 수칙이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "야외 지진 시 운동장 등 개방 공간으로 대피하며 머리 보호는 올바른 수칙이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.420Z"
+}

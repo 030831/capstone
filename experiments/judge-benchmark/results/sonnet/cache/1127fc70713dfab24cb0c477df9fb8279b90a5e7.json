@@ -1,0 +1,31 @@
+{
+ "key": "1127fc70713dfab24cb0c477df9fb8279b90a5e7",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-116",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 202,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 69,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00098745,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(손잡이 쪽 내밀기)은 가위 전달 안전 수칙에 부합하며 정답이 1개로 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(손잡이 쪽 내밀기)은 가위 전달 안전 수칙에 부합하며 정답이 1개로 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.038Z"
+}

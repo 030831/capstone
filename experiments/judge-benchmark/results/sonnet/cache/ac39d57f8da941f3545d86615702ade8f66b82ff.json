@@ -1,0 +1,31 @@
+{
+ "key": "ac39d57f8da941f3545d86615702ade8f66b82ff",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-020",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 515,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 101,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017067,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 [0]과 [1] 모두 공식 근거의 핵심 안전 행동(달라붙은 옷 억지로 떼지 말고 시원한 물로 식히기)을 충족하여 정답이 2개다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기 [0]과 [1] 모두 공식 근거의 핵심 안전 행동(달라붙은 옷 억지로 떼지 말고 시원한 물로 식히기)을 충족하여 정답이 2개다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.496Z"
+}

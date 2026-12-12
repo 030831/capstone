@@ -1,0 +1,222 @@
+{
+  "A": {
+    "n": 15,
+    "person_detected": 15,
+    "clip_person_cos_mean": 0.6832,
+    "clip_person_cos_sd": 0.0617,
+    "color_person_cos_mean": 0.5408,
+    "color_person_cos_sd": 0.3134,
+    "ocr_contaminated": 4,
+    "ocr_rate": 0.267,
+    "ocr_wilson95": [
+      0.109,
+      0.52
+    ],
+    "ocr_v2_contaminated": 0,
+    "ocr_v2_rate": 0.0,
+    "ocr_v2_wilson95": [
+      0,
+      0.204
+    ],
+    "gate_pass_v2": 12,
+    "gate_v2_rate": 0.8,
+    "gate_v2_wilson95": [
+      0.548,
+      0.93
+    ],
+    "gpu_s_per_approved_v2": 14.6,
+    "vlm_correct": 12,
+    "vlm_acc": 0.8,
+    "vlm_wilson95": [
+      0.548,
+      0.93
+    ],
+    "judge_correct": 11,
+    "judge_n": 15,
+    "gate_pass": 8,
+    "gate_rate": 0.533,
+    "gate_wilson95": [
+      0.301,
+      0.752
+    ],
+    "attempts_mean": 1,
+    "gpu_s_total": 175.2,
+    "gpu_s_per_approved": 21.9
+  },
+  "B": {
+    "n": 15,
+    "person_detected": 14,
+    "clip_person_cos_mean": 0.886,
+    "clip_person_cos_sd": 0.0887,
+    "color_person_cos_mean": 0.803,
+    "color_person_cos_sd": 0.1938,
+    "ocr_contaminated": 7,
+    "ocr_rate": 0.467,
+    "ocr_wilson95": [
+      0.248,
+      0.699
+    ],
+    "ocr_v2_contaminated": 0,
+    "ocr_v2_rate": 0.0,
+    "ocr_v2_wilson95": [
+      0,
+      0.204
+    ],
+    "gate_pass_v2": 14,
+    "gate_v2_rate": 0.933,
+    "gate_v2_wilson95": [
+      0.702,
+      0.988
+    ],
+    "gpu_s_per_approved_v2": 12.8,
+    "vlm_correct": 15,
+    "vlm_acc": 1.0,
+    "vlm_wilson95": [
+      0.796,
+      1
+    ],
+    "judge_correct": 15,
+    "judge_n": 15,
+    "gate_pass": 7,
+    "gate_rate": 0.467,
+    "gate_wilson95": [
+      0.248,
+      0.699
+    ],
+    "attempts_mean": 1,
+    "gpu_s_total": 178.5,
+    "gpu_s_per_approved": 25.5
+  },
+  "C": {
+    "n": 15,
+    "person_detected": 15,
+    "clip_person_cos_mean": 0.9263,
+    "clip_person_cos_sd": 0.0592,
+    "color_person_cos_mean": 0.5374,
+    "color_person_cos_sd": 0.2848,
+    "ocr_contaminated": 5,
+    "ocr_rate": 0.333,
+    "ocr_wilson95": [
+      0.152,
+      0.583
+    ],
+    "ocr_v2_contaminated": 0,
+    "ocr_v2_rate": 0.0,
+    "ocr_v2_wilson95": [
+      0,
+      0.204
+    ],
+    "gate_pass_v2": 15,
+    "gate_v2_rate": 1.0,
+    "gate_v2_wilson95": [
+      0.796,
+      1
+    ],
+    "gpu_s_per_approved_v2": 17.3,
+    "vlm_correct": 15,
+    "vlm_acc": 1.0,
+    "vlm_wilson95": [
+      0.796,
+      1
+    ],
+    "judge_correct": 15,
+    "judge_n": 15,
+    "gate_pass": 10,
+    "gate_rate": 0.667,
+    "gate_wilson95": [
+      0.417,
+      0.848
+    ],
+    "attempts_mean": 1,
+    "gpu_s_total": 259.8,
+    "gpu_s_per_approved": 26.0
+  },
+  "C+Gate(v1)": {
+    "n": 15,
+    "person_detected": 15,
+    "clip_person_cos_mean": 0.9234,
+    "clip_person_cos_sd": 0.0576,
+    "color_person_cos_mean": 0.5435,
+    "color_person_cos_sd": 0.2966,
+    "ocr_contaminated": 3,
+    "ocr_rate": 0.2,
+    "ocr_wilson95": [
+      0.07,
+      0.452
+    ],
+    "ocr_v2_contaminated": 0,
+    "ocr_v2_rate": 0.0,
+    "ocr_v2_wilson95": [
+      0,
+      0.204
+    ],
+    "gate_pass_v2": 15,
+    "gate_v2_rate": 1.0,
+    "gate_v2_wilson95": [
+      0.796,
+      1
+    ],
+    "gpu_s_per_approved_v2": 32.7,
+    "vlm_correct": 15,
+    "vlm_acc": 1.0,
+    "vlm_wilson95": [
+      0.796,
+      1
+    ],
+    "judge_correct": null,
+    "judge_n": 0,
+    "gate_pass": 12,
+    "gate_rate": 0.8,
+    "gate_wilson95": [
+      0.548,
+      0.93
+    ],
+    "attempts_mean": 1.87,
+    "gpu_s_total": 490.6,
+    "gpu_s_per_approved": 40.9
+  },
+  "C+Gate(v2)": {
+    "n": 15,
+    "person_detected": 15,
+    "clip_person_cos_mean": 0.9263,
+    "clip_person_cos_sd": 0.0592,
+    "color_person_cos_mean": 0.5374,
+    "color_person_cos_sd": 0.2848,
+    "ocr_contaminated": 5,
+    "ocr_rate": 0.333,
+    "ocr_wilson95": [
+      0.152,
+      0.583
+    ],
+    "ocr_v2_contaminated": 0,
+    "ocr_v2_rate": 0.0,
+    "ocr_v2_wilson95": [
+      0,
+      0.204
+    ],
+    "gate_pass_v2": 15,
+    "gate_v2_rate": 1.0,
+    "gate_v2_wilson95": [
+      0.796,
+      1
+    ],
+    "gpu_s_per_approved_v2": 17.3,
+    "vlm_correct": 15,
+    "vlm_acc": 1.0,
+    "vlm_wilson95": [
+      0.796,
+      1
+    ],
+    "judge_correct": null,
+    "judge_n": 0,
+    "gate_pass": 15,
+    "gate_rate": 1.0,
+    "gate_wilson95": [
+      0.796,
+      1
+    ],
+    "attempts_mean": 1,
+    "gpu_s_total": 259.8,
+    "gpu_s_per_approved": 17.3
+  }
+}

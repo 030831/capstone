@@ -1,0 +1,31 @@
+{
+ "key": "532c656adaf9a4b465328f4990cf4fd319220ef7",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-090",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 155,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 68,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00090945,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"주머니에 손을 넣으면 낙상 시 손을 짚지 못해 위험하므로 금지 행동 정답이 정확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "주머니에 손을 넣으면 낙상 시 손을 짚지 못해 위험하므로 금지 행동 정답이 정확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.485Z"
+}

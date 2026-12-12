@@ -1,0 +1,31 @@
+{
+ "key": "5a635b6ae9051923ce15b6e7ea7fdcfdf4ccf5ff",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-027",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 146,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 85,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00102345,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(인도+주변 차 살피기)은 보행 안전 수칙에 부합하며, 나머지 보기는 명백한 위험·부적절 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(인도+주변 차 살피기)은 보행 안전 수칙에 부합하며, 나머지 보기는 명백한 위험·부적절 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.474Z"
+}

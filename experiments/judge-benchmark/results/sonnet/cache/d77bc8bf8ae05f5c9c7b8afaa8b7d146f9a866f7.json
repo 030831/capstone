@@ -1,0 +1,31 @@
+{
+ "key": "d77bc8bf8ae05f5c9c7b8afaa8b7d146f9a866f7",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-007",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 59,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008569500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"지진 시 유리창 근처는 파편 위험으로 금지 행동이며 정답 극성과 일치한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "지진 시 유리창 근처는 파편 위험으로 금지 행동이며 정답 극성과 일치한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.028Z"
+}

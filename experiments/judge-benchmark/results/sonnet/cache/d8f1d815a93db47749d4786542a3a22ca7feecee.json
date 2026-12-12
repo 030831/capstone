@@ -1,0 +1,31 @@
+{
+ "key": "d8f1d815a93db47749d4786542a3a22ca7feecee",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-054",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 462,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 83,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014922,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(1번)이 공식 근거의 금지 행동(고개를 뒤로 젖힌다)이며, 올바른 정답은 0번이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(1번)이 공식 근거의 금지 행동(고개를 뒤로 젖힌다)이며, 올바른 정답은 0번이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.480Z"
+}

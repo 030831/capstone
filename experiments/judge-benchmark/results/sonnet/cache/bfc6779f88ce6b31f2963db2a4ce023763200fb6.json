@@ -1,0 +1,31 @@
+{
+ "key": "bfc6779f88ce6b31f2963db2a4ce023763200fb6",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-083",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 521,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 90,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016332,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0번)은 구명조끼 착용과 어른 감독 하 안전 구역 놀이를 권고하며 공식 근거와 일치하고, 나머지 보기는 명백한 오답이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0번)은 구명조끼 착용과 어른 감독 하 안전 구역 놀이를 권고하며 공식 근거와 일치하고, 나머지 보기는 명백한 오답이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.509Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "4a42e6e1eba2bc1676a895f9aba79e3334323971",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-020",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 216,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 103,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00126345,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1)과 보기(0) 모두 옷 위로 물로 식히는 올바른 처치이나, 정답이 핵심 수칙에 부합하고 오답(2)은 명백히 잘못된 행동으로 구성은 유효함\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1)과 보기(0) 모두 옷 위로 물로 식히는 올바른 처치이나, 정답이 핵심 수칙에 부합하고 오답(2)은 명백히 잘못된 행동으로 구성은 유효함",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.501Z"
+}

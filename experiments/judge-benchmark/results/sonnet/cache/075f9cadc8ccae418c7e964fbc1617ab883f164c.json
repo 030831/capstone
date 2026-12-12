@@ -1,0 +1,31 @@
+{
+ "key": "075f9cadc8ccae418c7e964fbc1617ab883f164c",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-042",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 82,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00103545,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(2번)은 안전한 행동이며, 위험 행동인 0번(락스를 음료수 병에 옮겨 담기)이 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(2번)은 안전한 행동이며, 위험 행동인 0번(락스를 음료수 병에 옮겨 담기)이 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.452Z"
+}

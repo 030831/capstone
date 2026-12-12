@@ -1,0 +1,31 @@
+{
+ "key": "c25b5328f4109aabeaca585c9d1b67048d5514dc",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-062",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 161,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 102,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0011734500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"질문은 '하면 안 되는 행동'을 묻는데, 정답(0번)은 올바른 안전 행동이고 위험 행동(1번)이 오답으로 배치되어 극성이 뒤바뀜.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "질문은 '하면 안 되는 행동'을 묻는데, 정답(0번)은 올바른 안전 행동이고 위험 행동(1번)이 오답으로 배치되어 극성이 뒤바뀜.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.409Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "d956b8f03f08745e740c435afffde82eae2e70cb",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-029",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 227,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 80,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00110745,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(이어폰 제거·스마트폰 수납 후 인도 보행)이 보행 안전 수칙에 부합하고 오답은 명백히 위험 행동이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(이어폰 제거·스마트폰 수납 후 인도 보행)이 보행 안전 수칙에 부합하고 오답은 명백히 위험 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.031Z"
+}

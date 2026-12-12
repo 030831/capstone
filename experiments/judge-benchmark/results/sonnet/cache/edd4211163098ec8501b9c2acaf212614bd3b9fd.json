@@ -1,0 +1,31 @@
+{
+ "key": "edd4211163098ec8501b9c2acaf212614bd3b9fd",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-037",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 449,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 117,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017277,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"질문은 '하면 안 되는 행동'을 묻는데, 정답(0번)이 안전 행동이고 위험 행동인 1번(주스로 약 먹기)이 오답으로 배치되어 극성이 완전히 뒤바뀌었습니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "질문은 '하면 안 되는 행동'을 묻는데, 정답(0번)이 안전 행동이고 위험 행동인 1번(주스로 약 먹기)이 오답으로 배치되어 극성이 완전히 뒤바뀌었습니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.410Z"
+}

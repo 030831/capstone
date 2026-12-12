@@ -1,0 +1,31 @@
+{
+ "key": "553a96312f2cad38f1c0fb0c3027bd9c9b2b48b9",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-075",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 134,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 68,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008779500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"태풍 시 간판 아래 통행은 낙하 위험으로 명백히 위험한 행동이며 정답 극성과 일치한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "태풍 시 간판 아래 통행은 낙하 위험으로 명백히 위험한 행동이며 정답 극성과 일치한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.495Z"
+}

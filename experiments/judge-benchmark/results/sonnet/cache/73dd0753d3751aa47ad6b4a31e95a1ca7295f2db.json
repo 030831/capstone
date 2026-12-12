@@ -1,0 +1,31 @@
+{
+ "key": "73dd0753d3751aa47ad6b4a31e95a1ca7295f2db",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-057",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 152,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 62,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008599500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"깨끗한 수건으로 눌러 지혈은 표준 지혈법이며 정답이 유일하고 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "깨끗한 수건으로 눌러 지혈은 표준 지혈법이며 정답이 유일하고 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.458Z"
+}

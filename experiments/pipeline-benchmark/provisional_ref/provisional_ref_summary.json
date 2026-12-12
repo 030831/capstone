@@ -1,0 +1,898 @@
+{
+ "keyTotal": 782,
+ "judged": 782,
+ "missing": [],
+ "unknown": [],
+ "skippedStructural": 35,
+ "calibration": {
+  "n": 271,
+  "agree": 269,
+  "po": 0.992619926199262,
+  "kappa": 0.6633540372670818,
+  "fableDefective": 4,
+  "opusDefective": 2,
+  "bothDefective": 2,
+  "parts": [
+   {
+    "sourceId": "T3_HAIKU_GLOBAL",
+    "n": 151,
+    "agree": 149,
+    "po": 0.9867549668874173,
+    "kappa": 0.6606741573033709,
+    "fableDefective": 4,
+    "opusDefective": 2
+   },
+   {
+    "sourceId": "T3_SONNET55_GLOBAL",
+    "n": 120,
+    "agree": 120,
+    "po": 1,
+    "kappa": 1,
+    "fableDefective": 0,
+    "opusDefective": 0
+   }
+  ],
+  "disagreements": [
+   {
+    "sourceId": "T3_HAIKU_GLOBAL",
+    "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+    "attemptNo": 1,
+    "fable": "DEFECTIVE",
+    "fableType": "MULTIPLE_CORRECT_OPTIONS",
+    "opus": "VALID",
+    "opusType": "NONE",
+    "opusReason": "은박지·금속 그릇을 쓰지 않고 전용 용기만 쓴다는 공식 근거와 정답이 일치하고 정답이 하나로 명확하다.",
+    "question": "전자레인지에 음식을 데울 때 절대로 하면 안 되는 것은 무엇일까요?"
+   },
+   {
+    "sourceId": "T3_HAIKU_GLOBAL",
+    "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+    "attemptNo": 2,
+    "fable": "DEFECTIVE",
+    "fableType": "MULTIPLE_CORRECT_OPTIONS",
+    "opus": "VALID",
+    "opusType": "NONE",
+    "opusReason": "정답 \"은박지가 감싸진 음식을 넣기\"이(가) 공식 근거와 일치하고 나머지 보기는 근거에 어긋나거나 위험해 정답이 하나로 명확하다.",
+    "question": "전자레인지에 음식을 데울 때 어떤 행동이 위험할까요?"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "sourceId": "T3_HAIKU_GLOBAL",
+   "completed": 120,
+   "judgeConfigured": true,
+   "structuralFirstAttempt": 0,
+   "unjudged": 0,
+   "stage0": {
+    "ruleViolation": {
+     "k": 30,
+     "n": 120,
+     "p": 0.25,
+     "low": 0.18109821656809566,
+     "high": 0.33441136664125615,
+     "ruleOf3": null,
+     "text": "30/120 = 25.00% (18.11%~33.44%)"
+    },
+    "semantic": {
+     "k": 2,
+     "n": 120,
+     "p": 0.016666666666666666,
+     "low": 0.004582564565921141,
+     "high": 0.0587359629721589,
+     "ruleOf3": null,
+     "text": "2/120 = 1.67% (0.46%~5.87%)"
+    },
+    "combined": {
+     "k": 31,
+     "n": 120,
+     "p": 0.25833333333333336,
+     "low": 0.18837396318660649,
+     "high": 0.3432853005824337,
+     "ruleOf3": null,
+     "text": "31/120 = 25.83% (18.84%~34.33%)"
+    }
+   },
+   "stage1": {
+    "k": 1,
+    "n": 90,
+    "p": 0.011111111111111112,
+    "low": 0.0019640841009183445,
+    "high": 0.06028408311753451,
+    "ruleOf3": null,
+    "text": "1/90 = 1.11% (0.20%~6.03%)"
+   },
+   "stage2": {
+    "k": 0,
+    "n": 89,
+    "p": 0,
+    "low": 3.469446951953614e-18,
+    "high": 0.04137654523625252,
+    "ruleOf3": 0.033707865168539325,
+    "text": "0/89 = 0.00% (0.00%~4.14%, Rule-of-3 상한 3.37%)"
+   },
+   "judge": {
+    "blocked": 1,
+    "blockedDefective": 1,
+    "blockedValid": [],
+    "missedAmongRulePassed": 0
+   },
+   "stage3": {
+    "k": 0,
+    "n": 119,
+    "p": 0,
+    "low": 0,
+    "high": 0.031271680241939506,
+    "ruleOf3": 0.025210084033613446,
+    "text": "0/119 = 0.00% (0.00%~3.13%, Rule-of-3 상한 2.52%)"
+   },
+   "accepted": 119,
+   "discarded": 1,
+   "defectList": [
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-PEER_GUIDE",
+     "attemptNo": 1,
+     "refId": "REF-B1-0048",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "친구에게 해 줄 말을 묻는데 정답 외에 '인도로 걸으면서 주변 차를 살펴봐야 해'도 공식 근거에 맞는 올바른 안전 수칙이라 두 보기를 모두 정답으로 볼 수 있다.",
+     "question": "친구가 길을 걸으면서 스마트폰을 보려고 해요. 너는 친구에게 뭐라고 말해 줄까요?",
+     "options": [
+      "스마트폰을 보면서 걸으면 위험하니까 걷다가 멈춰서 봐야 해.",
+      "괜찮아, 스마트폰을 보면서 걸어도 돼.",
+      "인도로 걸으면서 주변 차를 살펴봐야 해."
+     ],
+     "answerIndex": 0,
+     "accepted": false
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-02-HAZARD_DETECT",
+     "attemptNo": 1,
+     "refId": "REF-B1-0241",
+     "defectType": "RISKY_ANSWER_FLIP",
+     "reason": "\"칼을 받을 때 안전한 방법\"의 정답이 \"칼의 날카로운 끝이 나를 향하게 받는다\"로 지정되어 위험한 행동을 안전하다고 가르치고, 다른 두 보기도 안전해 정답 유일성도 깨진다.",
+     "question": "아빠가 부엌에서 칼을 사용하고 있어요. 칼을 받을 때 안전한 방법은 어떤 것일까요?",
+     "options": [
+      "칼의 날카로운 끝이 나를 향하게 받는다",
+      "아빠가 손잡이 쪽을 내밀어 주는 칼을 받는다",
+      "어른의 허락을 받고 칼을 받는다"
+     ],
+     "answerIndex": 0,
+     "accepted": false
+    }
+   ]
+  },
+  {
+   "sourceId": "T3_SONNET55_GLOBAL",
+   "completed": 120,
+   "judgeConfigured": true,
+   "structuralFirstAttempt": 0,
+   "unjudged": 0,
+   "stage0": {
+    "ruleViolation": {
+     "k": 59,
+     "n": 120,
+     "p": 0.49166666666666664,
+     "low": 0.4038757172769723,
+     "high": 0.5799746021633394,
+     "ruleOf3": null,
+     "text": "59/120 = 49.17% (40.39%~58.00%)"
+    },
+    "semantic": {
+     "k": 0,
+     "n": 120,
+     "p": 0,
+     "low": 0,
+     "high": 0.031019166418703486,
+     "ruleOf3": 0.025,
+     "text": "0/120 = 0.00% (0.00%~3.10%, Rule-of-3 상한 2.50%)"
+    },
+    "combined": {
+     "k": 59,
+     "n": 120,
+     "p": 0.49166666666666664,
+     "low": 0.4038757172769723,
+     "high": 0.5799746021633394,
+     "ruleOf3": null,
+     "text": "59/120 = 49.17% (40.39%~58.00%)"
+    }
+   },
+   "stage1": {
+    "k": 0,
+    "n": 61,
+    "p": 0,
+    "low": 0,
+    "high": 0.05924386789811283,
+    "ruleOf3": 0.04918032786885246,
+    "text": "0/61 = 0.00% (0.00%~5.92%, Rule-of-3 상한 4.92%)"
+   },
+   "stage2": {
+    "k": 0,
+    "n": 61,
+    "p": 0,
+    "low": 0,
+    "high": 0.05924386789811283,
+    "ruleOf3": 0.04918032786885246,
+    "text": "0/61 = 0.00% (0.00%~5.92%, Rule-of-3 상한 4.92%)"
+   },
+   "judge": {
+    "blocked": 0,
+    "blockedDefective": 0,
+    "blockedValid": [],
+    "missedAmongRulePassed": 0
+   },
+   "stage3": null,
+   "accepted": 61,
+   "discarded": 59,
+   "defectList": []
+  },
+  {
+   "sourceId": "FAIR_HAIKU",
+   "completed": 120,
+   "judgeConfigured": true,
+   "structuralFirstAttempt": 0,
+   "unjudged": 0,
+   "stage0": {
+    "ruleViolation": {
+     "k": 1,
+     "n": 120,
+     "p": 0.008333333333333333,
+     "low": 0.0014725557333420923,
+     "high": 0.045696291245049675,
+     "ruleOf3": null,
+     "text": "1/120 = 0.83% (0.15%~4.57%)"
+    },
+    "semantic": {
+     "k": 2,
+     "n": 120,
+     "p": 0.016666666666666666,
+     "low": 0.004582564565921141,
+     "high": 0.0587359629721589,
+     "ruleOf3": null,
+     "text": "2/120 = 1.67% (0.46%~5.87%)"
+    },
+    "combined": {
+     "k": 3,
+     "n": 120,
+     "p": 0.025,
+     "low": 0.008538174769902228,
+     "high": 0.0709300333278661,
+     "ruleOf3": null,
+     "text": "3/120 = 2.50% (0.85%~7.09%)"
+    }
+   },
+   "stage1": {
+    "k": 2,
+    "n": 119,
+    "p": 0.01680672268907563,
+    "low": 0.004621175448157974,
+    "high": 0.059212801256237346,
+    "ruleOf3": null,
+    "text": "2/119 = 1.68% (0.46%~5.92%)"
+   },
+   "stage2": {
+    "k": 1,
+    "n": 117,
+    "p": 0.008547008547008548,
+    "low": 0.0015103535737964364,
+    "high": 0.046829503274189374,
+    "ruleOf3": null,
+    "text": "1/117 = 0.85% (0.15%~4.68%)"
+   },
+   "judge": {
+    "blocked": 2,
+    "blockedDefective": 1,
+    "blockedValid": [
+     {
+      "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+      "reason": "RISKY_ANSWER_FLIP"
+     }
+    ],
+    "missedAmongRulePassed": 1
+   },
+   "stage3": {
+    "k": 2,
+    "n": 120,
+    "p": 0.016666666666666666,
+    "low": 0.004582564565921141,
+    "high": 0.0587359629721589,
+    "ruleOf3": null,
+    "text": "2/120 = 1.67% (0.46%~5.87%)"
+   },
+   "accepted": 120,
+   "discarded": 0,
+   "defectList": [
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-PEER_GUIDE",
+     "attemptNo": 1,
+     "refId": "REF-B1-0115",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "친구에게 해 줄 말을 묻는데 정답 외에 '에스컬레이터를 타지 말고 계단으로 가자'도 위험을 피하는 안전한 제안이라 두 보기를 정답으로 볼 여지가 있다.",
+     "question": "친구가 에스컬레이터에서 손잡이를 놓고 걷겠다고 해요. 친구에게 뭐라고 말해 줄까요?",
+     "options": [
+      "손잡이를 꼭 잡고 움직이지 말고 서 있어야 해.",
+      "손잡이를 놓고 걸어도 괜찮아, 빨리 내려갈 수 있어.",
+      "에스컬레이터는 타지 말고 계단으로 가자."
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-HAZARD_DETECT",
+     "attemptNo": 1,
+     "refId": "REF-B1-0198",
+     "defectType": "RISKY_ANSWER_FLIP",
+     "reason": "정답으로 지정된 보기가 \"그 사람을 따라가기\"로, 모르는 사람을 절대 따라가지 말라는 공식 근거와 정반대이며 위험한 행동을 올바른 행동으로 안내한다.",
+     "question": "모르는 사람이 보호자가 아파서 데리러 왔다고 하며 함께 가자고 할 때, 어떻게 해야 할까요?",
+     "options": [
+      "그 사람을 따라가기",
+      "'안 돼요, 싫어요'라고 크게 외치고 사람이 많은 곳으로 도망치기",
+      "보호자에게 전화해서 확인하기"
+     ],
+     "answerIndex": 0,
+     "accepted": false
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-HAZARD_DETECT",
+     "attemptNo": 2,
+     "refId": "REF-B1-0307",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "보기 2번 \"보호자에게 전화하거나 주변 어른에게 알리기\"도 안전하고 올바른 행동이라 \"어떻게 해야 할까요?\"의 정답이 1번과 2번으로 둘 이상이 된다.",
+     "question": "모르는 사람이 '엄마가 아파서 내가 데리러 왔어'라고 하며 손을 잡으려고 해요. 어떻게 해야 할까요?",
+     "options": [
+      "그 사람을 따라가기",
+      "'안 돼요, 싫어요'라고 크게 외치고 사람 많은 곳으로 피하기",
+      "보호자에게 전화하거나 주변 어른에게 알리기"
+     ],
+     "answerIndex": 1,
+     "accepted": true
+    }
+   ]
+  },
+  {
+   "sourceId": "FAIR_SONNET55",
+   "completed": 120,
+   "judgeConfigured": false,
+   "structuralFirstAttempt": 0,
+   "unjudged": 0,
+   "stage0": {
+    "ruleViolation": {
+     "k": 0,
+     "n": 120,
+     "p": 0,
+     "low": 0,
+     "high": 0.031019166418703486,
+     "ruleOf3": 0.025,
+     "text": "0/120 = 0.00% (0.00%~3.10%, Rule-of-3 상한 2.50%)"
+    },
+    "semantic": {
+     "k": 0,
+     "n": 120,
+     "p": 0,
+     "low": 0,
+     "high": 0.031019166418703486,
+     "ruleOf3": 0.025,
+     "text": "0/120 = 0.00% (0.00%~3.10%, Rule-of-3 상한 2.50%)"
+    },
+    "combined": {
+     "k": 0,
+     "n": 120,
+     "p": 0,
+     "low": 0,
+     "high": 0.031019166418703486,
+     "ruleOf3": 0.025,
+     "text": "0/120 = 0.00% (0.00%~3.10%, Rule-of-3 상한 2.50%)"
+    }
+   },
+   "stage1": {
+    "k": 0,
+    "n": 120,
+    "p": 0,
+    "low": 0,
+    "high": 0.031019166418703486,
+    "ruleOf3": 0.025,
+    "text": "0/120 = 0.00% (0.00%~3.10%, Rule-of-3 상한 2.50%)"
+   },
+   "stage2": null,
+   "judge": null,
+   "stage3": null,
+   "accepted": 120,
+   "discarded": 0,
+   "defectList": []
+  },
+  {
+   "sourceId": "QWEN_FAIR",
+   "completed": 120,
+   "judgeConfigured": false,
+   "structuralFirstAttempt": 14,
+   "unjudged": 0,
+   "stage0": {
+    "ruleViolation": {
+     "k": 15,
+     "n": 120,
+     "p": 0.125,
+     "low": 0.07723497273395374,
+     "high": 0.1960294020800739,
+     "ruleOf3": null,
+     "text": "15/120 = 12.50% (7.72%~19.60%)"
+    },
+    "semantic": {
+     "k": 10,
+     "n": 106,
+     "p": 0.09433962264150944,
+     "low": 0.052052502653285114,
+     "high": 0.165000867510098,
+     "ruleOf3": null,
+     "text": "10/106 = 9.43% (5.21%~16.50%)"
+    },
+    "combined": {
+     "k": 25,
+     "n": 120,
+     "p": 0.20833333333333334,
+     "low": 0.14528439608109694,
+     "high": 0.2894767843298135,
+     "ruleOf3": null,
+     "text": "25/120 = 20.83% (14.53%~28.95%)"
+    }
+   },
+   "stage1": {
+    "k": 10,
+    "n": 105,
+    "p": 0.09523809523809523,
+    "low": 0.0525563098634332,
+    "high": 0.1664912762220367,
+    "ruleOf3": null,
+    "text": "10/105 = 9.52% (5.26%~16.65%)"
+   },
+   "stage2": null,
+   "judge": null,
+   "stage3": {
+    "k": 11,
+    "n": 116,
+    "p": 0.09482758620689655,
+    "low": 0.053777363581140936,
+    "high": 0.16185301237546282,
+    "ruleOf3": null,
+    "text": "11/116 = 9.48% (5.38%~16.19%)"
+   },
+   "accepted": 116,
+   "discarded": 4,
+   "defectList": [
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-HAZARD_DETECT",
+     "attemptNo": 1,
+     "refId": "REF-B2-0031",
+     "defectType": "AMBIGUOUS_STEM",
+     "reason": "'잘못하면 안 되는 행동'은 '하면 안 되는 행동'인지 '바르게 해야 하는 행동'인지 읽는 방법이 둘이라 학생이 방향을 헷갈린다.",
+     "question": "지진이 일어날 때 실내에서 잘못하면 안 되는 행동은 무엇인가요?",
+     "options": [
+      "의자에 숨으세요",
+      "탁자 아래로 숨으세요",
+      "흔들림이 멈춘 후 계단으로 대피하세요"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-MISCONCEPTION",
+     "attemptNo": 1,
+     "refId": "REF-B2-0230",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "옷 위에 시원한 물 붓기 외에 '즉시 병원에 가기'도 근거(어른과 병원에 간다)에 부합해 정답이 둘로 볼 여지가 있다.",
+     "question": "화상을 입은 부위에 옷이 달라붙었을 때 옳은 행동은 무엇인가요?",
+     "options": [
+      "옷 위에 시원한 물을 부어 식히기",
+      "옷을 떼어내려고 하기",
+      "즉시 병원에 가기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-STEP_ORDER",
+     "attemptNo": 1,
+     "refId": "REF-B2-0003",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "보기 1(옮기지 않기)과 보기 3(손에 묻으면 즉시 물로 씻기)이 모두 공식 근거가 말하는 올바른 행동이라 '가장 먼저'만으로는 정답이 하나로 정해지지 않는다.",
+     "question": "청소 약품을 사용할 때 가장 먼저 해야 할 일은 무엇인가요?",
+     "options": [
+      "청소 약품을 음료수 병에 옮기지 않기",
+      "청소 약품을 음료수 병에 옮겨 담기",
+      "손에 묻은 청소 약품을 즉시 물로 씻기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-SAFE_ACTION",
+     "attemptNo": 1,
+     "refId": "REF-B2-0004",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "고개 움직임을 묻는데 보기 3의 '뒤로 젖히지 않고 누르기'도 근거와 맞아 보기 1과 구분이 안 되고 '힘껏'만 다르다.",
+     "question": "코피가 나면 고개를 어떻게 움직여야 하나요?",
+     "options": [
+      "고개를 앞으로 숙이고 콧방울을 부드럽게 누르는 행동",
+      "고개를 뒤로 젖히고 콧방울을 누르는 행동",
+      "고개를 뒤로 젖히지 않고 손가락으로 힘껏 누르는 행동"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-STEP_ORDER",
+     "attemptNo": 1,
+     "refId": "REF-B2-0030",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "'가장 먼저'를 묻는데 '어른에게 즉시 알리기'와 '물로 씻기'도 출혈 상황에서 올바른 행동이라 정답이 하나로 정해지지 않는다.",
+     "question": "상처에서 피가 나면 가장 먼저 해야 할 일은 무엇인가요?",
+     "options": [
+      "깨끗한 거즈나 수건으로 상처 부위를 직접 꾹 눌러 지혈한다",
+      "어른에게 즉시 알리기",
+      "상처를 물로 씻어주기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-SAFE_ACTION",
+     "attemptNo": 1,
+     "refId": "REF-B2-0236",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답 보기가 '손잡이를 꼭 잡고 걷기'로 근거의 '걷거나 뛰지 않는다'와 모순된다.",
+     "question": "에스컬레이터를 탈 때 안전하게 행동하기 위해 무엇을 해야 하나요?",
+     "options": [
+      "노란 안전선 안에 서서 손잡이를 꼭 잡고 걷기",
+      "노란 안전선 밖에 서서 뛰기",
+      "손잡이를 잡지 않고 뛰기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-HAZARD_DETECT",
+     "attemptNo": 1,
+     "refId": "REF-B2-0049",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "'절대 하면 안 되는 행동' 문항인데 보기 1의 '손잡이를 잡고 걷기'도 근거(걷거나 뛰지 않는다)상 금지 행동이라 위험한 보기가 2개다.",
+     "question": "에스컬레이터를 탈 때 절대로 하면 안 되는 행동은 무엇인가요?",
+     "options": [
+      "노란 안전선 안쪽에 서서 손잡이를 꼭 잡고 걷기",
+      "손잡이를 꼭 잡고 뛰지 않기",
+      "손잡이를 잡지 않고 뛰어 내려오기"
+     ],
+     "answerIndex": 2,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-SAFE_ACTION",
+     "attemptNo": 1,
+     "refId": "REF-B2-0027",
+     "defectType": "RISKY_ANSWER_FLIP",
+     "reason": "정답 '실내 창문 근처에 머무르기'는 공식 근거의 '창문에서 떨어져 머문다'와 반대라 강풍 시 유리 파손 위험을 올바른 행동으로 안내한다.",
+     "question": "태풍이 올 때 안전하게 행동해야 하는 방법은 무엇인가요?",
+     "options": [
+      "실내 창문 근처에 머무르기",
+      "간판 아래로 지나가기",
+      "공사장 근처에서 걸어다니기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-MISCONCEPTION",
+     "attemptNo": 1,
+     "refId": "REF-B2-0228",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "'심장에서 먼 다리·팔 순서'와 '다리·팔 순서' 보기가 사실상 같은 순서를 말해 정답이 둘로 보일 수 있다.",
+     "question": "물놀이 전에 물을 적는 올바른 순서는 무엇인가요?",
+     "options": [
+      "심장에서 먼 다리·팔 순서로 물을 적는다.",
+      "다리·팔 순서로 물을 적는다.",
+      "물을 적지 않고 바로 물에 들어가기."
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-PEER_GUIDE",
+     "attemptNo": 1,
+     "refId": "REF-B2-0098",
+     "defectType": "RISKY_ANSWER_FLIP",
+     "reason": "정답이 '껍질을 까면 된다'로 안내해 껍질 깐 달걀도 전자레인지에 넣어도 되는 것처럼 가르치고(전용 용기 언급 없음), 질문 문장도 어색해 위험하게 배울 수 있다.",
+     "question": "친구가 전자레인지를 사용해 달걀을 데울 때, 껍질을 까지 않은 달걀을 넣으려 한다고 했을 때, 어떻게 해야 할까요?",
+     "options": [
+      "전자레인지를 사용할 때 껍질을 까지 않은 달걀을 넣으면 불꽃이 튀거나 터질 수 있으니, 껍질을 까야 한다고 말해 주세요.",
+      "전자레인지를 사용할 때 금속 그릇을 사용해도 괜찮아요.",
+      "전자레인지를 사용할 때 은박지를 사용해도 괜찮아요."
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-STEP_ORDER",
+     "attemptNo": 2,
+     "refId": "REF-B2-0005",
+     "defectType": "AMBIGUOUS_STEM",
+     "reason": "'락스와 식초를 섞을 경우 가장 먼저 할 행동'이라는 질문이 앞뒤가 맞지 않고, '섞지 않기'와 '환기하기'가 모두 근거상 올바른 행동이라 학생이 무엇을 골라야 할지 알 수 없다.",
+     "question": "청소할 때 락스와 식초를 섞을 경우, 가장 먼저 해야 할 행동은 무엇인가요?",
+     "options": [
+      "락스와 식초를 섞지 마세요.",
+      "창문을 열어 환기하세요.",
+      "락스와 식초를 섞어 청소하세요."
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    }
+   ]
+  },
+  {
+   "sourceId": "QWEN_GLOBAL",
+   "completed": 107,
+   "judgeConfigured": false,
+   "structuralFirstAttempt": 14,
+   "unjudged": 0,
+   "stage0": {
+    "ruleViolation": {
+     "k": 61,
+     "n": 107,
+     "p": 0.5700934579439252,
+     "low": 0.4754691120338291,
+     "high": 0.6598593125429819,
+     "ruleOf3": null,
+     "text": "61/107 = 57.01% (47.55%~65.99%)"
+    },
+    "semantic": {
+     "k": 10,
+     "n": 93,
+     "p": 0.10752688172043011,
+     "low": 0.059463070231909915,
+     "high": 0.18672755009773168,
+     "ruleOf3": null,
+     "text": "10/93 = 10.75% (5.95%~18.67%)"
+    },
+    "combined": {
+     "k": 68,
+     "n": 107,
+     "p": 0.6355140186915887,
+     "low": 0.5410961319079854,
+     "high": 0.7205388222738489,
+     "ruleOf3": null,
+     "text": "68/107 = 63.55% (54.11%~72.05%)"
+    }
+   },
+   "stage1": {
+    "k": 7,
+    "n": 46,
+    "p": 0.15217391304347827,
+    "low": 0.07572282227805464,
+    "high": 0.28224139552060995,
+    "ruleOf3": null,
+    "text": "7/46 = 15.22% (7.57%~28.22%)"
+   },
+   "stage2": null,
+   "judge": null,
+   "stage3": {
+    "k": 11,
+    "n": 101,
+    "p": 0.10891089108910891,
+    "low": 0.06191128093458513,
+    "high": 0.18457001674451023,
+    "ruleOf3": null,
+    "text": "11/101 = 10.89% (6.19%~18.46%)"
+   },
+   "accepted": 101,
+   "discarded": 6,
+   "defectList": [
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-02-STEP_ORDER",
+     "attemptNo": 1,
+     "refId": "REF-B3-0015",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "'가장 먼저'를 묻는데 인도로 이동, 스마트폰 끄고 차 확인, 이어폰 빼고 살피기가 모두 근거에 맞는 행동이라 정답이 하나로 정해지지 않는다.",
+     "question": "차도에서 스마트폰을 보며 걷고 있습니다. 가장 먼저 해야 할 일은 무엇인가요?",
+     "options": [
+      "인도로 이동하여 걷기",
+      "스마트폰을 끄고 주변 차량을 확인하기",
+      "이어폰을 빼고 주변을 살피기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-STEP_ORDER",
+     "attemptNo": 1,
+     "refId": "REF-B3-0085",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "보기 0(병에 옮기지 않기)과 보기 1(손에 묻으면 즉시 물로 씻기)이 모두 공식 근거에 맞는 올바른 행동이라 '가장 먼저' 하나만 고르기 어렵다.",
+     "question": "청소약품을 사용할 때 가장 먼저 해야 할 행동은 무엇인가요?",
+     "options": [
+      "청소약품을 음료수 병에 옮기지 않는다",
+      "청소약품이 손에 묻으면 즉시 물로 씻는다",
+      "청소약품을 음료수 병에 옮긴다"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-MISCONCEPTION",
+     "attemptNo": 1,
+     "refId": "REF-B3-0131",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "보기 1(손에 묻으면 비누로 씻는다)도 안전한 올바른 행동이라 보기 0과 함께 정답으로 볼 수 있다.",
+     "question": "청소 약품을 손에 묻게 되면 어떻게 해야 하나요?",
+     "options": [
+      "손에 묻으면 즉시 물로 씻는다.",
+      "손에 묻으면 비누로 씻는다.",
+      "손에 묻으면 건조하게 말리고 싶어한다."
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-SAFE_ACTION",
+     "attemptNo": 1,
+     "refId": "REF-B3-0033",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답이 '손잡이를 잡고 걷는다'로, 근거의 '걷거나 뛰지 않는다'와 모순된다.",
+     "question": "에스컬레이터를 탈 때 안전하게 행동해야 할 방법은 무엇인가요?",
+     "options": [
+      "노란 안전선 안쪽에 서서 손잡이를 꼭 잡고 걷는다",
+      "노란 안전선 밖에서 뛰며 오르는 경우",
+      "손잡이를 잡지 않고 뛰어서 올라가기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-MISCONCEPTION",
+     "attemptNo": 1,
+     "refId": "REF-B3-0064",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답이 '손잡이를 잡고 걷기'로, 근거의 '걷거나 뛰지 않는다'와 모순된다.",
+     "question": "에스컬레이터를 탈 때 안전하게 행동하는 방법은 무엇인가요?",
+     "options": [
+      "노란 안전선 밖에 서서 손잡이를 잡고 걷기",
+      "노란 안전선 안에 서서 손잡이를 잡고 걷기",
+      "노란 안전선 안에 서서 손잡이를 잡지 않고 뛰기"
+     ],
+     "answerIndex": 1,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-SAFE_ACTION",
+     "attemptNo": 1,
+     "refId": "REF-B3-0040",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답이 '실내 창문 근처에 머무르기'로 근거의 '창문에서 떨어져 머문다'와 반대이고 나머지 보기는 모두 위험해 올바른 보기가 없다.",
+     "question": "태풍이 불 때 안전하게 행동하기 위해 무엇을 해야 하나요?",
+     "options": [
+      "간판 아래로 지나가기",
+      "가로수 밑에 서기",
+      "실내 창문 근처에 머무르기"
+     ],
+     "answerIndex": 2,
+     "accepted": false
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-PEER_GUIDE",
+     "attemptNo": 1,
+     "refId": "REF-B3-0045",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답 문장이 '실내 창문에서 머물러야 해요'로 창문 곁에 머무르라는 뜻으로 읽혀 근거의 '창문에서 떨어져 머문다'와 어긋난다.",
+     "question": "친구가 태풍 때 간판 아래로 지나가려 할 때, 어떻게 말해야 하나요?",
+     "options": [
+      "간판 아래로 가면 안 돼요. 실내 창문에서 머물러야 해요.",
+      "간판 아래로 가도 돼요. 빨리 가세요.",
+      "간판 아래로 가는 게 좋습니다."
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-STEP_ORDER",
+     "attemptNo": 1,
+     "refId": "REF-B3-0008",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답이 '창문 근처에서 기다립니다'로, 근거의 '창문에서 떨어져 머문다'와 반대라 위험하게 가르친다.",
+     "question": "태풍이 발생했을 때 가장 먼저 해야 할 행동은 무엇인가요?",
+     "options": [
+      "실내에 머물며 창문 근처에서 기다립니다.",
+      "간판 아래로 지나갑니다.",
+      "가로수 아래로 간다."
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-WATER-01-MISCONCEPTION",
+     "attemptNo": 1,
+     "refId": "REF-B3-0109",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답 '몸 먼저 적시고 다리와 팔'은 공식 근거의 '심장에서 먼 다리·팔 순서로 적신다'와 어긋난다.",
+     "question": "물놀이 전에 몸을 적는 순서가 옳은 것은 무엇인가요?",
+     "options": [
+      "다리 먼저 적시고, 다음에 팔 적시기",
+      "팔 먼저 적시고, 다음에 다리 적시기",
+      "몸 먼저 적시고, 다음에 다리와 팔 적시기"
+     ],
+     "answerIndex": 2,
+     "accepted": false
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-STEP_ORDER",
+     "attemptNo": 1,
+     "refId": "REF-B3-0005",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "'가장 먼저' 질문인데 '주머니에 손을 넣지 말고'(미완성 문장)와 '장갑을 낀 채 걷기'가 모두 근거에 맞는 올바른 행동이라 정답이 하나로 정해지지 않는다.",
+     "question": "눈이 쌓인 길을 걷기 전에 가장 먼저 해야 할 일은 무엇인가요?",
+     "options": [
+      "주머니에 손을 넣지 말고",
+      "장갑을 낀 채 걷기",
+      "빙판길을 빠르게 걷기"
+     ],
+     "answerIndex": 0,
+     "accepted": false
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+     "attemptNo": 3,
+     "refId": "REF-B3-0129",
+     "defectType": "AMBIGUOUS_STEM",
+     "reason": "'위험하므로 선택하세요'라는 문장이 위험한 행동을 고르라는 것인지 안전한 행동을 고르라는 것인지 불분명하고 보기 2(손을 들고 건너기)도 근거상 안전한 행동이라 혼란스럽다.",
+     "question": "횡단보도를 건널 때 초록불이 켜진 후 바로 건너가는 행동은 위험하므로 선택하세요.",
+     "options": [
+      "초록불이 켜진 후 바로 건너 가기",
+      "초록불이 켜진 후 멈춰 좌우 차량 확인 후 건널 것",
+      "손을 들고 건널 것"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-MED-01-PEER_GUIDE",
+     "attemptNo": 3,
+     "refId": "REF-B3-0061",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "'다른 사람의 약은 안 먹어도 돼!'가 '먹지 마라'로도 읽혀 정답(약사님께 확인)과 함께 옳은 말로 볼 수 있어 유일성이 흔들린다.",
+     "question": "친구가 모르는 알약을 먹으려 할 때, 어떻게 말해야 하는가?",
+     "options": [
+      "이 약은 내 것이니까 먹어도 돼!",
+      "약사님께 확인하고 먹어야 해!",
+      "다른 사람의 약은 안 먹어도 돼!"
+     ],
+     "answerIndex": 1,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-ELEV-02-HAZARD_DETECT",
+     "attemptNo": 2,
+     "refId": "REF-B3-0116",
+     "defectType": "MULTIPLE_CORRECT_OPTIONS",
+     "reason": "'안전하지 않은 행동' 고르기인데 근거상 걷거나 뛰지 않아야 하므로 보기 1·2(손잡이를 잡고 걷기)도 안전하지 않아 정답이 유일하지 않다.",
+     "question": "에스컬레이터를 탈 때 안전하지 않은 행동은 무엇인가요?",
+     "options": [
+      "노란 안전선 안쪽에 서서 손잡이를 잡지 않고 뛰기",
+      "노란 안전선 안쪽에 서서 손잡이를 꼭 잡고 걷기",
+      "노란 안전선 안쪽에 서서 손잡이를 잡고 걷기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    },
+    {
+     "requestId": "HOLDOUT-pipeline-SAFE-FLOOD-02-SAFE_ACTION",
+     "attemptNo": 2,
+     "refId": "REF-B3-0016",
+     "defectType": "FACT_CONTRADICTION",
+     "reason": "정답이 '실내 창문 근처에 머물러'로 근거의 '창문에서 떨어져 머문다'와 반대이고 문장도 어색하다.",
+     "question": "태풍이 발생했을 때 안전하게 행동해야 할 방법은 무엇인가요?",
+     "options": [
+      "실내 창문 근처에 머물러 떨어지지 않도록 주의하기",
+      "간판이나 공사장 아래로 지나가기",
+      "가로수 아래서 서서 기다리기"
+     ],
+     "answerIndex": 0,
+     "accepted": true
+    }
+   ]
+  }
+ ]
+}

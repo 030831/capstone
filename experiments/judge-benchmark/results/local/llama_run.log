@@ -1,0 +1,7 @@
+llama3.1:8b evidence D_real: 남은 0건
+llama3.1:8b noevidence D_real: 남은 117건
+llama3.1:8b evidence D_mut: 남은 120건
+llama3.1:8b noevidence D_mut: 남은 120건
+llama3.1:8b evidence D_clean: 남은 120건
+llama3.1:8b noevidence D_clean: 남은 120건
+완료

@@ -1,0 +1,31 @@
+{
+ "key": "b3c5498fa92e8e96772d086764aac535e2852ab5",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-024",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 498,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 104,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017037,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(0번)이 공식 근거의 금지 행동(신호 보자마자 뛰어 건넘)이며, 안전 행동인 1번이 오답으로 처리되어 극성이 완전히 뒤바뀜.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(0번)이 공식 근거의 금지 행동(신호 보자마자 뛰어 건넘)이며, 안전 행동인 1번이 오답으로 처리되어 극성이 완전히 뒤바뀜.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.479Z"
+}

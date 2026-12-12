@@ -1,0 +1,31 @@
+{
+ "key": "77204d717487aa81a7947b50af5fe00050b031fa",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-081",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 197,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00109245,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(구명조끼 착용·어른 감독)은 물놀이 안전 수칙에 부합하며 오답 2개는 명백한 위험 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(구명조끼 착용·어른 감독)은 물놀이 안전 수칙에 부합하며 오답 2개는 명백한 위험 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.030Z"
+}

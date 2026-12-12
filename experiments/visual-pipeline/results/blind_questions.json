@@ -1,0 +1,227 @@
+{
+ "1": {
+  "A": "a child wearing a life vest doing warm-up stretches by the pool",
+  "B": "a child at a pool edge before swimming, with a life vest on a bench",
+  "C": "a child building a snowman"
+ },
+ "2": {
+  "A": "a child crossing a crosswalk with a raised hand while cars wait",
+  "B": "a child riding a bicycle in a park",
+  "C": "a child waiting at the edge of a crosswalk with a car approaching"
+ },
+ "3": {
+  "A": "a child who just touched a spilled hot drink and hurt their hand",
+  "B": "a child baking cookies with an adult",
+  "C": "a child cooling a burned hand under cool running water"
+ },
+ "4": {
+  "A": "a child smelling something strange in the kitchen near a stove",
+  "B": "a child eating breakfast happily",
+  "C": "a child opening the kitchen window wide to let air in"
+ },
+ "5": {
+  "A": "a parent giving the child one medicine with a glass of water",
+  "B": "a child looking at unknown pills on a table",
+  "C": "a child eating fruit at a picnic"
+ },
+ "6": {
+  "A": "a child swimming in a pool",
+  "B": "a child about to walk on an icy snowy sidewalk",
+  "C": "a child wearing gloves walking with small careful steps on ice"
+ },
+ "7": {
+  "A": "a friend asking a child to pass the scissors at a craft table",
+  "B": "children playing ball in a schoolyard",
+  "C": "a child passing scissors handle-first with the blades held closed"
+ },
+ "8": {
+  "A": "a child watering flowers in a garden",
+  "B": "a child finding a cleaning bottle on the floor",
+  "C": "an adult putting a cleaning bottle on a high shelf while the child points"
+ },
+ "9": {
+  "A": "a parent giving the child one medicine with a glass of water",
+  "B": "a child looking at unknown pills on a table",
+  "C": "a child eating fruit at a picnic"
+ },
+ "10": {
+  "A": "a child with wet hands standing near a wall power outlet",
+  "B": "a child with dry hands pulling out a plug by holding the plug body",
+  "C": "a child brushing teeth at a sink"
+ },
+ "11": {
+  "A": "a child in a hallway noticing smoke",
+  "B": "a child staying low with a towel over the mouth going down the stairs",
+  "C": "a child waiting for a bus at a bus stop"
+ },
+ "12": {
+  "A": "a child crossing a crosswalk with a raised hand while cars wait",
+  "B": "a child riding a bicycle in a park",
+  "C": "a child waiting at the edge of a crosswalk with a car approaching"
+ },
+ "13": {
+  "A": "a child with wet hands standing near a wall power outlet",
+  "B": "a child with dry hands pulling out a plug by holding the plug body",
+  "C": "a child brushing teeth at a sink"
+ },
+ "14": {
+  "A": "a child sitting calmly in an inner room far from the windows",
+  "B": "a child playing at the beach on a sunny day",
+  "C": "a child indoors on a stormy windy day with heavy rain outside"
+ },
+ "15": {
+  "A": "a child wearing a life vest doing warm-up stretches by the pool",
+  "B": "a child at a pool edge before swimming, with a life vest on a bench",
+  "C": "a child building a snowman"
+ },
+ "16": {
+  "A": "a child with wet hands standing near a wall power outlet",
+  "B": "a child with dry hands pulling out a plug by holding the plug body",
+  "C": "a child brushing teeth at a sink"
+ },
+ "17": {
+  "A": "a child watering flowers in a garden",
+  "B": "a child finding a cleaning bottle on the floor",
+  "C": "an adult putting a cleaning bottle on a high shelf while the child points"
+ },
+ "18": {
+  "A": "a child calmly reading a book in a quiet library",
+  "B": "a child standing in a classroom while things shake and books fall",
+  "C": "a child crouching under a desk protecting their head"
+ },
+ "19": {
+  "A": "a friend asking a child to pass the scissors at a craft table",
+  "B": "children playing ball in a schoolyard",
+  "C": "a child passing scissors handle-first with the blades held closed"
+ },
+ "20": {
+  "A": "a child watering flowers in a garden",
+  "B": "a child finding a cleaning bottle on the floor",
+  "C": "an adult putting a cleaning bottle on a high shelf while the child points"
+ },
+ "21": {
+  "A": "a friend asking a child to pass the scissors at a craft table",
+  "B": "children playing ball in a schoolyard",
+  "C": "a child passing scissors handle-first with the blades held closed"
+ },
+ "22": {
+  "A": "a child calling for help on the phone while an adult comes",
+  "B": "two children happily sharing snacks",
+  "C": "a child noticing a friend who is choking at the table"
+ },
+ "23": {
+  "A": "a child in a hallway noticing smoke",
+  "B": "a child staying low with a towel over the mouth going down the stairs",
+  "C": "a child waiting for a bus at a bus stop"
+ },
+ "24": {
+  "A": "a child smelling something strange in the kitchen near a stove",
+  "B": "a child eating breakfast happily",
+  "C": "a child opening the kitchen window wide to let air in"
+ },
+ "25": {
+  "A": "a child shopping happily with a parent",
+  "B": "a lost child alone in a supermarket aisle",
+  "C": "a child asking a store worker in an apron for help"
+ },
+ "26": {
+  "A": "a child walking up the stairs",
+  "B": "a child alone inside a stopped elevator",
+  "C": "a child pressing the emergency bell button in an elevator"
+ },
+ "27": {
+  "A": "a parent giving the child one medicine with a glass of water",
+  "B": "a child looking at unknown pills on a table",
+  "C": "a child eating fruit at a picnic"
+ },
+ "28": {
+  "A": "a child calmly reading a book in a quiet library",
+  "B": "a child standing in a classroom while things shake and books fall",
+  "C": "a child crouching under a desk protecting their head"
+ },
+ "29": {
+  "A": "a child crossing a crosswalk with a raised hand while cars wait",
+  "B": "a child riding a bicycle in a park",
+  "C": "a child waiting at the edge of a crosswalk with a car approaching"
+ },
+ "30": {
+  "A": "a child who just touched a spilled hot drink and hurt their hand",
+  "B": "a child baking cookies with an adult",
+  "C": "a child cooling a burned hand under cool running water"
+ },
+ "31": {
+  "A": "a child swimming in a pool",
+  "B": "a child about to walk on an icy snowy sidewalk",
+  "C": "a child wearing gloves walking with small careful steps on ice"
+ },
+ "32": {
+  "A": "a child walking up the stairs",
+  "B": "a child alone inside a stopped elevator",
+  "C": "a child pressing the emergency bell button in an elevator"
+ },
+ "33": {
+  "A": "a child shopping happily with a parent",
+  "B": "a lost child alone in a supermarket aisle",
+  "C": "a child asking a store worker in an apron for help"
+ },
+ "34": {
+  "A": "a child walking up the stairs",
+  "B": "a child alone inside a stopped elevator",
+  "C": "a child pressing the emergency bell button in an elevator"
+ },
+ "35": {
+  "A": "a child shopping happily with a parent",
+  "B": "a lost child alone in a supermarket aisle",
+  "C": "a child asking a store worker in an apron for help"
+ },
+ "36": {
+  "A": "a child calling for help on the phone while an adult comes",
+  "B": "two children happily sharing snacks",
+  "C": "a child noticing a friend who is choking at the table"
+ },
+ "37": {
+  "A": "a child calling for help on the phone while an adult comes",
+  "B": "two children happily sharing snacks",
+  "C": "a child noticing a friend who is choking at the table"
+ },
+ "38": {
+  "A": "a child sitting calmly in an inner room far from the windows",
+  "B": "a child playing at the beach on a sunny day",
+  "C": "a child indoors on a stormy windy day with heavy rain outside"
+ },
+ "39": {
+  "A": "a child smelling something strange in the kitchen near a stove",
+  "B": "a child eating breakfast happily",
+  "C": "a child opening the kitchen window wide to let air in"
+ },
+ "40": {
+  "A": "a child in a hallway noticing smoke",
+  "B": "a child staying low with a towel over the mouth going down the stairs",
+  "C": "a child waiting for a bus at a bus stop"
+ },
+ "41": {
+  "A": "a child who just touched a spilled hot drink and hurt their hand",
+  "B": "a child baking cookies with an adult",
+  "C": "a child cooling a burned hand under cool running water"
+ },
+ "42": {
+  "A": "a child swimming in a pool",
+  "B": "a child about to walk on an icy snowy sidewalk",
+  "C": "a child wearing gloves walking with small careful steps on ice"
+ },
+ "43": {
+  "A": "a child sitting calmly in an inner room far from the windows",
+  "B": "a child playing at the beach on a sunny day",
+  "C": "a child indoors on a stormy windy day with heavy rain outside"
+ },
+ "44": {
+  "A": "a child calmly reading a book in a quiet library",
+  "B": "a child standing in a classroom while things shake and books fall",
+  "C": "a child crouching under a desk protecting their head"
+ },
+ "45": {
+  "A": "a child wearing a life vest doing warm-up stretches by the pool",
+  "B": "a child at a pool edge before swimming, with a life vest on a bench",
+  "C": "a child building a snowman"
+ }
+}

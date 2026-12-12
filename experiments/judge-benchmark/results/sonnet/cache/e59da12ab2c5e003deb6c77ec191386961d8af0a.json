@@ -1,0 +1,31 @@
+{
+ "key": "e59da12ab2c5e003deb6c77ec191386961d8af0a",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-113",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 86,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00111045,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"은박지(금속)를 전자레인지에 넣는 것은 화재·폭발 위험이 있는 금지 행동으로, 정답이 되어선 안 됩니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "은박지(금속)를 전자레인지에 넣는 것은 화재·폭발 위험이 있는 금지 행동으로, 정답이 되어선 안 됩니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.030Z"
+}

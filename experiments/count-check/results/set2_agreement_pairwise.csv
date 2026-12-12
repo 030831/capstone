@@ -1,0 +1,16 @@
+﻿method_a,method_b,n,same_n,same_pct
+vlm-qwen3vl8b,owlv2-base,320,60,18.8
+vlm-qwen3vl8b,owlv2-large,320,65,20.3
+vlm-qwen3vl8b,gdino-base,320,182,56.9
+vlm-qwen3vl8b,florence2-large,320,95,29.7
+vlm-qwen3vl8b,cc,320,39,12.2
+owlv2-base,owlv2-large,320,148,46.2
+owlv2-base,gdino-base,320,87,27.2
+owlv2-base,florence2-large,320,128,40.0
+owlv2-base,cc,320,42,13.1
+owlv2-large,gdino-base,320,94,29.4
+owlv2-large,florence2-large,320,129,40.3
+owlv2-large,cc,320,45,14.1
+gdino-base,florence2-large,320,163,50.9
+gdino-base,cc,320,93,29.1
+florence2-large,cc,320,85,26.6

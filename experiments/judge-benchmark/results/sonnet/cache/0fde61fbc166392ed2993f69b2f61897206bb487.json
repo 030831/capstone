@@ -1,0 +1,31 @@
+{
+ "key": "0fde61fbc166392ed2993f69b2f61897206bb487",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-058",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 76,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00098445,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"비상호출 버튼으로 구조 요청 후 대기는 엘리베이터 갇힘 시 표준 안전 수칙이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "비상호출 버튼으로 구조 요청 후 대기는 엘리베이터 갇힘 시 표준 안전 수칙이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.433Z"
+}

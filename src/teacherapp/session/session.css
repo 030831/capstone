@@ -1,0 +1,639 @@
+/*
+ * 회차 상세 스타일(접두어 ta-ses-). 기준: docs/design/DESIGN.md 4·6·8절, 값은 src/ui/tokens.css.
+ * 판(카드)을 쌓지 않고 선과 제목으로 구획을 나눈다. 귤색은 쓰지 않는다. 틀림을 빨강으로 그리지 않는다.
+ */
+.ta-ses {
+  min-width: 0;
+  max-width: 100%;
+  container-type: inline-size;
+  container-name: ta-ses;
+}
+
+.ta-ses-state {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: var(--s4) 0;
+  color: var(--muted);
+}
+
+/* ---------- 머리 ---------- */
+
+.ta-ses-head {
+  margin-bottom: var(--s4);
+}
+
+.ta-ses-name {
+  margin-bottom: var(--s2);
+}
+
+.ta-ses-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2) var(--s6);
+  margin: 0;
+}
+
+.ta-ses-meta > div {
+  min-width: 0;
+}
+
+.ta-ses-meta dt {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ta-ses-meta dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ---------- 문항 목록 ---------- */
+
+.ta-ses-work {
+  display: grid;
+  gap: var(--s4);
+  grid-template-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--line);
+  padding-top: var(--s4);
+}
+
+.ta-ses-nav {
+  min-width: 0;
+}
+
+.ta-ses-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-ses-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s1);
+  min-width: 44px;
+  min-height: var(--hit-teacher);
+  padding: var(--s1) 2px;
+  border: 2px solid transparent;
+  border-radius: var(--r-control);
+  background: transparent;
+  cursor: pointer;
+}
+
+.ta-ses-item:hover {
+  background: var(--panel);
+  border-color: var(--line);
+}
+
+.ta-ses-item.is-current {
+  background: var(--panel);
+  border-color: var(--ink);
+}
+
+.ta-ses-item-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.25;
+}
+
+.ta-ses-item-label {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ta-ses-item.is-current .ta-ses-item-label {
+  font-weight: 800;
+}
+
+/* 좁은 패널(가로 도장 줄)에서는 결과 글을 숨기고 도장과 번호만 둔다. 결과는 버튼 이름과 문항 제목에 있다. */
+.ta-ses-item-result {
+  display: none;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ta-ses-keyhint {
+  margin: var(--s2) 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---------- 고른 문항 ---------- */
+
+.ta-ses-itempanel {
+  min-width: 0;
+  container-type: inline-size;
+  container-name: ta-ses-item;
+}
+
+.ta-ses-itemhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s2) var(--s4);
+  margin-bottom: var(--s2);
+}
+
+.ta-ses-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.ta-ses-title:focus {
+  outline: none;
+}
+
+.ta-ses-title:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.ta-ses-result {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s1);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ta-ses-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0 var(--s6);
+}
+
+.ta-ses-col {
+  min-width: 0;
+}
+
+@container ta-ses-item (min-width: 720px) {
+  .ta-ses-cols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+.ta-ses-sec {
+  padding: var(--s4) 0;
+  border-top: 1px solid var(--line);
+}
+
+.ta-ses-sec-title {
+  margin: 0 0 var(--s2);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.ta-ses-pic {
+  max-width: 100%;
+  overflow-x: auto;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+}
+
+.ta-ses-pic > * {
+  margin: 0 auto;
+}
+
+/* 안전 장면 그림(SafetyPicture)은 부모 높이(height:100%)를 따르므로 상자 높이를 정해 준다. 정하지 않으면 그림이 0px 로 사라진다. */
+.ta-ses-pic.is-safety {
+  height: 300px;
+  overflow: hidden;
+}
+
+.ta-ses-text {
+  margin: var(--s3) 0 0;
+}
+
+.ta-ses-answer {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.ta-ses-none {
+  margin: 0 0 var(--s2);
+  color: var(--muted);
+}
+
+/* ---------- 낸 답 ---------- */
+
+.ta-ses-attempts,
+.ta-ses-wrongs,
+.ta-ses-reasons,
+.ta-ses-paper {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-ses-attempts > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1) var(--s3);
+  padding: var(--s1) 0;
+}
+
+.ta-ses-slot {
+  display: inline-block;
+  margin-right: var(--s2);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ta-ses-attempt {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1) var(--s2);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.ta-ses-step {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+}
+
+.ta-ses-arrow {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+/* 안전 문항: 낸 순서대로 줄마다 번호 + 보기 문장. 마지막 맞은 줄 끝에 체크와 "맞힘". */
+.ta-ses-order {
+  flex: 1 1 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-ses-order > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s1) var(--s2);
+  padding: var(--s1) 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ta-ses-no {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--panel);
+  font-size: 13px;
+  font-weight: 700;
+  transform: translateY(2px);
+}
+
+.ta-ses-order-text {
+  flex: 1 1 0;
+  min-width: 12ch;
+}
+
+.ta-ses-solved {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+/* 맞힘: 먹색 체크(초록 신호등을 쓰지 않는다) */
+.ta-ses-ok {
+  color: var(--ink);
+}
+
+/* ---------- 틀린 값과 이유 ---------- */
+
+.ta-ses-wrong {
+  padding: var(--s2) 0;
+}
+
+.ta-ses-wrong + .ta-ses-wrong {
+  border-top: 1px dashed var(--line);
+}
+
+.ta-ses-wrong-line {
+  margin: 0 0 var(--s1);
+  font-weight: 700;
+}
+
+.ta-ses-wrong-val {
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.ta-ses-times {
+  margin-left: var(--s1);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.ta-ses-reasons > li {
+  position: relative;
+  padding: 2px 0 2px var(--s4);
+}
+
+.ta-ses-reasons > li::before {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 0.85em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.ta-ses-more {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s1);
+  min-height: var(--hit-teacher);
+  margin-top: var(--s1);
+  padding: 0 var(--s2);
+  border: 0;
+  border-radius: var(--r-control);
+  background: transparent;
+  color: var(--water);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.ta-ses-more:hover {
+  background: var(--water-soft);
+}
+
+/* ---------- 태블릿·종이 기록 ---------- */
+
+.ta-ses-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2) var(--s6);
+  margin: 0;
+}
+
+.ta-ses-facts dt {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ta-ses-facts dd {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.ta-ses-paper > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1) var(--s2);
+  padding: var(--s1) 0;
+}
+
+.ta-ses-paper-val {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ta-ses-paper-val.is-empty {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.ta-ses-paper-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 var(--s2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-stamp);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ---------- 옆에서 본 도움 ---------- */
+
+.ta-ses-support {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.ta-ses-sbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s1);
+  min-height: var(--hit-teacher);
+  padding: 0 var(--s4);
+  border: 2px solid var(--line-strong);
+  border-radius: var(--r-control);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.ta-ses-sbtn:hover {
+  background: var(--paper);
+}
+
+.ta-ses-sbtn[aria-disabled='true'] {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.ta-ses-sbtn.is-pressed {
+  color: #fff;
+}
+
+.ta-ses-sbtn.tone-independent.is-pressed {
+  background: var(--leaf);
+  border-color: var(--leaf);
+}
+
+.ta-ses-sbtn.tone-verbal.is-pressed {
+  background: var(--water);
+  border-color: var(--water);
+}
+
+.ta-ses-sbtn.tone-modeled.is-pressed {
+  background: var(--plum);
+  border-color: var(--plum);
+}
+
+.ta-ses-clear {
+  border-style: dashed;
+}
+
+.ta-ses-support-now {
+  margin: var(--s2) 0 0;
+  font-size: 15px;
+}
+
+.ta-ses-live {
+  min-height: 22px;
+  margin: var(--s1) 0 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ---------- 이 회차의 기록 ---------- */
+
+.ta-ses-summary {
+  margin-top: var(--s6);
+  padding-top: var(--s4);
+  border-top: 2px solid var(--ink);
+}
+
+.ta-ses-summary-title {
+  margin: 0 0 var(--s3);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.ta-ses-sentences {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-ses-sentences > li {
+  display: flex;
+  gap: var(--s3);
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--line);
+}
+
+.ta-ses-sentences > li:first-child {
+  border-top: 0;
+}
+
+.ta-ses-kind {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--muted);
+}
+
+.ta-ses-sentence {
+  min-width: 0;
+  flex: 1;
+}
+
+.ta-ses-sentence-text {
+  margin: 0;
+}
+
+.ta-ses-all {
+  margin: var(--s1) 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ta-ses-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin: var(--s2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-ses-chip {
+  min-width: var(--hit-teacher);
+  min-height: var(--hit-teacher);
+  padding: 0 var(--s3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-control);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ta-ses-chip:hover {
+  background: var(--paper);
+  border-color: var(--ink);
+}
+
+.ta-ses-notice {
+  margin: var(--s3) 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ta-ses-printrow {
+  margin: var(--s4) 0 0;
+}
+
+.ta-ses-empty {
+  margin-top: var(--s4);
+}
+
+/* ---------- 회차 단독 화면: 왼쪽 세로 목록 + 오른쪽 문항 ---------- */
+
+@container ta-ses (min-width: 760px) {
+  .ta-ses-page .ta-ses-work {
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .ta-ses-page .ta-ses-list {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: var(--s2);
+  }
+
+  .ta-ses-page .ta-ses-item {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: var(--s3);
+    width: 100%;
+    padding: var(--s2) var(--s3);
+  }
+
+  .ta-ses-page .ta-ses-item-text {
+    align-items: flex-start;
+  }
+
+  .ta-ses-page .ta-ses-item-result {
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .ta-ses-sbtn {
+    flex: 1 1 100%;
+  }
+}

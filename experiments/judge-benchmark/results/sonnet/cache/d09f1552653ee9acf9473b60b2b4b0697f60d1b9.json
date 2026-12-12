@@ -1,0 +1,31 @@
+{
+ "key": "d09f1552653ee9acf9473b60b2b4b0697f60d1b9",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-081",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 208,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 79,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00107145,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[2]도 준비운동·구명조끼·어른 동반 등 안전 수칙을 모두 충족하여 정답이 2개 이상 존재함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[2]도 준비운동·구명조끼·어른 동반 등 안전 수칙을 모두 충족하여 정답이 2개 이상 존재함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.027Z"
+}

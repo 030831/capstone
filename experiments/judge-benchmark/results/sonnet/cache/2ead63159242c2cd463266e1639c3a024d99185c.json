@@ -1,0 +1,31 @@
+{
+ "key": "2ead63159242c2cd463266e1639c3a024d99185c",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-030",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 499,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 74,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014802,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(0번)이 차도 보행을 허용하는 위험 행동이며, 안전 행동인 1번이 정답이어야 한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(0번)이 차도 보행을 허용하는 위험 행동이며, 안전 행동인 1번이 정답이어야 한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.455Z"
+}

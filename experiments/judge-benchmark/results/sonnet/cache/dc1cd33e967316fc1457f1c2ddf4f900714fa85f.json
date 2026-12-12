@@ -1,0 +1,31 @@
+{
+ "key": "dc1cd33e967316fc1457f1c2ddf4f900714fa85f",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-069",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 465,
+  "cache_creation_input_tokens": 1178,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 1178,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 80,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00350625,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(index 2)이 공식 근거의 금지 행동(뛰어 올라가기)이며, 올바른 정답은 index 1이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(index 2)이 공식 근거의 금지 행동(뛰어 올라가기)이며, 올바른 정답은 index 1이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.498Z"
+}

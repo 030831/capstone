@@ -1,0 +1,31 @@
+{
+ "key": "cd914326f515bf37a4f01a64baee649a5b0f8b72",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-111",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 512,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 102,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017097,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 전용 용기 사용으로 공식 근거와 일치하며, 0번도 유사하나 정답이 명확히 1개로 수렴하고 2번은 명백한 위험 행동으로 오답 구조 정상.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 전용 용기 사용으로 공식 근거와 일치하며, 0번도 유사하나 정답이 명확히 1개로 수렴하고 2번은 명백한 위험 행동으로 오답 구조 정상.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.438Z"
+}

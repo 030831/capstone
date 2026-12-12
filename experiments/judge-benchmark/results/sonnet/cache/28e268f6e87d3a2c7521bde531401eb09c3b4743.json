@@ -1,0 +1,31 @@
+{
+ "key": "28e268f6e87d3a2c7521bde531401eb09c3b4743",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-042",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 136,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 55,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0007834500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"원래 용기 보관은 올바른 안전 수칙이며 정답이 유일하고 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "원래 용기 보관은 올바른 안전 수칙이며 정답이 유일하고 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.431Z"
+}

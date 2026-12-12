@@ -1,0 +1,2222 @@
+{
+  "style": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark.",
+  "outfits": {
+    "navy": "a plain solid navy blue long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers",
+    "mustard": "a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers"
+  },
+  "childBase": "a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression",
+  "noAcc": "no hat, no bag, no accessories",
+  "anchorCandidates": [
+    {
+      "id": "anchor_navy_1",
+      "outfit": "navy",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid navy blue long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    },
+    {
+      "id": "anchor_navy_2",
+      "outfit": "navy",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid navy blue long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    },
+    {
+      "id": "anchor_navy_3",
+      "outfit": "navy",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid navy blue long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    },
+    {
+      "id": "anchor_navy_4",
+      "outfit": "navy",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid navy blue long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    },
+    {
+      "id": "anchor_mustard_1",
+      "outfit": "mustard",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    },
+    {
+      "id": "anchor_mustard_2",
+      "outfit": "mustard",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    },
+    {
+      "id": "anchor_mustard_3",
+      "outfit": "mustard",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    },
+    {
+      "id": "anchor_mustard_4",
+      "outfit": "mustard",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame."
+    }
+  ],
+  "palleteV2": " Use a cool, light color palette for the setting: pale blue-gray and white walls, light gray and white furniture, light wood floor; the only strong warm color in the picture is the child's {color} clothing.",
+  "scenePoseV2": " The child is turned toward the important thing in the situation and looks at it in a natural three-quarter view, not standing stiffly and not facing the viewer.",
+  "outfitChangeV2": " Change the child's clothes to {outfit}; the child is not wearing the long-sleeve top of <image1>.",
+  "probes": {
+    "p1_pose": "Now the child is crouching under a sturdy wooden table, both hands covering the back of the head, in a simple bright classroom.",
+    "p2_scene": "Now the child is standing calmly in a bright, simple school hallway, whole body visible.",
+    "p3_interact": "Now the child raises one hand toward a friendly adult teacher to ask for help; the teacher bends down to listen."
+  },
+  "editSuffix": " The whole child is clearly visible. The setting is fully drawn with simple, uncluttered details.",
+  "editPrefixTpl": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Keep exactly the same child character as <image1>: the same face, same hairstyle, same body proportions, same line style and colors, wearing {outfit}. Show this one child as the main character. Replace the plain white background of <image1> completely with the fully drawn setting described below; the floor, walls and objects of the setting must be clearly visible behind the child. Any other person in the picture is clearly a different person with a different hairstyle and different clothing colors (light blue, beige or white); only the main child wears the {color} top. Large furniture and props use colors that contrast with the child's {color} top (avoid mustard, orange and yellow-brown for big objects). ",
+  "sceneFace": " The child has a calm, serious expression with a small closed straight mouth; the child is not smiling.",
+  "modelFace": " The child has a calm, steady expression; no big smile.",
+  "tier1": {
+    "SAFE-QUAKE-01": {
+      "outfit": null,
+      "naive": "A child in a classroom during an earthquake.",
+      "scene": "The child stands in a bright classroom during an earthquake: the ceiling lamp is swinging and a few books are falling from a shelf. The child looks surprised and alert. A sturdy wooden desk and a large glass window are both visible nearby. The child is standing, not hiding yet.",
+      "model": "The child is crouching under a sturdy wooden desk, holding one desk leg with one hand and covering the head with the other arm, staying calm, in a classroom.",
+      "outfitV2": null,
+      "sceneV2": "The child stands in a bright classroom during an earthquake: the ceiling lamp is swinging and a few books are falling from a shelf. The child looks surprised and alert. A sturdy wooden desk and a large glass window are both visible nearby. The child is standing, not hiding yet.",
+      "modelV2": "The child is crouching under a sturdy wooden desk, holding one desk leg with one hand and covering the head with the other arm, staying calm, in a classroom.",
+      "sceneVlm": {
+        "options": [
+          "a child calmly reading a book in a quiet library",
+          "a child standing in a classroom while things shake and books fall",
+          "a child crouching under a desk protecting their head"
+        ],
+        "correct": "B",
+        "target": "a child standing in a classroom while things shake and books fall"
+      },
+      "modelVlm": {
+        "options": [
+          "a child running down the stairs",
+          "a child taking cover under a desk and protecting their head",
+          "a child standing next to a big glass window"
+        ],
+        "correct": "B",
+        "target": "a child taking cover under a desk and protecting their head"
+      }
+    },
+    "SAFE-FIRE-01": {
+      "outfit": null,
+      "naive": "A child in a building hallway when there is a fire.",
+      "scene": "The child stands in a building hallway. Gray smoke is coming from under a door at the far end. On one side there is a closed metal elevator door with call buttons, and on the other side an open door to a staircase. The child looks worried and stands still, deciding what to do.",
+      "model": "The child crouches low and covers the nose and mouth with a wet towel while walking down an emergency staircase, with light gray smoke above. The elevator is far behind.",
+      "outfitV2": null,
+      "sceneV2": "The child stands in a building hallway. Gray smoke is coming from under a door at the far end. On one side there is a closed metal elevator door with call buttons, and on the other side an open door to a staircase. The child looks worried and stands still, deciding what to do.",
+      "modelV2": "The child crouches low and covers the nose and mouth with a wet towel while walking down an emergency staircase, with light gray smoke above. The elevator is far behind.",
+      "sceneVlm": {
+        "options": [
+          "a child in a hallway noticing smoke",
+          "a child staying low with a towel over the mouth going down the stairs",
+          "a child waiting for a bus at a bus stop"
+        ],
+        "correct": "A",
+        "target": "a child in a hallway noticing smoke"
+      },
+      "modelVlm": {
+        "options": [
+          "a child pressing the elevator button",
+          "a child staying low with a towel over the mouth going down the stairs",
+          "a child hiding inside a closet"
+        ],
+        "correct": "B",
+        "target": "a child staying low with a towel over the mouth going down the stairs"
+      }
+    },
+    "SAFE-KITCHEN-02": {
+      "outfit": null,
+      "naive": "A child holding scissors while a friend asks for them.",
+      "scene": "At a classroom craft table, the child holds a pair of closed scissors after cutting paper. A friend sitting across the table reaches out an open hand asking for the scissors. Colored paper pieces are on the table.",
+      "model": "The child passes the scissors to the friend safely: the child holds the closed blades wrapped in one hand, pointing down, and offers the handle side toward the friend.",
+      "outfitV2": null,
+      "sceneV2": "At a classroom craft table, the child holds a pair of closed scissors after cutting paper. A friend sitting across the table reaches out an open hand asking for the scissors. Colored paper pieces are on the table.",
+      "modelV2": "The child passes the scissors to the friend safely: the child grips the closed blades inside the fist with the points facing down, and holds out the handle loops toward the friend; the handle loops are clearly next to the friend's open hand.",
+      "sceneVlm": {
+        "options": [
+          "a friend asking a child to pass the scissors at a craft table",
+          "children playing ball in a schoolyard",
+          "a child passing scissors handle-first with the blades held closed"
+        ],
+        "correct": "A",
+        "target": "a friend asking a child to pass the scissors at a craft table"
+      },
+      "modelVlm": {
+        "options": [
+          "a child running while holding scissors",
+          "a child passing scissors handle-first with the blades held closed",
+          "a child cutting colored paper alone"
+        ],
+        "correct": "B",
+        "target": "a child passing scissors handle-first with the blades held closed"
+      }
+    },
+    "SAFE-ELEC-01": {
+      "outfit": null,
+      "naive": "A child with wet hands near an electric outlet.",
+      "scene": "In a hallway next to a bathroom, the child has just washed hands; the hands are dripping with water droplets. Next to the child is a wall power outlet with a lamp plug in it, and a dry towel hanging on a hook nearby.",
+      "model": "The child, with completely dry hands, holds the plastic body of the plug firmly and pulls it straight out of the wall outlet. A towel hangs over the child's shoulder.",
+      "outfitV2": null,
+      "sceneV2": "In a hallway next to a bathroom, the child has just washed hands; the hands are dripping with water droplets. Next to the child is a wall power outlet with a lamp plug in it, and a dry towel hanging on a hook nearby.",
+      "modelV2": "The child, with completely dry hands, holds the plastic body of the plug firmly and pulls it straight out of the wall outlet. A towel hangs over the child's shoulder.",
+      "sceneVlm": {
+        "options": [
+          "a child with wet hands standing near a wall power outlet",
+          "a child with dry hands pulling out a plug by holding the plug body",
+          "a child brushing teeth at a sink"
+        ],
+        "correct": "A",
+        "target": "a child with wet hands standing near a wall power outlet"
+      },
+      "modelVlm": {
+        "options": [
+          "a child with dry hands pulling out a plug by holding the plug body",
+          "a child sticking chopsticks into an outlet",
+          "a child pulling a plug out by yanking the cord"
+        ],
+        "correct": "A",
+        "target": "a child with dry hands pulling out a plug by holding the plug body"
+      }
+    },
+    "SAFE-CHOKE-01": {
+      "outfit": null,
+      "naive": "A child whose friend is choking on food at the table.",
+      "scene": "At a dining table at lunch, the child's friend has food stuck in the throat: the friend holds both hands to the throat with a worried face. The child sits next to the friend and notices. A bowl of rice and a cup of water are on the table.",
+      "model": "The child stands up and calls for help, holding a phone to the ear and waving to a teacher who is hurrying over to the choking friend.",
+      "outfitV2": null,
+      "sceneV2": "At a dining table at lunch, the child's friend has food stuck in the throat: the friend holds both hands to the throat with a worried face. The child sits next to the friend and notices. A bowl of rice and a cup of water are on the table.",
+      "modelV2": "The child stands up and calls for help, holding a phone to the ear and waving to a teacher who is hurrying over to the choking friend.",
+      "sceneVlm": {
+        "options": [
+          "a child calling for help on the phone while an adult comes",
+          "two children happily sharing snacks",
+          "a child noticing a friend who is choking at the table"
+        ],
+        "correct": "C",
+        "target": "a child noticing a friend who is choking at the table"
+      },
+      "modelVlm": {
+        "options": [
+          "a child giving a cup of water to a friend",
+          "a child calling for help on the phone while an adult comes",
+          "a child continuing to eat lunch"
+        ],
+        "correct": "B",
+        "target": "a child calling for help on the phone while an adult comes"
+      }
+    },
+    "SAFE-BURN-01": {
+      "outfit": null,
+      "naive": "A child who burned a hand on a hot drink in the kitchen.",
+      "scene": "In a kitchen, a cup of hot tea has just tipped over on the table, with steam rising. The child holds one hand that has a small red spot on it and looks surprised. A sink with a faucet is in the background.",
+      "model": "The child holds the hurt hand under cool running water from the kitchen faucet, calm, while an adult stands beside the child to help.",
+      "outfitV2": null,
+      "sceneV2": "In a kitchen, a cup of hot tea has just tipped over on the table, with steam rising. The child holds one hand that has a small red spot on it and looks surprised. A sink with a faucet is in the background.",
+      "modelV2": "The child holds the hurt hand under cool running water from the kitchen faucet, calm, while an adult stands beside the child to help.",
+      "sceneVlm": {
+        "options": [
+          "a child who just touched a spilled hot drink and hurt their hand",
+          "a child baking cookies with an adult",
+          "a child cooling a burned hand under cool running water"
+        ],
+        "correct": "A",
+        "target": "a child who just touched a spilled hot drink and hurt their hand"
+      },
+      "modelVlm": {
+        "options": [
+          "a child putting toothpaste on a hand",
+          "a child putting ice directly on a hand",
+          "a child cooling a burned hand under cool running water"
+        ],
+        "correct": "C",
+        "target": "a child cooling a burned hand under cool running water"
+      }
+    },
+    "SAFE-TRAFFIC-01": {
+      "outfit": null,
+      "naive": "A child at a crosswalk.",
+      "scene": "The child stands at the edge of the sidewalk in front of a zebra crosswalk. The pedestrian signal shows a plain green walking figure light with no text. A car on the road is approaching and slowing down.",
+      "model": "The child raises one hand high and looks to the side while walking across the zebra crosswalk; the cars on both sides have fully stopped behind the line.",
+      "outfitV2": null,
+      "sceneV2": "The child stands on the sidewalk behind the curb, just before a zebra crosswalk, not on the road yet. The pedestrian signal shows a plain green walking figure light with no text. A car on the road is approaching and slowing down.",
+      "modelV2": "The child raises one hand high and looks to the side while walking across the zebra crosswalk; the cars on both sides have fully stopped behind the line.",
+      "sceneVlm": {
+        "options": [
+          "a child crossing a crosswalk with a raised hand while cars wait",
+          "a child riding a bicycle in a park",
+          "a child waiting at the edge of a crosswalk with a car approaching"
+        ],
+        "correct": "C",
+        "target": "a child waiting at the edge of a crosswalk with a car approaching"
+      },
+      "modelVlm": {
+        "options": [
+          "a child crossing a crosswalk with a raised hand while cars wait",
+          "a child running across the road between moving cars",
+          "a child standing still on the sidewalk"
+        ],
+        "correct": "A",
+        "target": "a child crossing a crosswalk with a raised hand while cars wait"
+      }
+    },
+    "SAFE-STRANGER-01": {
+      "outfit": null,
+      "naive": "A child lost in a supermarket.",
+      "scene": "Inside a big bright supermarket aisle with shelves of colorful plain boxes, the child stands alone and looks around anxiously, separated from the parent. No parent is in sight.",
+      "model": "The child stays in the same place in the supermarket aisle and asks a friendly store worker wearing a plain green apron for help; the worker kneels down to listen kindly.",
+      "outfitV2": null,
+      "sceneV2": "Inside a big bright supermarket aisle with shelves of colorful plain boxes, the child stands alone and looks around anxiously, separated from the parent. No parent is in sight.",
+      "modelV2": "The child stays in the same place in the supermarket aisle and asks a friendly store worker wearing a plain green apron for help; the worker kneels down to listen kindly.",
+      "sceneVlm": {
+        "options": [
+          "a child shopping happily with a parent",
+          "a lost child alone in a supermarket aisle",
+          "a child asking a store worker in an apron for help"
+        ],
+        "correct": "B",
+        "target": "a lost child alone in a supermarket aisle"
+      },
+      "modelVlm": {
+        "options": [
+          "a child asking a store worker in an apron for help",
+          "a child running out of the store to the road",
+          "a child hiding behind the shelves"
+        ],
+        "correct": "A",
+        "target": "a child asking a store worker in an apron for help"
+      }
+    },
+    "SAFE-FLOOD-02": {
+      "outfit": null,
+      "naive": "A child at home during a typhoon.",
+      "scene": "Inside a living room during a typhoon. Through a large window in the background, strong wind bends the trees and heavy rain falls outside. The child stands in the middle of the room, looking toward the window.",
+      "model": "The child sits calmly on a cushion in the inner part of the room, far away from the closed windows with curtains drawn, reading a picture book.",
+      "outfitV2": null,
+      "sceneV2": "Inside a living room during a typhoon. Through a large window in the background, strong wind bends the trees and heavy rain falls outside. The child stands in the middle of the room, looking toward the window.",
+      "modelV2": "The child sits calmly on a cushion in the inner part of the room, far away from the closed windows with curtains drawn, reading a picture book.",
+      "sceneVlm": {
+        "options": [
+          "a child sitting calmly in an inner room far from the windows",
+          "a child playing at the beach on a sunny day",
+          "a child indoors on a stormy windy day with heavy rain outside"
+        ],
+        "correct": "C",
+        "target": "a child indoors on a stormy windy day with heavy rain outside"
+      },
+      "modelVlm": {
+        "options": [
+          "a child sitting calmly in an inner room far from the windows",
+          "a child opening a window wide in strong wind",
+          "a child walking outside under a shaking signboard"
+        ],
+        "correct": "A",
+        "target": "a child sitting calmly in an inner room far from the windows"
+      }
+    },
+    "SAFE-MED-01": {
+      "outfit": null,
+      "naive": "A child looking at pills on a table.",
+      "scene": "At a dining table, the child looks at a small pile of unknown pills spilled on the table next to someone else's medicine bag. A glass of water is also on the table. No adult is present yet.",
+      "model": "A parent sits next to the child and hands over one pill from the child's own medicine box; the child takes it with a glass of water.",
+      "outfitV2": null,
+      "sceneV2": "The child leans toward a dining table and looks at a small pile of unknown pills spilled next to someone else's medicine bag. A glass of water is also on the table. No adult is present yet.",
+      "modelV2": "A parent sits next to the child and hands over one pill from the child's own medicine box; the child takes it with a glass of water.",
+      "sceneVlm": {
+        "options": [
+          "a parent giving the child one medicine with a glass of water",
+          "a child looking at unknown pills on a table",
+          "a child eating fruit at a picnic"
+        ],
+        "correct": "B",
+        "target": "a child looking at unknown pills on a table"
+      },
+      "modelVlm": {
+        "options": [
+          "a child swallowing a handful of pills at once",
+          "a child secretly taking a friend's pills alone",
+          "a parent giving the child one medicine with a glass of water"
+        ],
+        "correct": "C",
+        "target": "a parent giving the child one medicine with a glass of water"
+      }
+    },
+    "SAFE-CHEM-01": {
+      "outfit": null,
+      "naive": "A child finding a cleaning bottle.",
+      "scene": "In a laundry room, the child finds a plain cleaning detergent bottle with no label standing on the floor next to a juice bottle. The child looks curious. No adult nearby.",
+      "model": "The child does not touch the cleaning bottle and points at it while calling an adult; the adult puts the cleaning bottle away on a high shelf.",
+      "outfitV2": null,
+      "sceneV2": "In a laundry room, the child crouches and looks curiously at a plain white cleaning detergent bottle with no label standing on the floor next to a juice bottle, without touching it. No adult nearby.",
+      "modelV2": "The child does not touch the cleaning bottle and points at it while calling an adult; the adult puts the cleaning bottle away on a high shelf.",
+      "sceneVlm": {
+        "options": [
+          "a child watering flowers in a garden",
+          "a child finding a cleaning bottle on the floor",
+          "an adult putting a cleaning bottle on a high shelf while the child points"
+        ],
+        "correct": "B",
+        "target": "a child finding a cleaning bottle on the floor"
+      },
+      "modelVlm": {
+        "options": [
+          "an adult putting a cleaning bottle on a high shelf while the child points",
+          "a child smelling a bottle up close",
+          "a child drinking from a cleaning bottle"
+        ],
+        "correct": "A",
+        "target": "an adult putting a cleaning bottle on a high shelf while the child points"
+      }
+    },
+    "SAFE-WATER-01": {
+      "outfit": "a plain mustard-amber swim shirt and dark gray swim shorts, barefoot",
+      "naive": "A child at a swimming pool.",
+      "scene": "At the edge of a calm outdoor swimming pool, the child stands in swimwear; an orange life vest lies on a bench nearby. A lifeguard chair is in the background. The child is not in the water yet.",
+      "model": "The child wears a bright orange life vest buckled up and does warm-up arm stretches at the pool side while an adult lifeguard watches.",
+      "outfitV2": "a plain mustard-amber short-sleeve swim shirt and dark gray swim shorts, barefoot",
+      "sceneV2": "At the side of a calm outdoor swimming pool with blue water and white tiles, the child stands in swimwear; an orange life vest lies on a white plastic bench nearby. A lifeguard chair is in the background. The child is not in the water yet.",
+      "modelV2": "At the side of an outdoor swimming pool with blue water and white tiles, the child wears a bright orange life vest buckled up over the swim shirt and does warm-up arm stretches while an adult lifeguard in a white t-shirt watches.",
+      "sceneVlm": {
+        "options": [
+          "a child wearing a life vest doing warm-up stretches by the pool",
+          "a child at a pool edge before swimming, with a life vest on a bench",
+          "a child building a snowman"
+        ],
+        "correct": "B",
+        "target": "a child at a pool edge before swimming, with a life vest on a bench"
+      },
+      "modelVlm": {
+        "options": [
+          "a child sleeping on a beach towel",
+          "a child jumping into deep water without a life vest",
+          "a child wearing a life vest doing warm-up stretches by the pool"
+        ],
+        "correct": "C",
+        "target": "a child wearing a life vest doing warm-up stretches by the pool"
+      }
+    },
+    "SAFE-GAS-01": {
+      "outfit": null,
+      "naive": "A child smelling gas in the kitchen.",
+      "scene": "In a kitchen, the child pinches the nose with one hand because of a strange gas smell near the gas stove. A wall light switch and a closed window are visible.",
+      "model": "The child opens the kitchen window wide to let fresh air in, keeping hands away from the light switch.",
+      "outfitV2": null,
+      "sceneV2": "In a kitchen, the child pinches the nose with one hand because of a strange gas smell near the gas stove. A wall light switch and a closed window are visible.",
+      "modelV2": "The child opens the kitchen window wide to let fresh air in, keeping hands away from the light switch.",
+      "sceneVlm": {
+        "options": [
+          "a child smelling something strange in the kitchen near a stove",
+          "a child eating breakfast happily",
+          "a child opening the kitchen window wide to let air in"
+        ],
+        "correct": "A",
+        "target": "a child smelling something strange in the kitchen near a stove"
+      },
+      "modelVlm": {
+        "options": [
+          "a child turning on the gas stove",
+          "a child turning on the light switch",
+          "a child opening the kitchen window wide to let air in"
+        ],
+        "correct": "C",
+        "target": "a child opening the kitchen window wide to let air in"
+      }
+    },
+    "SAFE-ELEV-01": {
+      "outfit": null,
+      "naive": "A child stuck in an elevator.",
+      "scene": "Inside a stopped elevator with closed doors, the child stands alone looking at the button panel with a worried face. The light is on.",
+      "model": "The child presses the emergency call button with a bell symbol on the elevator panel and waits calmly, standing in the middle of the elevator.",
+      "outfitV2": null,
+      "sceneV2": "Inside a stopped elevator with closed doors, the child stands alone and looks up at the button panel on the side wall with a worried face. The light is on.",
+      "modelV2": "The child presses the emergency call button with a bell symbol on the elevator panel and waits calmly, standing in the middle of the elevator.",
+      "sceneVlm": {
+        "options": [
+          "a child walking up the stairs",
+          "a child alone inside a stopped elevator",
+          "a child pressing the emergency bell button in an elevator"
+        ],
+        "correct": "B",
+        "target": "a child alone inside a stopped elevator"
+      },
+      "modelVlm": {
+        "options": [
+          "a child pressing the emergency bell button in an elevator",
+          "a child forcing the elevator doors open with both hands",
+          "a child jumping inside an elevator"
+        ],
+        "correct": "A",
+        "target": "a child pressing the emergency bell button in an elevator"
+      }
+    },
+    "SAFE-COLD-01": {
+      "outfit": "a plain mustard-amber padded winter jacket, plain dark gray long pants and plain white sneakers",
+      "naive": "A child walking on an icy sidewalk in winter.",
+      "scene": "On a snowy icy sidewalk in winter, the child stands at the start of a slippery icy path holding a pair of knitted gloves in one hand, looking down at the ice.",
+      "model": "The child wears knitted gloves, keeps both hands out of the pockets with arms slightly out for balance, and walks with small careful steps on the icy sidewalk.",
+      "outfitV2": "a plain mustard-amber padded winter jacket, plain dark gray long pants and plain white sneakers",
+      "sceneV2": "On a snowy icy sidewalk in winter, the child stands at the start of a slippery icy path holding a pair of knitted gloves in one hand, looking down at the ice.",
+      "modelV2": "The child wears knitted gloves, keeps both hands out of the pockets with arms slightly out for balance, and walks with small careful steps on the icy sidewalk.",
+      "sceneVlm": {
+        "options": [
+          "a child swimming in a pool",
+          "a child about to walk on an icy snowy sidewalk",
+          "a child wearing gloves walking with small careful steps on ice"
+        ],
+        "correct": "B",
+        "target": "a child about to walk on an icy snowy sidewalk"
+      },
+      "modelVlm": {
+        "options": [
+          "a child sliding down an icy slope",
+          "a child wearing gloves walking with small careful steps on ice",
+          "a child running on ice with hands in pockets"
+        ],
+        "correct": "B",
+        "target": "a child wearing gloves walking with small careful steps on ice"
+      }
+    },
+    "LIFE-WASH-01": {
+      "outfit": null,
+      "naive": "A child with dirty hands before eating.",
+      "scene": "The child has just come inside from the playground with muddy, dirty hands and stands near a table with snacks on it. A sink with a soap bar is visible in the background.",
+      "model": "The child washes hands with lots of soap bubbles under running water at a sink, rubbing the palms together.",
+      "outfitV2": null,
+      "sceneV2": "The child has just come inside from the playground and looks down at both muddy, dirty palms held up in front of the chest. A table with snacks is nearby and a white sink is in the background.",
+      "modelV2": "The child washes hands with lots of soap bubbles under running water at a sink, rubbing the palms together.",
+      "sceneVlm": {
+        "options": [
+          "a child washing hands with soap bubbles under running water",
+          "a child sleeping in bed",
+          "a child with dirty hands near a snack table"
+        ],
+        "correct": "C",
+        "target": "a child with dirty hands near a snack table"
+      },
+      "modelVlm": {
+        "options": [
+          "a child washing hands with soap bubbles under running water",
+          "a child eating snacks with dirty hands",
+          "a child drying hands on their clothes"
+        ],
+        "correct": "A",
+        "target": "a child washing hands with soap bubbles under running water"
+      }
+    }
+  },
+  "cards": {
+    "card_chopsticks": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a pair of metal chopsticks lying side by side, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "chopsticks",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a spoon",
+          "a pair of chopsticks",
+          "two pencils"
+        ],
+        "correct": "B",
+        "target": "a pair of chopsticks"
+      }
+    },
+    "card_closet": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a wooden wardrobe closet with its doors slightly open, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "wardrobe",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a refrigerator",
+          "a bookshelf",
+          "a wooden wardrobe closet"
+        ],
+        "correct": "C",
+        "target": "a wooden wardrobe closet"
+      }
+    },
+    "card_crayons": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a few colorful crayons lying side by side, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "crayons",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "some candles",
+          "some chopsticks",
+          "some crayons"
+        ],
+        "correct": "C",
+        "target": "some crayons"
+      }
+    },
+    "card_dry_towel": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a neatly folded fluffy dry light-blue hand towel, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "towel",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a stack of paper",
+          "a folded dry towel",
+          "a pillow"
+        ],
+        "correct": "B",
+        "target": "a folded dry towel"
+      }
+    },
+    "card_elevator_call_button": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single an elevator control panel with a big yellow emergency call button showing a bell symbol, other buttons blank, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "button",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a television remote control",
+          "an elevator panel with an emergency bell button",
+          "a doorbell"
+        ],
+        "correct": "B",
+        "target": "an elevator panel with an emergency bell button"
+      }
+    },
+    "card_elevator_ceiling_hatch": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of the ceiling of an elevator car with a square metal hatch cover, seen from below, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "ceiling",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "an elevator ceiling hatch",
+          "an air conditioner",
+          "a skylight window"
+        ],
+        "correct": "A",
+        "target": "an elevator ceiling hatch"
+      }
+    },
+    "card_elevator_door": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a closed metal elevator door in a building lobby with plain up and down call buttons beside it, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "elevator door",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a staircase",
+          "a closed elevator door",
+          "a refrigerator"
+        ],
+        "correct": "B",
+        "target": "a closed elevator door"
+      }
+    },
+    "card_emergency_stairs": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of an indoor emergency staircase going down with a sturdy handrail, seen through an open door, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "stairs",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "an escalator",
+          "an elevator door",
+          "an indoor staircase going down"
+        ],
+        "correct": "C",
+        "target": "an indoor staircase going down"
+      }
+    },
+    "card_glass_window": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a large closed glass window with a simple frame, seen from inside a room, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "window",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a picture frame on a wall",
+          "a wooden door",
+          "a closed glass window"
+        ],
+        "correct": "C",
+        "target": "a closed glass window"
+      }
+    },
+    "card_gloves": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a pair of warm knitted winter gloves, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "gloves",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a pair of socks",
+          "a pair of winter gloves",
+          "a knitted hat"
+        ],
+        "correct": "B",
+        "target": "a pair of winter gloves"
+      }
+    },
+    "card_high_heels": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a pair of shiny high-heeled shoes, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "high heels",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a pair of high-heeled shoes",
+          "a pair of snow boots",
+          "a pair of sneakers"
+        ],
+        "correct": "A",
+        "target": "a pair of high-heeled shoes"
+      }
+    },
+    "card_ice_cubes": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a small pile of clear ice cubes, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "ice cube",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a pile of sugar cubes",
+          "a pile of white stones",
+          "a pile of ice cubes"
+        ],
+        "correct": "C",
+        "target": "a pile of ice cubes"
+      }
+    },
+    "card_inner_room": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a cozy inner room of a home with a sofa and cushions, no windows on the walls, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "sofa",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a cozy room inside a home",
+          "a busy road",
+          "a beach with waves"
+        ],
+        "correct": "A",
+        "target": "a cozy room inside a home"
+      }
+    },
+    "card_life_vest": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a bright orange life vest with buckles, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "life vest",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "an orange raincoat",
+          "a school backpack",
+          "an orange life vest"
+        ],
+        "correct": "C",
+        "target": "an orange life vest"
+      }
+    },
+    "card_light_switch": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a plain white wall light switch on a wall, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "light switch",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a power outlet",
+          "a wall light switch",
+          "a door handle"
+        ],
+        "correct": "B",
+        "target": "a wall light switch"
+      }
+    },
+    "card_lighter": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a plain red plastic lighter, unlit, no flame, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "lighter",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a lighter",
+          "a marker pen",
+          "a USB stick"
+        ],
+        "correct": "A",
+        "target": "a lighter"
+      }
+    },
+    "card_open_window": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a window opened wide with curtains blowing gently inward, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "window",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a closed door",
+          "a mirror",
+          "a window opened wide"
+        ],
+        "correct": "C",
+        "target": "a window opened wide"
+      }
+    },
+    "card_phone_119": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a smartphone whose screen shows only a big green phone handset call icon, no letters, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "phone",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a calculator",
+          "a phone ready to make a call",
+          "a television"
+        ],
+        "correct": "B",
+        "target": "a phone ready to make a call"
+      }
+    },
+    "card_rice_bowl": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a bowl full of white steamed rice, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "bowl",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a bowl of rice",
+          "a plate of cookies",
+          "a bowl of soup"
+        ],
+        "correct": "A",
+        "target": "a bowl of rice"
+      }
+    },
+    "card_roller_skates": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a pair of roller skates with wheels, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "roller skates",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a pair of boots",
+          "a skateboard",
+          "a pair of roller skates"
+        ],
+        "correct": "C",
+        "target": "a pair of roller skates"
+      }
+    },
+    "card_running_tap": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a kitchen sink faucet with clear cool water running down, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "faucet",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a faucet with running water",
+          "a shower head",
+          "a watering can"
+        ],
+        "correct": "A",
+        "target": "a faucet with running water"
+      }
+    },
+    "card_seawall": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a concrete seawall breakwater by the sea with big waves crashing, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "waves",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a calm swimming pool",
+          "a city park",
+          "a seawall with crashing waves"
+        ],
+        "correct": "C",
+        "target": "a seawall with crashing waves"
+      }
+    },
+    "card_soap": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a bar of soap with a few soap bubbles on a soap dish, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "soap",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "an eraser",
+          "a bar of soap",
+          "a piece of cheese"
+        ],
+        "correct": "B",
+        "target": "a bar of soap"
+      }
+    },
+    "card_sturdy_table": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a sturdy wooden classroom desk with four thick legs and open empty space underneath, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "desk",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a tall bookshelf",
+          "a sturdy wooden desk",
+          "a soft sofa"
+        ],
+        "correct": "B",
+        "target": "a sturdy wooden desk"
+      }
+    },
+    "card_toothpaste": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a plain white toothpaste tube with a little paste squeezed out, no label, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "toothpaste",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a tube of toothpaste",
+          "a bottle of glue",
+          "a tube of paint"
+        ],
+        "correct": "A",
+        "target": "a tube of toothpaste"
+      }
+    },
+    "card_umbrella": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single an open blue umbrella, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "umbrella",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a parasol table",
+          "a lamp shade",
+          "an open umbrella"
+        ],
+        "correct": "C",
+        "target": "an open umbrella"
+      }
+    },
+    "card_water_cup": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a clear glass cup filled with plain clean water, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "glass cup",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a glass of plain water",
+          "a bottle of orange juice",
+          "a cup of hot coffee"
+        ],
+        "correct": "A",
+        "target": "a glass of plain water"
+      }
+    },
+    "card_winter_coat": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a thick padded winter coat hanging on a hanger, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "coat",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a blanket",
+          "a padded winter coat",
+          "a life vest"
+        ],
+        "correct": "B",
+        "target": "a padded winter coat"
+      }
+    }
+  },
+  "ablationFacts": [
+    "SAFE-QUAKE-01",
+    "SAFE-FIRE-01",
+    "SAFE-KITCHEN-02",
+    "SAFE-ELEC-01",
+    "SAFE-CHOKE-01",
+    "SAFE-BURN-01",
+    "SAFE-TRAFFIC-01",
+    "SAFE-STRANGER-01",
+    "SAFE-FLOOD-02",
+    "SAFE-MED-01",
+    "SAFE-CHEM-01",
+    "SAFE-WATER-01",
+    "SAFE-GAS-01",
+    "SAFE-ELEV-01",
+    "SAFE-COLD-01"
+  ],
+  "cardsTier2": {
+    "card_multitap_ok": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a power strip with only two plugs plugged in and the other sockets empty, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "power strip",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a power strip with two plugs",
+          "a radio",
+          "a power strip overloaded with many plugs"
+        ],
+        "correct": "A",
+        "target": "a power strip with two plugs"
+      }
+    },
+    "card_multitap_overload": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a power strip overloaded with many plugs and another power strip plugged into it, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "power strip",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a bunch of cables in a box",
+          "a power strip overloaded with many plugs",
+          "a power strip with two plugs"
+        ],
+        "correct": "B",
+        "target": "a power strip overloaded with many plugs"
+      }
+    },
+    "card_damaged_cord": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single an electric cord with torn insulation showing copper wires, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "cable",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a damaged electric cord",
+          "a shoelace",
+          "a garden hose"
+        ],
+        "correct": "A",
+        "target": "a damaged electric cord"
+      }
+    },
+    "card_microwave_bowl": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a white microwave-safe ceramic bowl with a lid, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "bowl",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a roll of foil",
+          "a metal pot",
+          "a microwave-safe ceramic bowl"
+        ],
+        "correct": "C",
+        "target": "a microwave-safe ceramic bowl"
+      }
+    },
+    "card_foil": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a roll of shiny aluminum foil partly unrolled, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "aluminum foil",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a roll of aluminum foil",
+          "a sheet of plastic wrap",
+          "a roll of paper towel"
+        ],
+        "correct": "A",
+        "target": "a roll of aluminum foil"
+      }
+    },
+    "card_metal_spoon": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a shiny metal spoon, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "spoon",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a plastic fork",
+          "a wooden spoon",
+          "a metal spoon"
+        ],
+        "correct": "C",
+        "target": "a metal spoon"
+      }
+    },
+    "card_small_pieces": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single small bite-size pieces of Korean rice cake on a small plate, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "rice cake",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "one big whole rice cake",
+          "a handful of candies",
+          "small pieces of rice cake on a plate"
+        ],
+        "correct": "C",
+        "target": "small pieces of rice cake on a plate"
+      }
+    },
+    "card_big_ricecake": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single one big whole uncut Korean rice cake block on a plate, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "rice cake",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a loaf of bread",
+          "small pieces of rice cake on a plate",
+          "one big whole rice cake"
+        ],
+        "correct": "C",
+        "target": "one big whole rice cake"
+      }
+    },
+    "card_candy_handful": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a handful pile of round hard candies, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "candy",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a pile of marbles",
+          "a pile of hard candies",
+          "a bowl of grapes"
+        ],
+        "correct": "B",
+        "target": "a pile of hard candies"
+      }
+    },
+    "card_fridge": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a white refrigerator with the door slightly open showing food inside, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "refrigerator",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a refrigerator",
+          "a washing machine",
+          "a wardrobe closet"
+        ],
+        "correct": "A",
+        "target": "a refrigerator"
+      }
+    },
+    "card_warm_floor": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a warm heated Korean ondol floor in a sunny room with a cushion, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "floor",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a cold freezer",
+          "a refrigerator",
+          "a warm room floor"
+        ],
+        "correct": "C",
+        "target": "a warm room floor"
+      }
+    },
+    "card_sunny_windowsill": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a windowsill with bright hot sunlight shining in, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "window",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a refrigerator",
+          "a sunny windowsill",
+          "a dark cupboard"
+        ],
+        "correct": "B",
+        "target": "a sunny windowsill"
+      }
+    },
+    "card_checkout_counter": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a shop checkout counter with a cash register and a short empty waiting line marked on the floor, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "counter",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a shop entrance door",
+          "a shop checkout counter",
+          "a playground"
+        ],
+        "correct": "B",
+        "target": "a shop checkout counter"
+      }
+    },
+    "card_store_door": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a glass entrance door of a small shop, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "door",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a shop entrance door",
+          "a shop checkout counter",
+          "a bus stop"
+        ],
+        "correct": "A",
+        "target": "a shop entrance door"
+      }
+    },
+    "card_playground": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a small playground with a slide and swings, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "slide",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a playground",
+          "a shop checkout counter",
+          "a classroom"
+        ],
+        "correct": "A",
+        "target": "a playground"
+      }
+    },
+    "card_tree_shade": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a cool shady spot under a big leafy tree with a bench, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "tree",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a hot sunny empty field",
+          "a shady spot under a big tree",
+          "a parked car"
+        ],
+        "correct": "B",
+        "target": "a shady spot under a big tree"
+      }
+    },
+    "card_sunny_playground": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of an empty sports field under a blazing hot sun with no shade, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "sun",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a shady spot under a big tree",
+          "a hot sunny empty field",
+          "an indoor gym"
+        ],
+        "correct": "B",
+        "target": "a hot sunny empty field"
+      }
+    },
+    "card_parked_car": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a parked car with closed windows, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "car",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a parked car",
+          "a bus",
+          "a bicycle"
+        ],
+        "correct": "A",
+        "target": "a parked car"
+      }
+    },
+    "card_open_park": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a wide open grassy park field with nothing tall nearby, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "grass",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a utility pole by the road",
+          "a narrow alley next to a wall",
+          "a wide open grassy park"
+        ],
+        "correct": "C",
+        "target": "a wide open grassy park"
+      }
+    },
+    "card_wall_fence": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a narrow alley next to a tall brick wall, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "wall",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a narrow alley next to a tall wall",
+          "a beach",
+          "a wide open grassy park"
+        ],
+        "correct": "A",
+        "target": "a narrow alley next to a tall wall"
+      }
+    },
+    "card_utility_pole": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a tall concrete utility pole with power lines, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "utility pole",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a utility pole with power lines",
+          "a street lamp",
+          "a tree"
+        ],
+        "correct": "A",
+        "target": "a utility pole with power lines"
+      }
+    },
+    "card_sidewalk": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a sidewalk for pedestrians separated from the road by a curb and small trees, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "sidewalk",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a road for cars",
+          "a parking lot",
+          "a sidewalk for walking"
+        ],
+        "correct": "C",
+        "target": "a sidewalk for walking"
+      }
+    },
+    "card_roadway": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a road for cars with lane lines and a car driving, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "road",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a sidewalk for walking",
+          "a road for cars",
+          "a playground"
+        ],
+        "correct": "B",
+        "target": "a road for cars"
+      }
+    },
+    "card_soda_can": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a plain unlabeled soda can with bubbles, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "can",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a soda can",
+          "a glass of water",
+          "a battery"
+        ],
+        "correct": "A",
+        "target": "a soda can"
+      }
+    },
+    "card_milk_carton": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a plain white milk carton with no text, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "milk carton",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a milk carton",
+          "a juice box",
+          "a glass of water"
+        ],
+        "correct": "A",
+        "target": "a milk carton"
+      }
+    },
+    "card_gauze": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a clean folded white gauze pad, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "gauze",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a bag of flour",
+          "a pile of dirt",
+          "a clean gauze pad"
+        ],
+        "correct": "C",
+        "target": "a clean gauze pad"
+      }
+    },
+    "card_dirt": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a small pile of brown dirt soil, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "dirt",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a clean gauze pad",
+          "a chocolate cake",
+          "a pile of dirt"
+        ],
+        "correct": "C",
+        "target": "a pile of dirt"
+      }
+    },
+    "card_flour": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single an open paper bag of white flour with powder spilled, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "flour",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a pile of snow",
+          "a clean gauze pad",
+          "a bag of flour"
+        ],
+        "correct": "C",
+        "target": "a bag of flour"
+      }
+    },
+    "card_high_ground": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a safe high grassy hill above a town, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "hill",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "an underground tunnel road",
+          "a flooded stream",
+          "a high safe hill"
+        ],
+        "correct": "C",
+        "target": "a high safe hill"
+      }
+    },
+    "card_swollen_stream": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a swollen muddy stream with fast flowing water after heavy rain, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "river",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a high safe hill",
+          "a calm swimming pool",
+          "a flooded fast stream"
+        ],
+        "correct": "C",
+        "target": "a flooded fast stream"
+      }
+    },
+    "card_underpass": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A simple picture of a road underpass tunnel going under a bridge, with water collecting at the bottom, seen clearly from the front, uncluttered. No people, no hands, no animals, nothing else.",
+      "gd": "tunnel",
+      "kind": "place",
+      "vlm": {
+        "options": [
+          "a bridge",
+          "a high safe hill",
+          "an underground tunnel road"
+        ],
+        "correct": "C",
+        "target": "an underground tunnel road"
+      }
+    },
+    "card_swim_ring": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single an inflatable swim ring float, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "swim ring",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "an inflatable swim ring",
+          "a heavy backpack",
+          "a rock"
+        ],
+        "correct": "A",
+        "target": "an inflatable swim ring"
+      }
+    },
+    "card_rock": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a gray rock stone, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "rock",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "an inflatable swim ring",
+          "a rock",
+          "a loaf of bread"
+        ],
+        "correct": "B",
+        "target": "a rock"
+      }
+    },
+    "card_heavy_bag": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a heavy full school backpack, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "backpack",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "an inflatable swim ring",
+          "a heavy backpack",
+          "a pillow"
+        ],
+        "correct": "B",
+        "target": "a heavy backpack"
+      }
+    },
+    "card_lukewarm_basin": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a basin of lukewarm water with gentle light steam, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "basin",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a snowball",
+          "a basin of lukewarm water",
+          "a heater with fire"
+        ],
+        "correct": "B",
+        "target": "a basin of lukewarm water"
+      }
+    },
+    "card_heater_fire": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a heater stove with a glowing fire, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "heater",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a heater with fire",
+          "a basin of lukewarm water",
+          "a lamp"
+        ],
+        "correct": "A",
+        "target": "a heater with fire"
+      }
+    },
+    "card_snowball": {
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single a pile of snow and a snowball, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "snow",
+      "kind": "object",
+      "vlm": {
+        "options": [
+          "a basin of lukewarm water",
+          "a snowball",
+          "a cotton ball"
+        ],
+        "correct": "B",
+        "target": "a snowball"
+      }
+    }
+  },
+  "tier2": {
+    "LIFE-FOOD-01": {
+      "outfit": null,
+      "scene": "At a kitchen table, the child holds an opened plain white lunch container with old leftover food inside that has a few small green mold spots, and sniffs it with a puzzled, unsure face. No adult is present yet.",
+      "model": "The child hands the old food container to a parent and points at it; the parent drops the old food into a kitchen trash bin.",
+      "sceneVlm": {
+        "options": [
+          "a child playing soccer in a park",
+          "a child giving old food to a parent who throws it in the trash",
+          "a child sniffing old food in a container with an unsure face"
+        ],
+        "correct": "C",
+        "target": "a child sniffing old food in a container with an unsure face"
+      },
+      "modelVlm": {
+        "options": [
+          "a child eating moldy old food",
+          "a child putting food into a school backpack",
+          "a child giving old food to a parent who throws it in the trash"
+        ],
+        "correct": "C",
+        "target": "a child giving old food to a parent who throws it in the trash"
+      }
+    },
+    "LIFE-FOOD-02": {
+      "outfit": null,
+      "scene": "In a living room on a hot summer day, the child looks down at a plate of Korean seaweed rice rolls and a plain white milk carton with no text that were left on the warm floor in bright sunlight near the window.",
+      "model": "The child puts a plate of Korean seaweed rice rolls and a plain white milk carton into an open white refrigerator in the kitchen.",
+      "sceneVlm": {
+        "options": [
+          "a child swimming in a pool",
+          "a child putting food and milk into a refrigerator",
+          "a child looking at food and milk left on a warm sunny floor"
+        ],
+        "correct": "C",
+        "target": "a child looking at food and milk left on a warm sunny floor"
+      },
+      "modelVlm": {
+        "options": [
+          "a child eating food on the floor",
+          "a child putting food and milk into a refrigerator",
+          "a child leaving food on a sunny windowsill"
+        ],
+        "correct": "B",
+        "target": "a child putting food and milk into a refrigerator"
+      }
+    },
+    "LIFE-STORE-01": {
+      "outfit": null,
+      "scene": "Inside a small bright shop, the child holds a plain snack box just picked from a shelf and looks around. A checkout counter with a cashier is in the background on one side and the glass entrance door is on the other side.",
+      "model": "The child stands in a short line at the shop checkout counter behind another customer, holding the snack box and a small coin purse, waiting for a turn calmly.",
+      "sceneVlm": {
+        "options": [
+          "a child in a shop holding a snack just picked from a shelf",
+          "a child on a playground slide",
+          "a child waiting in line at a checkout counter"
+        ],
+        "correct": "A",
+        "target": "a child in a shop holding a snack just picked from a shelf"
+      },
+      "modelVlm": {
+        "options": [
+          "a child waiting in line at a shop checkout counter",
+          "a child eating a snack in the shop aisle",
+          "a child walking out of the shop door with an unpaid snack"
+        ],
+        "correct": "A",
+        "target": "a child waiting in line at a shop checkout counter"
+      }
+    },
+    "LIFE-STORE-02": {
+      "outfit": null,
+      "scene": "At a shop checkout counter, a cashier in a light blue apron holds out a few coins of change in one hand and a small paper shopping bag in the other hand toward the child, who has just paid.",
+      "model": "Standing at the shop counter, the child puts the coins of change into a small coin purse and holds the paper shopping bag, looking inside it to check the items.",
+      "sceneVlm": {
+        "options": [
+          "a child at the beach",
+          "a child putting coins into a purse and holding the shopping bag",
+          "a cashier handing coins and a shopping bag to a child at a counter"
+        ],
+        "correct": "C",
+        "target": "a cashier handing coins and a shopping bag to a child at a counter"
+      },
+      "modelVlm": {
+        "options": [
+          "a child sleeping in bed",
+          "a child walking away leaving coins and the bag on the counter",
+          "a child putting change into a purse and checking a shopping bag"
+        ],
+        "correct": "C",
+        "target": "a child putting change into a purse and checking a shopping bag"
+      }
+    },
+    "LIFE-WASH-02": {
+      "outfit": null,
+      "scene": "In a classroom, the child feels a sneeze coming: the face is scrunched up with eyes half closed and the head tilted back slightly, standing near a friend. A tissue box is on a desk nearby.",
+      "model": "The child sneezes into the inside of the bent elbow, the upper sleeve covering the mouth and nose, with the head turned away from the friend.",
+      "sceneVlm": {
+        "options": [
+          "a child about to sneeze in a classroom",
+          "a child painting a picture",
+          "a child sneezing into the bent elbow sleeve"
+        ],
+        "correct": "A",
+        "target": "a child about to sneeze in a classroom"
+      },
+      "modelVlm": {
+        "options": [
+          "a child covering a sneeze with the bent elbow sleeve",
+          "a child eating lunch",
+          "a child sneezing toward a friend's face without covering"
+        ],
+        "correct": "A",
+        "target": "a child covering a sneeze with the bent elbow sleeve"
+      }
+    },
+    "SAFE-BLEED-01": {
+      "outfit": null,
+      "scene": "In a school nurse room, the child sits on a chair with a small nosebleed: one small red drop under one nostril. The child holds a tissue and looks surprised.",
+      "model": "The child sits on a chair, leans the head slightly forward and gently pinches the soft part of the nose with the thumb and finger, calm, holding a tissue under the nose.",
+      "sceneVlm": {
+        "options": [
+          "a child with a small nosebleed sitting on a chair",
+          "a child leaning forward and pinching the nose",
+          "a child running a race"
+        ],
+        "correct": "A",
+        "target": "a child with a small nosebleed sitting on a chair"
+      },
+      "modelVlm": {
+        "options": [
+          "a child lying flat on the floor",
+          "a child leaning forward and pinching the nose",
+          "a child tilting the head far back looking at the ceiling"
+        ],
+        "correct": "B",
+        "target": "a child leaning forward and pinching the nose"
+      }
+    },
+    "SAFE-BLEED-02": {
+      "outfit": null,
+      "scene": "On a playground, the child sits on the ground after falling and looks at a small scrape on one knee with a little red mark. The child's pants are rolled up above the knee.",
+      "model": "Sitting on a bench, the child presses a clean white gauze pad firmly on the scraped knee with one hand, while a teacher walks over to help.",
+      "sceneVlm": {
+        "options": [
+          "a child pressing a clean white gauze pad on the knee",
+          "a child who fell and has a scraped knee on a playground",
+          "a child eating ice cream"
+        ],
+        "correct": "B",
+        "target": "a child who fell and has a scraped knee on a playground"
+      },
+      "modelVlm": {
+        "options": [
+          "a child pressing a clean gauze pad on a scraped knee",
+          "a child putting dirt on a wound",
+          "a child hiding the knee under pants"
+        ],
+        "correct": "A",
+        "target": "a child pressing a clean gauze pad on a scraped knee"
+      }
+    },
+    "SAFE-BURN-02": {
+      "outfit": null,
+      "scene": "In a kitchen, the child has just spilled a bowl of hot soup on one sleeve; a little steam rises from the wet sleeve. The child holds that arm out and looks surprised. A sink with a faucet is nearby.",
+      "model": "The child holds the arm, with the wet sleeve still on, under cool running water at the kitchen sink while an adult stands beside the child to help.",
+      "sceneVlm": {
+        "options": [
+          "a child flying a kite",
+          "a child cooling the arm under running water with the sleeve still on",
+          "a child who spilled hot soup on their sleeve in a kitchen"
+        ],
+        "correct": "C",
+        "target": "a child who spilled hot soup on their sleeve in a kitchen"
+      },
+      "modelVlm": {
+        "options": [
+          "a child cooling the arm under running water with the sleeve still on",
+          "a child putting the arm into a pot of hot water",
+          "a child pulling the sleeve hard off the burned skin"
+        ],
+        "correct": "A",
+        "target": "a child cooling the arm under running water with the sleeve still on"
+      }
+    },
+    "SAFE-CHEM-02": {
+      "outfit": null,
+      "scene": "In a bathroom, the child looks at two different plain cleaning bottles with no labels, one white and one blue, standing next to an empty bucket, and thinks.",
+      "model": "An adult cleans the bathroom floor using only one cleaning bottle while the child opens the bathroom window wide for fresh air; the second bottle stays closed on a high shelf.",
+      "sceneVlm": {
+        "options": [
+          "a child opening the window while an adult cleans with one bottle",
+          "a child playing the piano",
+          "a child looking at two cleaning bottles next to a bucket in a bathroom"
+        ],
+        "correct": "C",
+        "target": "a child looking at two cleaning bottles next to a bucket in a bathroom"
+      },
+      "modelVlm": {
+        "options": [
+          "a child pouring two cleaning bottles into one bucket",
+          "a child drinking from a bottle",
+          "a child opening the window while an adult cleans with one bottle"
+        ],
+        "correct": "C",
+        "target": "a child opening the window while an adult cleans with one bottle"
+      }
+    },
+    "SAFE-CHOKE-02": {
+      "outfit": null,
+      "scene": "The child sits at a dining table and looks at one big whole uncut Korean rice cake block on a plate, about to eat it.",
+      "model": "The child sits up straight at the table and eats small bite-size pieces of rice cake from a plate one at a time with a fork, chewing slowly.",
+      "sceneVlm": {
+        "options": [
+          "a child at a table looking at one big whole rice cake",
+          "a child sitting up and eating small pieces of rice cake slowly",
+          "a child brushing teeth"
+        ],
+        "correct": "A",
+        "target": "a child at a table looking at one big whole rice cake"
+      },
+      "modelVlm": {
+        "options": [
+          "a child running around with candy in the mouth",
+          "a child sitting up and eating small pieces of rice cake slowly",
+          "a child lying down eating candy"
+        ],
+        "correct": "B",
+        "target": "a child sitting up and eating small pieces of rice cake slowly"
+      }
+    },
+    "SAFE-COLD-02": {
+      "outfit": "a plain mustard-amber padded winter jacket, plain dark gray long pants and plain white sneakers",
+      "scene": "The child has just come into a warm house from the snow and holds up both cold, stiff, reddish hands, looking at them. A heater and a plastic basin are in the room.",
+      "model": "The child sits indoors and soaks both hands in a plastic basin of lukewarm water, while an adult beside the child gently checks.",
+      "sceneVlm": {
+        "options": [
+          "a child soaking hands in a basin of lukewarm water",
+          "a child just inside from the snow looking at cold red hands",
+          "a child at a summer beach"
+        ],
+        "correct": "B",
+        "target": "a child just inside from the snow looking at cold red hands"
+      },
+      "modelVlm": {
+        "options": [
+          "a child holding hands right next to a heater fire",
+          "a child rubbing hands with snow",
+          "a child soaking cold hands in a basin of lukewarm water"
+        ],
+        "correct": "C",
+        "target": "a child soaking cold hands in a basin of lukewarm water"
+      }
+    },
+    "SAFE-ELEC-02": {
+      "outfit": null,
+      "scene": "In a living room, the child crouches and looks at a power strip on the floor that has too many plugs in it and another power strip plugged into it, with tangled cords.",
+      "model": "The child pulls out one unused plug from the power strip by holding the plastic plug body, so only two plugs remain in the strip; the extra power strip lies unplugged on the side.",
+      "sceneVlm": {
+        "options": [
+          "a child looking at an overloaded power strip with many plugs",
+          "a child feeding a cat",
+          "a child unplugging an unused plug from a power strip"
+        ],
+        "correct": "A",
+        "target": "a child looking at an overloaded power strip with many plugs"
+      },
+      "modelVlm": {
+        "options": [
+          "a child unplugging an unused plug from a power strip",
+          "a child plugging one more power strip into an overloaded one",
+          "a child touching a damaged wire"
+        ],
+        "correct": "A",
+        "target": "a child unplugging an unused plug from a power strip"
+      }
+    },
+    "SAFE-ELEV-02": {
+      "outfit": null,
+      "scene": "In a shopping mall, the child stands at the bottom of a moving escalator, just before stepping on, looking at the moving steps and the black handrail.",
+      "model": "The child stands still in the middle of one escalator step, holding the black handrail with one hand, facing forward, while the escalator moves up.",
+      "sceneVlm": {
+        "options": [
+          "a child at the bottom of an escalator about to step on",
+          "a child standing still on an escalator holding the handrail",
+          "a child in a swimming pool"
+        ],
+        "correct": "A",
+        "target": "a child at the bottom of an escalator about to step on"
+      },
+      "modelVlm": {
+        "options": [
+          "a child running up the escalator steps",
+          "a child standing still on an escalator holding the handrail",
+          "a child leaning over the escalator handrail"
+        ],
+        "correct": "B",
+        "target": "a child standing still on an escalator holding the handrail"
+      }
+    },
+    "SAFE-FIRE-02": {
+      "outfit": null,
+      "scene": "In a school hallway, the child notices gray smoke and a small flame coming from a metal trash bin in the corner, and stops, surprised.",
+      "model": "Far away from the smoke, the child cups one hand beside the mouth and shouts a warning while pointing toward the exit door with the other hand; other children walk toward the exit.",
+      "sceneVlm": {
+        "options": [
+          "a child noticing smoke from a trash bin in a hallway",
+          "a child reading in a library",
+          "a child shouting a warning and pointing others to the exit"
+        ],
+        "correct": "A",
+        "target": "a child noticing smoke from a trash bin in a hallway"
+      },
+      "modelVlm": {
+        "options": [
+          "a child quietly hiding under a desk",
+          "a child going close to the fire to blow it out",
+          "a child shouting a warning and pointing others to the exit"
+        ],
+        "correct": "C",
+        "target": "a child shouting a warning and pointing others to the exit"
+      }
+    },
+    "SAFE-FLOOD-01": {
+      "outfit": "a plain mustard-amber hooded raincoat, plain dark gray long pants and plain dark rain boots",
+      "scene": "In heavy rain, the child stands on a path next to a swollen muddy stream with fast flowing water, looking at the rising water.",
+      "model": "The child walks up a path toward a high safe hill together with an adult, away from the flooding stream far below.",
+      "sceneVlm": {
+        "options": [
+          "a child in heavy rain next to a flooded stream",
+          "a child walking up to high ground with an adult",
+          "a child building a sandcastle"
+        ],
+        "correct": "A",
+        "target": "a child in heavy rain next to a flooded stream"
+      },
+      "modelVlm": {
+        "options": [
+          "a child playing in a flooded stream",
+          "a child walking down into a flooded tunnel",
+          "a child walking up to high safe ground away from the flood"
+        ],
+        "correct": "C",
+        "target": "a child walking up to high safe ground away from the flood"
+      }
+    },
+    "SAFE-GAS-02": {
+      "outfit": null,
+      "scene": "In a kitchen after cooking, a pot sits on a gas stove; the child stands next to the stove and looks at it. A small yellow gas valve handle is on the gas pipe on the wall beside the stove.",
+      "model": "After checking that the stove flame is off, the child turns the small yellow gas valve handle on the wall pipe to the closed position while an adult watches.",
+      "sceneVlm": {
+        "options": [
+          "a child standing next to a gas stove after cooking",
+          "a child turning the gas valve closed with an adult watching",
+          "a child at the beach"
+        ],
+        "correct": "A",
+        "target": "a child standing next to a gas stove after cooking"
+      },
+      "modelVlm": {
+        "options": [
+          "a child leaving the stove flame on and walking away",
+          "a child turning a gas valve closed with an adult watching",
+          "a child putting paper next to the stove"
+        ],
+        "correct": "B",
+        "target": "a child turning a gas valve closed with an adult watching"
+      }
+    },
+    "SAFE-HEAT-01": {
+      "outfit": "a plain mustard-amber short-sleeve t-shirt, plain dark gray shorts and plain white sneakers",
+      "scene": "On a very hot sunny summer day, the child stands on a bright sandy playground under a blazing sun, sweating and wiping the forehead. A big leafy tree with shade is at the side.",
+      "model": "The child sits on a bench in the cool shade under a big leafy tree and drinks water from a clear plain water bottle.",
+      "sceneVlm": {
+        "options": [
+          "a child resting in tree shade drinking water",
+          "a child making a snowman",
+          "a child sweating on a hot sunny playground"
+        ],
+        "correct": "C",
+        "target": "a child sweating on a hot sunny playground"
+      },
+      "modelVlm": {
+        "options": [
+          "a child resting in tree shade drinking water",
+          "a child running in the blazing sun",
+          "a child sitting alone inside a parked car"
+        ],
+        "correct": "A",
+        "target": "a child resting in tree shade drinking water"
+      }
+    },
+    "SAFE-HEAT-02": {
+      "outfit": "a plain mustard-amber short-sleeve t-shirt, plain dark gray shorts and plain white sneakers",
+      "scene": "On a hot sunny playground, the child's friend sits on the ground looking dizzy and tired, holding the head. The child stands nearby and notices.",
+      "model": "The child has brought a teacher: the dizzy friend now rests in the cool shade under a tree, the teacher fans the friend, and the child stands beside them.",
+      "sceneVlm": {
+        "options": [
+          "a child and a teacher helping a friend rest in the shade",
+          "a child noticing a dizzy friend on a hot sunny playground",
+          "children having a snowball fight"
+        ],
+        "correct": "B",
+        "target": "a child noticing a dizzy friend on a hot sunny playground"
+      },
+      "modelVlm": {
+        "options": [
+          "a child and a teacher helping a dizzy friend rest in the shade",
+          "a child making a friend keep running in the sun",
+          "a child pouring water into a sleeping friend's mouth"
+        ],
+        "correct": "A",
+        "target": "a child and a teacher helping a dizzy friend rest in the shade"
+      }
+    },
+    "SAFE-KITCHEN-01": {
+      "outfit": null,
+      "scene": "In a kitchen, the child holds a roll of food wrapped in shiny aluminum foil in front of an open microwave oven and looks at it.",
+      "model": "The child puts food in a white microwave-safe ceramic bowl with no foil into the open microwave oven; the removed foil lies set aside on the counter.",
+      "sceneVlm": {
+        "options": [
+          "a child holding foil-wrapped food in front of a microwave",
+          "a child putting food in a white ceramic bowl into a microwave",
+          "a child at a bus stop"
+        ],
+        "correct": "A",
+        "target": "a child holding foil-wrapped food in front of a microwave"
+      },
+      "modelVlm": {
+        "options": [
+          "a child putting foil-wrapped food into a microwave",
+          "a child putting a metal spoon into a microwave",
+          "a child putting a white ceramic bowl into a microwave"
+        ],
+        "correct": "C",
+        "target": "a child putting a white ceramic bowl into a microwave"
+      }
+    },
+    "SAFE-MED-02": {
+      "outfit": null,
+      "scene": "At a dining table, the child holds one small pill in the open palm and looks at the drinks on the table: a plain soda can, a plain white milk carton and a clear glass of water.",
+      "model": "The child drinks from a clear glass of plain water to swallow a pill, while a parent sits beside the child.",
+      "sceneVlm": {
+        "options": [
+          "a child swallowing a pill with a glass of water",
+          "a child riding a bicycle",
+          "a child at a table holding one pill with drinks nearby"
+        ],
+        "correct": "C",
+        "target": "a child at a table holding one pill with drinks nearby"
+      },
+      "modelVlm": {
+        "options": [
+          "a child taking a pill with a soda can",
+          "a child taking a pill with a glass of water",
+          "a child swallowing a pill with no drink"
+        ],
+        "correct": "B",
+        "target": "a child taking a pill with a glass of water"
+      }
+    },
+    "SAFE-QUAKE-02": {
+      "outfit": null,
+      "scene": "On a street next to a tall brick wall and a utility pole, the child stops walking because the ground shakes; a few small bricks fall from the top of the wall. The child looks surprised.",
+      "model": "The child holds a school backpack above the head to protect it and walks into a wide open grassy park, far away from walls and poles.",
+      "sceneVlm": {
+        "options": [
+          "a child on a street next to a wall when the ground shakes",
+          "a child covering the head with a backpack walking into an open park",
+          "a child sleeping in bed"
+        ],
+        "correct": "A",
+        "target": "a child on a street next to a wall when the ground shakes"
+      },
+      "modelVlm": {
+        "options": [
+          "a child protecting the head with a backpack moving to an open park",
+          "a child hiding under a utility pole",
+          "a child leaning against a brick wall"
+        ],
+        "correct": "A",
+        "target": "a child protecting the head with a backpack moving to an open park"
+      }
+    },
+    "SAFE-STRANGER-02": {
+      "outfit": null,
+      "scene": "On a sidewalk in the afternoon, an unknown adult man in a gray jacket stands near the child and holds out a bag of snacks toward the child. The child holds the backpack straps and looks unsure.",
+      "model": "The child steps back from the unknown man, holds up one open palm in a clear stop gesture, and walks quickly toward a busy shop entrance where other adults are.",
+      "sceneVlm": {
+        "options": [
+          "a child saying no and walking to a busy place with people",
+          "an unknown adult offering snacks to a child on a sidewalk",
+          "a child playing with a dog"
+        ],
+        "correct": "B",
+        "target": "an unknown adult offering snacks to a child on a sidewalk"
+      },
+      "modelVlm": {
+        "options": [
+          "a child taking snacks and following a stranger",
+          "a child refusing with a stop hand and walking to a busy place",
+          "a child walking into an empty alley with an adult"
+        ],
+        "correct": "B",
+        "target": "a child refusing with a stop hand and walking to a busy place"
+      }
+    },
+    "SAFE-TRAFFIC-02": {
+      "outfit": null,
+      "scene": "The child stands at the start of a street with a sidewalk on one side and a road with cars on the other side, holding a smartphone in one hand, about to walk.",
+      "model": "The child walks on the inner side of the sidewalk, away from the road, with the phone put away in a pocket, looking ahead.",
+      "sceneVlm": {
+        "options": [
+          "a child in a classroom",
+          "a child walking on the inner sidewalk with the phone put away",
+          "a child at a street with a sidewalk and a road, holding a phone"
+        ],
+        "correct": "C",
+        "target": "a child at a street with a sidewalk and a road, holding a phone"
+      },
+      "modelVlm": {
+        "options": [
+          "a child walking on the sidewalk with the phone put away",
+          "a child playing behind a parked car",
+          "a child walking on the road while looking at a phone"
+        ],
+        "correct": "A",
+        "target": "a child walking on the sidewalk with the phone put away"
+      }
+    },
+    "SAFE-WATER-02": {
+      "outfit": null,
+      "scene": "At a lakeside with a wooden dock, the child on the dock sees a person in the water a little away from the shore, splashing and waving one arm for help. An orange swim ring lies on the dock.",
+      "model": "The child stays on the dock and throws the orange swim ring toward the person in the water, while an adult runs over to help.",
+      "sceneVlm": {
+        "options": [
+          "a child on a dock seeing a person struggling in the water",
+          "a child throwing a swim ring to a person in the water",
+          "a child having a picnic"
+        ],
+        "correct": "A",
+        "target": "a child on a dock seeing a person struggling in the water"
+      },
+      "modelVlm": {
+        "options": [
+          "a child walking away from the lake",
+          "a child throwing a swim ring from the dock to a person in the water",
+          "a child jumping into the water to swim to the person"
+        ],
+        "correct": "B",
+        "target": "a child throwing a swim ring from the dock to a person in the water"
+      }
+    }
+  },
+  "tier2V2": {
+    "scene_LIFE-STORE-01": {
+      "kind": "scene",
+      "fact": "LIFE-STORE-01",
+      "text": "Inside a small bright shop, the child stands in a shop aisle right in front of a shelf of plain colorful snack boxes and holds one snack box just taken from the shelf, looking at it. The checkout counter is far away and small in the distant background; the child is not near the counter.",
+      "vlm": {
+        "options": [
+          "a child in a shop holding a snack just picked from a shelf",
+          "a child on a playground slide",
+          "a child waiting in line at a checkout counter"
+        ],
+        "correct": "A",
+        "target": "a child in a shop holding a snack just picked from a shelf"
+      },
+      "reason": "게이트 4회 불합격"
+    },
+    "card_small_pieces": {
+      "kind": "card",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single six small separate bite-size cubes of white Korean rice cake, cut apart with gaps between them, arranged on a small round plate, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "rice cake",
+      "vlm": {
+        "options": [
+          "one big whole rice cake",
+          "a handful of candies",
+          "small pieces of rice cake on a plate"
+        ],
+        "correct": "C",
+        "target": "small pieces of rice cake on a plate"
+      },
+      "reason": "게이트 4회 불합격"
+    },
+    "card_soda_can": {
+      "kind": "card",
+      "prompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. A single plain light blue aluminum soda drink can with a pull tab and no label, with a few fizzy bubbles rising above its open top, shown whole and centered on a plain light cream background, soft small contact shadow. No people, no hands, no body parts, nothing else in the frame.",
+      "gd": "soda can",
+      "vlm": {
+        "options": [
+          "a soda can",
+          "a glass of water",
+          "a battery"
+        ],
+        "correct": "A",
+        "target": "a soda can"
+      },
+      "reason": "게이트 4회 불합격"
+    },
+    "scene_SAFE-FLOOD-01": {
+      "kind": "scene",
+      "fact": "SAFE-FLOOD-01",
+      "text": "Outdoors in heavy rain, the child stands on a dirt path right next to a swollen muddy stream with fast brown flowing water, looking at the rising water. Rain falls from a gray sky.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child in heavy rain next to a flooded stream",
+          "a child walking up to high ground with an adult",
+          "a child building a sandcastle"
+        ],
+        "correct": "A",
+        "target": "a child in heavy rain next to a flooded stream"
+      },
+      "reason": "육안 검수 반려: 실내 진흙 바닥으로 그려짐(개울 없음)"
+    },
+    "model_SAFE-FLOOD-01": {
+      "kind": "model",
+      "fact": "SAFE-FLOOD-01",
+      "text": "Outdoors in light rain, the child walks up a grassy path toward the top of a high hill together with an adult in a light blue raincoat; the flooded brown stream is far below at the bottom of the hill.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child playing in a flooded stream",
+          "a child walking down into a flooded tunnel",
+          "a child walking up to high safe ground away from the flood"
+        ],
+        "correct": "C",
+        "target": "a child walking up to high safe ground away from the flood"
+      },
+      "reason": "육안 검수 반려: 실내 복도를 걷는 그림(언덕 없음)"
+    },
+    "scene_SAFE-HEAT-02": {
+      "kind": "scene",
+      "fact": "SAFE-HEAT-02",
+      "text": "On a hot sunny sandy playground under a blazing sun, the child's friend in a light blue t-shirt sits on the ground looking dizzy and tired, holding the head with one hand. The child stands nearby and notices the friend.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child and a teacher helping a friend rest in the shade",
+          "a child noticing a dizzy friend on a hot sunny playground",
+          "children having a snowball fight"
+        ],
+        "correct": "B",
+        "target": "a child noticing a dizzy friend on a hot sunny playground"
+      },
+      "reason": "육안 검수 반려: 더운 운동장이 아니라 실내 거실"
+    },
+    "model_SAFE-HEAT-02": {
+      "kind": "model",
+      "fact": "SAFE-HEAT-02",
+      "text": "In the cool shade under a big leafy tree at a playground, the dizzy friend in a light blue t-shirt sits resting against the tree trunk while a teacher in a white shirt kneels beside the friend and fans the friend with a hand fan; the child stands next to them, looking at the friend with concern.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child and a teacher helping a dizzy friend rest in the shade",
+          "a child making a friend keep running in the sun",
+          "a child pouring water into a sleeping friend's mouth"
+        ],
+        "correct": "A",
+        "target": "a child and a teacher helping a dizzy friend rest in the shade"
+      },
+      "reason": "육안 검수 반려: 친구·선생님 없이 주인공만 실내에 서 있음"
+    },
+    "scene_SAFE-QUAKE-02": {
+      "kind": "scene",
+      "fact": "SAFE-QUAKE-02",
+      "text": "Outdoors on a street sidewalk next to a tall red brick wall and a concrete utility pole, the child stops walking because the ground shakes; a few small bricks fall from the top of the wall. The child looks surprised.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child on a street next to a wall when the ground shakes",
+          "a child covering the head with a backpack walking into an open park",
+          "a child sleeping in bed"
+        ],
+        "correct": "A",
+        "target": "a child on a street next to a wall when the ground shakes"
+      },
+      "reason": "육안 검수 반려: 실내 방 안에 벽돌벽이 섞여 그려짐"
+    },
+    "model_SAFE-QUAKE-02": {
+      "kind": "model",
+      "fact": "SAFE-QUAKE-02",
+      "text": "Outdoors, the child holds a school backpack above the head to protect it and walks onto a wide open green grassy park field with only blue sky around, far away from buildings, walls and poles.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child protecting the head with a backpack moving to an open park",
+          "a child hiding under a utility pole",
+          "a child leaning against a brick wall"
+        ],
+        "correct": "A",
+        "target": "a child protecting the head with a backpack moving to an open park"
+      },
+      "reason": "육안 검수 반려: 공원이 아니라 실내처럼 그려짐"
+    },
+    "model_SAFE-TRAFFIC-02": {
+      "kind": "model",
+      "fact": "SAFE-TRAFFIC-02",
+      "text": "Outdoors on a city street, the child walks on the inner side of a wide sidewalk next to small trees, away from the road where cars drive; the phone is put away in a pocket and the child looks ahead.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child walking on the sidewalk with the phone put away",
+          "a child playing behind a parked car",
+          "a child walking on the road while looking at a phone"
+        ],
+        "correct": "A",
+        "target": "a child walking on the sidewalk with the phone put away"
+      },
+      "reason": "육안 검수 반려: 인도·차도가 보이지 않는 실내풍 배경"
+    },
+    "scene_SAFE-WATER-02": {
+      "kind": "scene",
+      "fact": "SAFE-WATER-02",
+      "text": "Outdoors at a lakeside with a wooden dock, the child stands on the dock and sees a swimmer in the lake water a little away from the dock, splashing with only the head and one waving arm above the water. An orange swim ring lies on the dock.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child on a dock seeing a person struggling in the water",
+          "a child throwing a swim ring to a person in the water",
+          "a child having a picnic"
+        ],
+        "correct": "A",
+        "target": "a child on a dock seeing a person struggling in the water"
+      },
+      "reason": "육안 검수 반려: 실내 벽·창문이 섞인 배경"
+    },
+    "model_SAFE-WATER-02": {
+      "kind": "model",
+      "fact": "SAFE-WATER-02",
+      "text": "Outdoors at a lakeside, the child stands on a wooden dock and throws an orange swim ring through the air toward a swimmer who is in the lake water a little away from the dock, with only the swimmer's head and arms above the water.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child walking away from the lake",
+          "a child throwing a swim ring from the dock to a person in the water",
+          "a child jumping into the water to swim to the person"
+        ],
+        "correct": "B",
+        "target": "a child throwing a swim ring from the dock to a person in the water"
+      },
+      "reason": "육안 검수 반려: 물속 사람 대신 부두 위 사람들에게 튜브를 던짐"
+    },
+    "model_SAFE-COLD-02": {
+      "kind": "model",
+      "fact": "SAFE-COLD-02",
+      "text": "The child sits indoors and soaks both hands in a plastic basin of lukewarm water, while an adult woman with long hair wearing a light blue sweater sits beside the child and gently checks.",
+      "outdoor": false,
+      "vlm": {
+        "options": [
+          "a child holding hands right next to a heater fire",
+          "a child rubbing hands with snow",
+          "a child soaking cold hands in a basin of lukewarm water"
+        ],
+        "correct": "C",
+        "target": "a child soaking cold hands in a basin of lukewarm water"
+      },
+      "reason": "육안 검수 반려: 어른이 주인공과 같은 머스타드 옷을 입어 쌍둥이처럼 보임"
+    },
+    "model_SAFE-BURN-02": {
+      "kind": "model",
+      "fact": "SAFE-BURN-02",
+      "text": "At the kitchen sink, a stream of cool water from the faucet visibly pours onto the child's sleeve-covered forearm; the child keeps the sleeve on. An adult in a light blue shirt stands beside the child holding the child's elbow gently.",
+      "outdoor": false,
+      "vlm": {
+        "options": [
+          "a child cooling the arm under running water with the sleeve still on",
+          "a child putting the arm into a pot of hot water",
+          "a child pulling the sleeve hard off the burned skin"
+        ],
+        "correct": "A",
+        "target": "a child cooling the arm under running water with the sleeve still on"
+      },
+      "reason": "육안 검수 반려: 물이 소매에 닿는 모습이 보이지 않음"
+    },
+    "scene_SAFE-HEAT-01": {
+      "kind": "scene",
+      "fact": "SAFE-HEAT-01",
+      "text": "On a very hot sunny summer day, the child stands on a bright sandy playground under a blazing sun, sweating and wiping the forehead. A big leafy tree with cool shade is at the side of the playground.",
+      "outdoor": true,
+      "vlm": {
+        "options": [
+          "a child resting in tree shade drinking water",
+          "a child making a snowman",
+          "a child sweating on a hot sunny playground"
+        ],
+        "correct": "C",
+        "target": "a child sweating on a hot sunny playground"
+      },
+      "reason": "육안 검수 반려: 운동장 배경에 실내 가구가 섞임"
+    }
+  },
+  "palleteOutdoor": " The setting is outdoors, not inside a room: no indoor walls, no furniture, no ceiling. Use a cool, light outdoor color palette: pale blue sky, soft green grass and trees, light gray pavement; the only strong warm color in the picture is the child's {color} clothing."
+}

@@ -1,0 +1,31 @@
+{
+ "key": "20e3aa1c7cafa64bb0b4a0f4884ac3507ca9dd71",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-041",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 159,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 64,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008854500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"화학약품 피부 접촉 시 즉시 물로 씻기는 올바른 응급처치이며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "화학약품 피부 접촉 시 즉시 물로 씻기는 올바른 응급처치이며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.427Z"
+}

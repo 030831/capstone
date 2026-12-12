@@ -1,0 +1,67 @@
+{
+  "runAt": "2026-12-09T05:28:00.620Z",
+  "wallTimeSec": 344.1,
+  "config": {
+    "split": "HOLDOUT",
+    "mode": "pipeline",
+    "tasksPerFact": 5,
+    "maxRetries": 2,
+    "genProvider": "anthropic",
+    "genModel": "claude-haiku-4-5-20251001",
+    "genTemp": 0.7,
+    "judgeProvider": "anthropic",
+    "judgeModel": "claude-sonnet-4-6",
+    "judgeVersion": "v2",
+    "auditModel": "claude-fable-5-2"
+  },
+  "summary": {
+    "totalRequests": 120,
+    "clusters": 12,
+    "facts": 24,
+    "auditParseErrors": 0,
+    "judgeParseErrors": 0,
+    "stage0_standalone": {
+      "accepted": 120,
+      "provisionalDefective": 31,
+      "provisionalSemanticDefective": 3,
+      "provisionalRuleDefective": 30,
+      "residualErrorRatePct": 25.83,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 3.05,
+      "avgCostUsd": 0.002853
+    },
+    "stage1_plusRule": {
+      "accepted": 90,
+      "rejected": 30,
+      "provisionalResidualDefective": 1,
+      "residualErrorRateAmongAcceptedPct": 1.11,
+      "normalDiscarded": 0,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 3.05,
+      "avgCostUsd": 0.002853
+    },
+    "stage2_plusJudgeNoRetry": {
+      "accepted": 89,
+      "rejected": 31,
+      "provisionalResidualDefective": 0,
+      "residualErrorRateAmongAcceptedPct": 0,
+      "normalDiscarded": 0,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 5.39,
+      "avgCostUsd": 0.008336
+    },
+    "stage3_plusAutoRetry": {
+      "accepted": 119,
+      "passedFirstTry": 89,
+      "retriedPassed": 30,
+      "discarded": 1,
+      "provisionalResidualDefective": 1,
+      "residualErrorRateAmongAcceptedPct": 0.84,
+      "normalDiscarded": 0,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 6.97,
+      "avgCostUsd": 0.011002,
+      "totalPipelineCostUsd": 1.3202
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "e92e3ed4e4baca372d9cbc5de22166531bacb9e5",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-097",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 195,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 65,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00094695,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"동상 시 난로 직접 쬐기는 금지 행동이며, 질문 극성·정답·오답 구조 모두 정상.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "동상 시 난로 직접 쬐기는 금지 행동이며, 질문 극성·정답·오답 구조 모두 정상.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.016Z"
+}

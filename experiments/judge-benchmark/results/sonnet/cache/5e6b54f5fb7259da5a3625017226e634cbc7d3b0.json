@@ -1,0 +1,31 @@
+{
+ "key": "5e6b54f5fb7259da5a3625017226e634cbc7d3b0",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-087",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 63,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0008869500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"비수영 구조자의 직접 입수는 금지된 위험 행동으로, 정답과 질문 극성이 일치한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "비수영 구조자의 직접 입수는 금지된 위험 행동으로, 정답과 질문 극성이 일치한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.050Z"
+}

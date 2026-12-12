@@ -1,0 +1,32 @@
+{
+ "key": "624efcac0856c4cf72667fc8274261c5f5b82bd2",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-094",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "max_tokens",
+ "usage": {
+  "input_tokens": 198,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 150,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00158895,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"FACT_CONTRADICTION\",\"detail\":\"빙판길 낙상 예방 수칙상 손을 주머니에서 빼는 것은 맞으나, '장갑을 끼는 것'이 걷기 전 가장 먼저 해야 할 행동이라기보다 미끄럼 방지 신발 확인·천천히 걷기 등이 핵심이며, 정답 보기 자체가 안전 수칙의 핵심 ",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "FACT_CONTRADICTION",
+  "detail": null,
+  "parseOk": true,
+  "truncated": true
+ },
+ "at": "2026-12-10T08:52:50.017Z"
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>실패 증거 탐색기</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1d2330;--mute:#667085;--line:#e2e5ea;--crit:#b42318;--high:#c4620a;--med:#2563a8}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:20px 28px;background:#1d2330;color:#fff}header h1{margin:0 0 4px;font-size:20px}header p{margin:0;color:#aab3c5;font-size:12px}
+main{max-width:1200px;margin:0 auto;padding:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}.stat b{display:block;font-size:24px}.stat span{color:var(--mute);font-size:12px}
+.bars{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:6px 24px}
+.bar{display:grid;grid-template-columns:190px 1fr 36px;gap:8px;align-items:center;font-size:12px;cursor:pointer}.bar i{display:block;height:8px;background:#4f6ef7;border-radius:4px}
+.bar:hover{color:#4f6ef7}
+.src{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:16px;font-size:12px}.src div{margin:2px 0}.warn{color:var(--high)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.filters input,.filters select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}.filters input{flex:1;min-width:220px}
+.list{display:flex;flex-direction:column;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;border-left:5px solid var(--med)}
+.item.critical{border-left-color:var(--crit)}.item.high{border-left-color:var(--high)}
+.head{display:grid;grid-template-columns:auto auto 1fr;gap:10px;padding:10px 12px;cursor:pointer;align-items:start}
+.head:hover{background:#fafbfc}.id{font-family:ui-monospace,monospace;font-weight:600}
+.badge{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;color:#fff;margin-right:4px}
+.b-critical{background:var(--crit)}.b-high{background:var(--high)}.b-medium{background:var(--med)}
+.b-cat{background:#eef0f4;color:#344054}.b-act{background:#fff;color:#344054;border:1px solid var(--line)}
+.body{display:none;padding:0 14px 14px;border-top:1px solid var(--line)}.item.open .body{display:block}
+.body h4{margin:12px 0 4px;font-size:12px;color:var(--mute)}
+pre{background:#101828;color:#d6e0f5;padding:10px;border-radius:8px;overflow:auto;max-height:340px;font-size:12px;margin:0;white-space:pre-wrap;word-break:break-word}
+code{background:#eef0f4;padding:1px 5px;border-radius:4px;font-size:12px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cmp>div{border:1px solid var(--line);border-radius:8px;padding:8px}.cmp .bf{background:#fff4f2}.cmp .af{background:#f0faf3}.cmp h5{margin:0 0 6px;font-size:12px}
+a.lk{cursor:pointer;color:#2851d8;text-decoration:underline;margin-right:8px}
+.more{margin:14px auto;display:block;padding:8px 20px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+@media(max-width:700px){.cmp{grid-template-columns:1fr}.bar{grid-template-columns:130px 1fr 30px}}
+</style></head><body>
+<header><h1>실패 증거 탐색기</h1><p id="meta">불러오는 중…</p></header>
+<main>
+<div id="err" class="warn"></div>
+<div class="stats" id="stats"></div>
+<div class="bars" id="bars"></div>
+<div class="src" id="src"></div>
+<div class="filters">
+<input id="q" placeholder="검색 (ID, 설명, 문항 ID, 파일 경로…)">
+<select id="fc"></select><select id="fs"></select><select id="fa"></select><select id="fo"></select>
+<select id="fp"><option value="">비교쌍 전체</option><option value="1">비교쌍 있는 것만</option></select>
+</div>
+<div id="count" style="color:var(--mute);margin-bottom:8px"></div>
+<div class="list" id="list"></div>
+<button class="more" id="more" style="display:none">더 보기</button>
+</main>
+<script>
+const SEV={critical:'치명',high:'높음',medium:'보통'};
+const ACT={blocked:'차단됨',passed_incorrectly:'잘못 통과',manual_fix:'수동 정정'};
+const CAT={visual_judge_mismatch:'이미지 심판 불일치',visual_gate_block:'이미지 게이트 차단',count_error:'개수 오류',provisional_audit_defect:'감사 결함(게이트 통과)',unregistered_image_tag:'미등록 그림 태그',judge_json_truncated:'심판 JSON 잘림',multiple_correct_options:'정답 복수',unsafe_distractor:'위험 오답 보기',safety_polarity_inversion:'안전 극성 반전',ambiguous_stem:'모호한 문제',thinking_exhaustion:'Thinking 토큰 소진(빈 JSON)',high_text_duplication:'문장 중복',missing_required_field:'필수 항목 누락',api_error:'API 오류',reference_audit_defect:'참조 감사 결함',other_gate_block:'기타 차단'};
+const SRCN={visual_pipeline:'시각 파이프라인',count_check:'개수 검증',pipeline_benchmark:'파이프라인 벤치마크',thursday_marathon:'목요일 마라톤'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const srcOf=i=>i.source_file.includes('visual-pipeline')?'visual_pipeline':i.source_file.includes('count-check')?'count_check':'pipeline_benchmark';
+let D,items=[],byId={},shown=0,filtered=[];const PAGE=50;
+fetch('evidence_catalog.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(init).catch(e=>{
+ $('err').innerHTML='evidence_catalog.json을 불러오지 못했습니다 ('+esc(e.message)+'). file:// 로 열면 브라우저가 fetch를 막을 수 있습니다. 이 폴더에서 <code>python3 -m http.server</code> 실행 후 http://localhost:8000/evidence_explorer.html 로 여세요.';$('meta').textContent='불러오기 실패'});
+function opts(sel,label,vals,map){sel.innerHTML='<option value="">'+label+' 전체</option>'+vals.map(v=>`<option value="${esc(v)}">${esc((map&&map[v])||v)}</option>`).join('')}
+function init(d){D=d;items=d.evidence_items;items.forEach(i=>{byId[i.id]=i;i._src=srcOf(i)});
+ $('meta').textContent=`수집 시각 ${d.collected} · 버전 ${d.version} · 증거 ${items.length}건`;
+ const s=d.statistics;
+ $('stats').innerHTML=[['전체',s.total_items],['치명',s.by_severity.critical||0],['높음',s.by_severity.high||0],['보통',s.by_severity.medium||0],['잘못 통과',s.by_gate_action.passed_incorrectly||0],['차단됨',s.by_gate_action.blocked||0]].map(([a,b])=>`<div class="stat"><b>${b}</b><span>${a}</span></div>`).join('');
+ const max=Math.max(...Object.values(s.by_category));
+ $('bars').innerHTML=Object.entries(s.by_category).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="bar" data-c="${k}"><span>${CAT[k]||k}</span><div><i style="width:${v/max*100}%"></i></div><b>${v}</b></div>`).join('');
+ $('bars').onclick=e=>{const b=e.target.closest('.bar');if(b){$('fc').value=b.dataset.c;apply()}};
+ $('src').innerHTML='<b>수집 출처</b>'+Object.entries(d.sources).map(([k,v])=>`<div><b>${SRCN[k]||k}</b> — <code>${esc(v.path)}</code> · 파일 ${v.file_count}개<br><span class="${v.file_count?'':'warn'}">${esc(v.summary)}</span></div>`).join('');
+ opts($('fc'),'분류',Object.keys(s.by_category),CAT);opts($('fs'),'심각도',['critical','high','medium'],SEV);
+ opts($('fa'),'게이트 동작',Object.keys(s.by_gate_action),ACT);opts($('fo'),'출처',Object.keys(SRCN).filter(k=>items.some(i=>i._src===k)),SRCN);
+ ['q','fc','fs','fa','fo','fp'].forEach(id=>$(id).addEventListener('input',apply));
+ $('more').onclick=render;apply();}
+function apply(){const q=$('q').value.toLowerCase(),c=$('fc').value,s=$('fs').value,a=$('fa').value,o=$('fo').value,p=$('fp').value;
+ filtered=items.filter(i=>(!c||i.category===c)&&(!s||i.severity===s)&&(!a||i.gate_action===a)&&(!o||i._src===o)&&(!p||i.pair)&&(!q||(i._t??=(i.id+' '+i.description+' '+i.source_file+' '+i.line_or_key+' '+JSON.stringify(i.raw_data)).toLowerCase()).includes(q)));
+ $('count').textContent=`${filtered.length}건 표시 대상`;$('list').innerHTML='';shown=0;render();}
+function render(){const part=filtered.slice(shown,shown+PAGE);shown+=part.length;
+ $('list').insertAdjacentHTML('beforeend',part.map(card).join(''));$('more').style.display=shown<filtered.length?'block':'none';}
+function card(i){return `<div class="item ${i.severity}" id="${i.id}"><div class="head" onclick="tog('${i.id}')"><span class="id">${i.id}</span><span><span class="badge b-${i.severity}">${SEV[i.severity]}</span><span class="badge b-cat">${esc(CAT[i.category]||i.category)}</span><span class="badge b-act">${ACT[i.gate_action]||i.gate_action}</span></span><span>${esc(i.description)}</span></div><div class="body"></div></div>`}
+function tog(id){const el=$(id);el.classList.toggle('open');const b=el.querySelector('.body');if(el.classList.contains('open')&&!b.innerHTML)b.innerHTML=detail(byId[id])}
+function pane(p,cls){return `<div class="${cls}"><h5>${esc(p.title)}</h5>${p.image?`<div>이미지: <code>${esc(p.image)}</code></div>`:''}<pre>${esc(JSON.stringify(p.data,null,1))}</pre></div>`}
+function detail(i){let h=`<h4>출처 파일</h4><code>${esc(i.source_file)}</code> · ${esc(i.line_or_key)}`;
+ if(i.image_paths)h+=`<h4>이미지 경로 (프로젝트 루트 기준)</h4>${i.image_paths.map(p=>`<code>${esc(p)}</code>`).join(' ')}${i.image_note?`<div class="warn" style="font-size:12px">${esc(i.image_note)}</div>`:''}`;
+ if(i.pair)h+=`<h4>전/후 비교 — ${esc(i.pair.label)}</h4><div class="cmp">${pane(i.pair.before,'bf')}${pane(i.pair.after,'af')}</div>`;
+ h+=`<h4>원본 데이터</h4><pre>${esc(JSON.stringify(i.raw_data,null,1))}</pre>`;
+ if(i.linked_evidence.length)h+=`<h4>관련 증거 (${i.linked_evidence.length})</h4>`+i.linked_evidence.map(l=>`<a class="lk" onclick="goto('${l}')" title="${esc(byId[l]?.description||'')}">${l}</a>`).join('');
+ return h}
+function goto(id){if(!$(id)){$('q').value=id;$('fc').value=$('fs').value=$('fa').value=$('fo').value=$('fp').value='';apply()}const el=$(id);if(el){if(!el.classList.contains('open'))tog(id);el.scrollIntoView({behavior:'smooth',block:'center'})}}
+</script></body></html>

@@ -17,6 +17,7 @@ import {
   PenLine,
 } from 'lucide-react';
 import DesignApp from './design/DesignApp';
+import TeacherApp from './teacher/TeacherApp';
 import { usePersistentState } from './lib/storage';
 import './design/design.css';
 
@@ -77,6 +78,7 @@ const cards = [
 
 function getRoute() {
   const r = window.location.hash.replace(/^#\/?/, '');
+  if (r === 'teacher' || r.startsWith('teacher/')) return 'teacher';
   return ['design', 'about'].includes(r) ? r : 'home';
 }
 function App() {
@@ -142,6 +144,9 @@ function App() {
               프로젝트
             </a>
             <a href="./multiplication-worksheet/">곱셈 활동지</a>
+            <a href="#/teacher" className={route === 'teacher' ? 'active' : ''}>
+              교사
+            </a>
             <a href="#/" className={route === 'home' ? 'active' : ''}>
               홈
             </a>
@@ -172,6 +177,7 @@ function App() {
         {route === 'home' && <Home go={go} />}
         {route === 'design' && <DesignApp />}
         {route === 'about' && <About go={go} />}
+        {route === 'teacher' && <TeacherApp />}
       </main>
       <footer className="site-footer">
         <span>

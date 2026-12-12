@@ -1,0 +1,480 @@
+{
+  "[2수학01-02]": {
+    "1": {
+      "optionCount": 2,
+      "asks": [
+        "same"
+      ],
+      "distractor": "other_category"
+    },
+    "2": {
+      "optionCount": 3,
+      "asks": [
+        "same",
+        "different"
+      ],
+      "distractor": "other_category"
+    },
+    "3": {
+      "optionCount": 3,
+      "asks": [
+        "same",
+        "different"
+      ],
+      "distractor": "same_category"
+    }
+  },
+  "[2수학01-03]": {
+    "1": {
+      "optionCount": 2,
+      "n": [
+        1,
+        9
+      ],
+      "minDiff": 4,
+      "maxDiff": null,
+      "asks": [
+        "more"
+      ],
+      "groupObjs": "same",
+      "groupLayouts": [
+        "scatter"
+      ],
+      "layoutsDiffer": false
+    },
+    "2": {
+      "optionCount": 2,
+      "n": [
+        1,
+        9
+      ],
+      "minDiff": 3,
+      "maxDiff": null,
+      "asks": [
+        "more",
+        "fewer"
+      ],
+      "groupObjs": "same",
+      "groupLayouts": [
+        "scatter"
+      ],
+      "layoutsDiffer": false
+    },
+    "3": {
+      "optionCount": 2,
+      "n": [
+        1,
+        9
+      ],
+      "minDiff": 3,
+      "maxDiff": null,
+      "asks": [
+        "more",
+        "fewer"
+      ],
+      "groupObjs": "different",
+      "groupLayouts": [
+        "scatter"
+      ],
+      "layoutsDiffer": false
+    }
+  },
+  "[2수학01-06]": {
+    "1": {
+      "optionCount": 2,
+      "asks": [
+        "none",
+        "some"
+      ],
+      "many": null
+    },
+    "2": {
+      "optionCount": 2,
+      "asks": [
+        "one",
+        "many"
+      ],
+      "many": [
+        3,
+        5
+      ]
+    },
+    "3": {
+      "optionCount": 3,
+      "asks": [
+        "none",
+        "one",
+        "many"
+      ],
+      "many": [
+        3,
+        5
+      ]
+    }
+  },
+  "[2수학01-07]": {
+    "1": {
+      "optionCount": 2,
+      "n": [
+        1,
+        3
+      ],
+      "sceneLayout": "row_wide",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ]
+    },
+    "2": {
+      "optionCount": 3,
+      "n": [
+        1,
+        5
+      ],
+      "sceneLayout": "frame5",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ]
+    },
+    "3": {
+      "optionCount": 3,
+      "n": [
+        1,
+        5
+      ],
+      "sceneLayout": "scatter",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ]
+    }
+  },
+  "[2수학01-08]": {
+    "1": {
+      "optionCount": 2,
+      "n": [
+        1,
+        3
+      ],
+      "refLayout": "row_wide",
+      "optionLayouts": [
+        "row_narrow"
+      ],
+      "optionObj": "same",
+      "optionRange": [
+        1,
+        5
+      ]
+    },
+    "2": {
+      "optionCount": 3,
+      "n": [
+        2,
+        5
+      ],
+      "refLayout": "row_wide",
+      "optionLayouts": [
+        "row_narrow",
+        "scatter"
+      ],
+      "optionObj": "same",
+      "optionRange": [
+        1,
+        5
+      ]
+    },
+    "3": {
+      "optionCount": 3,
+      "n": [
+        3,
+        5
+      ],
+      "refLayout": "row_wide",
+      "optionLayouts": [
+        "row_narrow",
+        "scatter"
+      ],
+      "optionObj": "different",
+      "optionRange": [
+        1,
+        5
+      ]
+    }
+  },
+  "[2수학01-09]": {
+    "1": {
+      "optionCount": 2,
+      "total": [
+        2,
+        3
+      ],
+      "sceneLayout": "split",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ]
+    },
+    "2": {
+      "optionCount": 3,
+      "total": [
+        2,
+        5
+      ],
+      "sceneLayout": "split",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ]
+    },
+    "3": {
+      "optionCount": 3,
+      "total": [
+        4,
+        5
+      ],
+      "sceneLayout": "split",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ]
+    }
+  },
+  "[2수학01-10]": {
+    "1": {
+      "optionCount": 2,
+      "sum": [
+        2,
+        3
+      ],
+      "sceneLayout": "pair",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ],
+      "equation": false
+    },
+    "2": {
+      "optionCount": 3,
+      "sum": [
+        2,
+        5
+      ],
+      "sceneLayout": "pair",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ],
+      "equation": false
+    },
+    "3": {
+      "optionCount": 3,
+      "sum": [
+        4,
+        5
+      ],
+      "sceneLayout": "pair",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        5
+      ],
+      "equation": false
+    }
+  },
+  "[4수학01-01]": {
+    "1": {
+      "optionCount": 3,
+      "n": [
+        3,
+        7
+      ],
+      "sceneLayout": "frame10",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        10
+      ]
+    },
+    "2": {
+      "optionCount": 3,
+      "n": [
+        5,
+        10
+      ],
+      "sceneLayout": "frame10",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        10
+      ]
+    },
+    "3": {
+      "optionCount": 3,
+      "n": [
+        5,
+        9
+      ],
+      "sceneLayout": "scatter",
+      "optionKind": "numeral",
+      "optionRange": [
+        1,
+        9
+      ]
+    }
+  },
+  "[4수학01-02]": {
+    "1": {
+      "optionCount": 2,
+      "n": [
+        3,
+        10
+      ],
+      "minDiff": 3,
+      "maxDiff": null,
+      "asks": [
+        "more",
+        "fewer"
+      ],
+      "groupObjs": "same",
+      "groupLayouts": [
+        "frame10"
+      ],
+      "layoutsDiffer": false
+    },
+    "2": {
+      "optionCount": 2,
+      "n": [
+        3,
+        10
+      ],
+      "minDiff": 2,
+      "maxDiff": null,
+      "asks": [
+        "more",
+        "fewer"
+      ],
+      "groupObjs": "same",
+      "groupLayouts": [
+        "frame10",
+        "scatter"
+      ],
+      "layoutsDiffer": true
+    },
+    "3": {
+      "optionCount": 2,
+      "n": [
+        3,
+        10
+      ],
+      "minDiff": 1,
+      "maxDiff": 1,
+      "asks": [
+        "more",
+        "fewer"
+      ],
+      "groupObjs": "different",
+      "groupLayouts": [
+        "frame10",
+        "scatter"
+      ],
+      "layoutsDiffer": true
+    }
+  },
+  "[4수학01-08]": {
+    "1": {
+      "optionCount": 3,
+      "sum": [
+        2,
+        5
+      ],
+      "sceneLayout": "pair",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        9
+      ],
+      "equation": false
+    },
+    "2": {
+      "optionCount": 3,
+      "sum": [
+        5,
+        9
+      ],
+      "sceneLayout": "pair",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        9
+      ],
+      "equation": false
+    },
+    "3": {
+      "optionCount": 3,
+      "sum": [
+        5,
+        9
+      ],
+      "sceneLayout": "pair",
+      "optionKind": "numeral",
+      "optionRange": [
+        1,
+        9
+      ],
+      "equation": true
+    }
+  },
+  "[6수학01-04]": {
+    "1": {
+      "optionCount": 3,
+      "a": [
+        5,
+        9
+      ],
+      "sceneLayout": "frame10",
+      "optionKind": "dots",
+      "optionRange": [
+        1,
+        9
+      ],
+      "equation": false
+    },
+    "2": {
+      "optionCount": 3,
+      "a": [
+        1,
+        9
+      ],
+      "sceneLayout": "frame10",
+      "optionKind": "numeral",
+      "optionRange": [
+        1,
+        9
+      ],
+      "equation": true
+    },
+    "3": {
+      "optionCount": 3,
+      "a": [
+        1,
+        9
+      ],
+      "sceneLayout": "scatter",
+      "optionKind": "numeral",
+      "optionRange": [
+        1,
+        9
+      ],
+      "equation": true
+    }
+  }
+}

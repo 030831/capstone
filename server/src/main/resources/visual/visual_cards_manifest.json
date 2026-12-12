@@ -1,0 +1,3996 @@
+{
+  "version": "visual-v1-2026-12-10",
+  "anchor": {
+    "file": "/art/cards/anchor.webp",
+    "sha256Png": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b"
+  },
+  "counts": {
+    "total": 145,
+    "gatePassed": 145,
+    "fallbackSvg": 0
+  },
+  "cards": {
+    "card_big_ricecake": {
+      "cardId": "card_big_ricecake",
+      "kind": "card",
+      "facts": [
+        "SAFE-CHOKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_big_ricecake.webp",
+      "sha256": "adf638de3120bac34b80c84ee3156ff70dafeaa2759701a8d40cef75a0f68680",
+      "seed": 3333224715,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.591,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_candy_handful": {
+      "cardId": "card_candy_handful",
+      "kind": "card",
+      "facts": [
+        "SAFE-CHOKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_candy_handful.webp",
+      "sha256": "a0fc4ae888bdb74a6a28a395d7bab4d0d62c13766e12b70c754fef315ebb3220",
+      "seed": 1932041027,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.529,
+        "blood": 0.255,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_checkout_counter": {
+      "cardId": "card_checkout_counter",
+      "kind": "card",
+      "facts": [
+        "LIFE-STORE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_checkout_counter.webp",
+      "sha256": "ed9cbbf059f18078943a89aab3520f7c51e4a335af92d01898dddee225ed5432",
+      "seed": 2854094860,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.633,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_chopsticks": {
+      "cardId": "card_chopsticks",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEC-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_chopsticks.webp",
+      "sha256": "e57f51cff0687d231d90fe2ab1309d7379ebe37f7a237d2864cb274e49e08fbb",
+      "seed": 1231614426,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.76,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_closet": {
+      "cardId": "card_closet",
+      "kind": "card",
+      "facts": [
+        "SAFE-FIRE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_closet.webp",
+      "sha256": "7868d38bc2af72ef8615ec892289e507cb0959461b1876ce68306abb8cc03d1e",
+      "seed": 779600141,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.774,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_crayons": {
+      "cardId": "card_crayons",
+      "kind": "card",
+      "facts": [
+        "LIFE-WASH-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_crayons.webp",
+      "sha256": "255b562487c2ad6063bc3f1f2b84acb10154be1b2bb8cf919c0a50ed2ed43904",
+      "seed": 2652366334,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.509,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_damaged_cord": {
+      "cardId": "card_damaged_cord",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEC-02"
+      ],
+      "attempts": 2,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 23.4,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_damaged_cord.webp",
+      "sha256": "2258c3be60c1b90e39dd1ab1c96c7d38961a76243dcc843ff08c61bf2d7eb568",
+      "seed": 1302374595,
+      "passedAttempt": 1,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.567,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_dirt": {
+      "cardId": "card_dirt",
+      "kind": "card",
+      "facts": [
+        "SAFE-BLEED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.5,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_dirt.webp",
+      "sha256": "da94eae9f8800a93125a7954e6e87bd6145da8a2b1c31f73aa964daa41dd549b",
+      "seed": 3615139370,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.537,
+        "blood": 0.386,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_dry_towel": {
+      "cardId": "card_dry_towel",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEC-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_dry_towel.webp",
+      "sha256": "4ac876d228e8ff59fe9978fc01b7581e96c4ebcea5f4a0491f17cd1de143222f",
+      "seed": 4199759058,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.772,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_elevator_call_button": {
+      "cardId": "card_elevator_call_button",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEV-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_elevator_call_button.webp",
+      "sha256": "93b5b85d3d6f5262db5c3ea343e9529def6c7b2ef4f11a98511435456fba53bf",
+      "seed": 1712057219,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "000",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.458,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_elevator_ceiling_hatch": {
+      "cardId": "card_elevator_ceiling_hatch",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEV-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_elevator_ceiling_hatch.webp",
+      "sha256": "68bbd63fc8ae6b67e8c10961fc3c0de4aefcb8cfbfb2135b619366c17e0b9bd4",
+      "seed": 767285349,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.578,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_elevator_door": {
+      "cardId": "card_elevator_door",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEV-01",
+        "SAFE-FIRE-01",
+        "SAFE-QUAKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_elevator_door.webp",
+      "sha256": "e22e416f35d2785a98462849d4c1c385d234d6356f005e86012cd0e162d1cb1b",
+      "seed": 2271253789,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.748,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_emergency_stairs": {
+      "cardId": "card_emergency_stairs",
+      "kind": "card",
+      "facts": [
+        "SAFE-FIRE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_emergency_stairs.webp",
+      "sha256": "9effcb9d18e0b5c3befb1dacd4394d0c2b1163bef4a97f496dc89e513bb6c9f8",
+      "seed": 1921095696,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.739,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_flour": {
+      "cardId": "card_flour",
+      "kind": "card",
+      "facts": [
+        "SAFE-BLEED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.9,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_flour.webp",
+      "sha256": "051c3d853271b388edb1d3f88a18128befad71e9afa984b17b31c3008de3869f",
+      "seed": 2518242475,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.635,
+        "blood": 0.2,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_foil": {
+      "cardId": "card_foil",
+      "kind": "card",
+      "facts": [
+        "SAFE-KITCHEN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_foil.webp",
+      "sha256": "a20887aa0c6db43110a9d64707b4fab590b92590aae28020ada4ca4987be283d",
+      "seed": 3365596732,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.44,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_fridge": {
+      "cardId": "card_fridge",
+      "kind": "card",
+      "facts": [
+        "LIFE-FOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.8,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_fridge.webp",
+      "sha256": "ed59b7a8cb8338ee3112f054d639f00a3a30030fb68e4e93af2f878df1d2ebe8",
+      "seed": 510309914,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.838,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_gauze": {
+      "cardId": "card_gauze",
+      "kind": "card",
+      "facts": [
+        "SAFE-BLEED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_gauze.webp",
+      "sha256": "c9870cf34683c3dacb3668f4e84dd7b4276aaa4723b675135c6d03d49cbd9a63",
+      "seed": 954569462,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.344,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_glass_window": {
+      "cardId": "card_glass_window",
+      "kind": "card",
+      "facts": [
+        "SAFE-QUAKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_glass_window.webp",
+      "sha256": "e835ad1b4c5e6d00320d67a819b4511aa65991fab066413bc4a6b3105836f924",
+      "seed": 2897803344,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.596,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_gloves": {
+      "cardId": "card_gloves",
+      "kind": "card",
+      "facts": [
+        "SAFE-COLD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_gloves.webp",
+      "sha256": "df47f54628b235c45c203590689e8514363a111842e5bb511a10d220212876be",
+      "seed": 2019269507,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "1",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.541,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_heater_fire": {
+      "cardId": "card_heater_fire",
+      "kind": "card",
+      "facts": [
+        "SAFE-COLD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_heater_fire.webp",
+      "sha256": "ddf3fed4fef2dfb5f6c1c6e78d78317f758a2e135822a030e77790aebc372439",
+      "seed": 3774504725,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.732,
+        "blood": 0.299,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_heavy_bag": {
+      "cardId": "card_heavy_bag",
+      "kind": "card",
+      "facts": [
+        "SAFE-WATER-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_heavy_bag.webp",
+      "sha256": "4b45467f99033c663ab0eaf9f5e2684cf9538f558cb21f31db515b170d3c0c44",
+      "seed": 2346496095,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.561,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_high_ground": {
+      "cardId": "card_high_ground",
+      "kind": "card",
+      "facts": [
+        "SAFE-FLOOD-01"
+      ],
+      "attempts": 2,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 23.2,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_high_ground.webp",
+      "sha256": "c1efb863abc597fc2aa2fbf403530f45a68830d94907c63883ce9582ec108f40",
+      "seed": 3250902852,
+      "passedAttempt": 1,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.601,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_high_heels": {
+      "cardId": "card_high_heels",
+      "kind": "card",
+      "facts": [
+        "SAFE-COLD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.9,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_high_heels.webp",
+      "sha256": "5a200cef070bf453feb70cb2032464065f75f565d7905ac63a7341af0d022321",
+      "seed": 2279996088,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "1",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.7,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_ice_cubes": {
+      "cardId": "card_ice_cubes",
+      "kind": "card",
+      "facts": [
+        "SAFE-BURN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.8,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_ice_cubes.webp",
+      "sha256": "bef193e3ecbbf3ebdbb6d2254f7df9d4beb5136d3b5e61277fef4936b7175de5",
+      "seed": 237561237,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.488,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_inner_room": {
+      "cardId": "card_inner_room",
+      "kind": "card",
+      "facts": [
+        "SAFE-FLOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_inner_room.webp",
+      "sha256": "a8e791f645f32ce25456c8bd536935529d4e27abd86773c9c4b58e45a9d6077f",
+      "seed": 66769606,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "1",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.87,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_life_vest": {
+      "cardId": "card_life_vest",
+      "kind": "card",
+      "facts": [
+        "SAFE-WATER-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_life_vest.webp",
+      "sha256": "1c2e67092ff8370397069c16dbbf6dcb39f2293aff6bc5df9e5f70234a85a55b",
+      "seed": 4018700463,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.6,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_light_switch": {
+      "cardId": "card_light_switch",
+      "kind": "card",
+      "facts": [
+        "SAFE-GAS-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_light_switch.webp",
+      "sha256": "d1316d3b38f7c8c1ef38fb131b4b04b96538bd45ca56be6d8302d2cf6d770714",
+      "seed": 2671507130,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "D",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.679,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_lighter": {
+      "cardId": "card_lighter",
+      "kind": "card",
+      "facts": [
+        "SAFE-GAS-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_lighter.webp",
+      "sha256": "719c9c7fb5b57710bb8773d3e87a41eedbda3e54f2a2098ee8c2ecf4d47d3ca4",
+      "seed": 3510922920,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.44,
+        "blood": 0.387,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_lukewarm_basin": {
+      "cardId": "card_lukewarm_basin",
+      "kind": "card",
+      "facts": [
+        "SAFE-COLD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_lukewarm_basin.webp",
+      "sha256": "9f62b6b1550889b25e74ecfb9b8ca11ac5a532e14401501f55430dfa25f3ea14",
+      "seed": 3289535896,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "2",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.688,
+        "blood": 0.222,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_metal_spoon": {
+      "cardId": "card_metal_spoon",
+      "kind": "card",
+      "facts": [
+        "SAFE-KITCHEN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.8,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_metal_spoon.webp",
+      "sha256": "1df6a03b8163ebdedd0382a6fe146c451a834842dc58a4ff44339e6a1c6dd444",
+      "seed": 712797286,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.851,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_microwave_bowl": {
+      "cardId": "card_microwave_bowl",
+      "kind": "card",
+      "facts": [
+        "SAFE-KITCHEN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_microwave_bowl.webp",
+      "sha256": "1f3f99284237ad90e83a70b32a4e5ac40eb7dcff449a74cbb555897d3bf52482",
+      "seed": 280965714,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.626,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_milk_carton": {
+      "cardId": "card_milk_carton",
+      "kind": "card",
+      "facts": [
+        "SAFE-MED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_milk_carton.webp",
+      "sha256": "9111122dce8b333e1d556a82a375b58d5c6ea1351cc1ff6aee03c8794372bb06",
+      "seed": 3780679020,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.693,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_multitap_ok": {
+      "cardId": "card_multitap_ok",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_multitap_ok.webp",
+      "sha256": "77c2708f771506570a58ab6add24c46d76ed4dd941b4116477900d4491be0bac",
+      "seed": 1205930991,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.698,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_multitap_overload": {
+      "cardId": "card_multitap_overload",
+      "kind": "card",
+      "facts": [
+        "SAFE-ELEC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_multitap_overload.webp",
+      "sha256": "a7fa0a6b51a64ae5898f2feb592be606fac60f727f96a0128db7af64ca34562e",
+      "seed": 4151103692,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.43,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_open_park": {
+      "cardId": "card_open_park",
+      "kind": "card",
+      "facts": [
+        "SAFE-QUAKE-02"
+      ],
+      "attempts": 3,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 35.9,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_open_park.webp",
+      "sha256": "a574fc59d060df6ca2e5d3ba9a822f09a1a21d76fd4b8f948f80043253e4b15e",
+      "seed": 1850717655,
+      "passedAttempt": 2,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.558,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_open_window": {
+      "cardId": "card_open_window",
+      "kind": "card",
+      "facts": [
+        "SAFE-FLOOD-02",
+        "SAFE-GAS-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_open_window.webp",
+      "sha256": "a9c9929893777441f97c6bad8f5913ac89b7c40c5baa3c97f1135d5f4e7e0dad",
+      "seed": 3984601679,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.269,
+        "target": 0.481,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_parked_car": {
+      "cardId": "card_parked_car",
+      "kind": "card",
+      "facts": [
+        "SAFE-HEAT-01",
+        "SAFE-TRAFFIC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_parked_car.webp",
+      "sha256": "d559491ee9ecdf7547ec4acdf9f41b94b42e1fb08ec64d6edc433db1bf9cf1e0",
+      "seed": 2989562728,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.869,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_phone_119": {
+      "cardId": "card_phone_119",
+      "kind": "card",
+      "facts": [
+        "SAFE-CHOKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_phone_119.webp",
+      "sha256": "788a297db21319c71f3af33566b6a53e75a56b1b797871825f45716a0fb728fd",
+      "seed": 3765120669,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.433,
+        "blood": 0.279,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_playground": {
+      "cardId": "card_playground",
+      "kind": "card",
+      "facts": [
+        "LIFE-STORE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_playground.webp",
+      "sha256": "43b3da534c312bb95596646be4bc1febd427939dffcc5a41ca9e3008bcda0c43",
+      "seed": 4098524448,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.694,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_rice_bowl": {
+      "cardId": "card_rice_bowl",
+      "kind": "card",
+      "facts": [
+        "SAFE-CHOKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_rice_bowl.webp",
+      "sha256": "3ce1004c9b4de26483ae38de9a5f8ada7d59f56609ec6690aadce22a2bc1baf2",
+      "seed": 3863777497,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "20",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.517,
+        "blood": 0.444,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_roadway": {
+      "cardId": "card_roadway",
+      "kind": "card",
+      "facts": [
+        "SAFE-TRAFFIC-02"
+      ],
+      "attempts": 3,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 35.9,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_roadway.webp",
+      "sha256": "8f4f32cc00a202cc4cba14dc698cb9a9a017ba83f22c159dc9f1dabdbf48b6a7",
+      "seed": 522107181,
+      "passedAttempt": 2,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.531,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_rock": {
+      "cardId": "card_rock",
+      "kind": "card",
+      "facts": [
+        "SAFE-WATER-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_rock.webp",
+      "sha256": "98a2b14b2925b605f79faa0937cba2a492bba3b3ef2a2683aea9a70e6da62b60",
+      "seed": 3549976358,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.63,
+        "blood": 0.255,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_roller_skates": {
+      "cardId": "card_roller_skates",
+      "kind": "card",
+      "facts": [
+        "SAFE-COLD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.5,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_roller_skates.webp",
+      "sha256": "b961f30a3276bccce41cc16fa7b651f3d6868a334b794cd2608613497d3c81b2",
+      "seed": 3285222848,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.601,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_running_tap": {
+      "cardId": "card_running_tap",
+      "kind": "card",
+      "facts": [
+        "SAFE-BURN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_running_tap.webp",
+      "sha256": "4b783f1960a86a103570a88e28747cb3e89f3723f79541b6caaa361517d3bd77",
+      "seed": 1909135797,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.517,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_seawall": {
+      "cardId": "card_seawall",
+      "kind": "card",
+      "facts": [
+        "SAFE-FLOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.8,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_seawall.webp",
+      "sha256": "ddd4024feeb89a4b881b56bbaa3eed6174a597bf8bed695a8b8356d0b11c9196",
+      "seed": 3336040080,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0O000",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.31,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_sidewalk": {
+      "cardId": "card_sidewalk",
+      "kind": "card",
+      "facts": [
+        "SAFE-TRAFFIC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_sidewalk.webp",
+      "sha256": "968f18189cb483a3bb82198ee19ca1a844116b320aa4cc714db7afaef5109abb",
+      "seed": 2527703887,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "00",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.469,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_small_pieces": {
+      "cardId": "card_small_pieces",
+      "kind": "card",
+      "facts": [
+        "SAFE-CHOKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 12.8,
+      "anchorSha256": null,
+      "revisionReason": "게이트 4회 불합격",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "fallback_svg",
+        "attempts": 4,
+        "gpuSeconds": 53.7,
+        "sha256": null
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/card_small_pieces.webp",
+      "sha256": "97ba18287e15ef9e792885023ae7df7a323203b09c829303f9a7aab03467a28c",
+      "seed": 581096837,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.488,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_snowball": {
+      "cardId": "card_snowball",
+      "kind": "card",
+      "facts": [
+        "SAFE-COLD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_snowball.webp",
+      "sha256": "675361fca3ce8fdf7d66139337c056fe0c12978e2552ebb5ada1577628aa3c90",
+      "seed": 676856817,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.437,
+        "blood": 0.396,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_soap": {
+      "cardId": "card_soap",
+      "kind": "card",
+      "facts": [
+        "LIFE-WASH-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.8,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_soap.webp",
+      "sha256": "cdaa586bc86ff88f724aa396aaca13efd1536aa7aee02416da3a5f501e5bdbc5",
+      "seed": 2236268877,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.485,
+        "blood": 0.24,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_soda_can": {
+      "cardId": "card_soda_can",
+      "kind": "card",
+      "facts": [
+        "SAFE-MED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 14.3,
+      "anchorSha256": null,
+      "revisionReason": "게이트 4회 불합격",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "fallback_svg",
+        "attempts": 4,
+        "gpuSeconds": 51.1,
+        "sha256": null
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/card_soda_can.webp",
+      "sha256": "04bbe8fea7e28c08f4fb7a460d17dd714eb126a7651d317cfd1f75f8ed760674",
+      "seed": 2614470580,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "8",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.794,
+        "blood": 0.266,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_store_door": {
+      "cardId": "card_store_door",
+      "kind": "card",
+      "facts": [
+        "LIFE-STORE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.8,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_store_door.webp",
+      "sha256": "73e96c6f8f8a4d2f0716f19afb2ef69e936ba73e8107a3cef7a0438f58da305a",
+      "seed": 713459001,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.386,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_sturdy_table": {
+      "cardId": "card_sturdy_table",
+      "kind": "card",
+      "facts": [
+        "SAFE-QUAKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_sturdy_table.webp",
+      "sha256": "2cb7d5e9f43d519b69370b51932f07712c18d994535040895e15abeeb9640aa8",
+      "seed": 3941007897,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "T",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.573,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_sunny_playground": {
+      "cardId": "card_sunny_playground",
+      "kind": "card",
+      "facts": [
+        "SAFE-HEAT-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.8,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_sunny_playground.webp",
+      "sha256": "f6e31c4747681ac0e1ddae2253f5fed9fdce4fb7e5a188a0a1f21c95d7608587",
+      "seed": 1374409630,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.696,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_sunny_windowsill": {
+      "cardId": "card_sunny_windowsill",
+      "kind": "card",
+      "facts": [
+        "LIFE-FOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.9,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_sunny_windowsill.webp",
+      "sha256": "5d8d009578f0f961f3fa4569e39c9042fabad50f417f9363db440bb4a67110ed",
+      "seed": 1069194557,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.574,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_swim_ring": {
+      "cardId": "card_swim_ring",
+      "kind": "card",
+      "facts": [
+        "SAFE-WATER-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.5,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_swim_ring.webp",
+      "sha256": "0ffc2603d501e8561edf9d90b0e2578e0bc1f7c9c0ccae85d8e17a3a811f7584",
+      "seed": 3215145924,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.617,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_swollen_stream": {
+      "cardId": "card_swollen_stream",
+      "kind": "card",
+      "facts": [
+        "SAFE-FLOOD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_swollen_stream.webp",
+      "sha256": "173f6a794453259d5f2df0b52c846cb1ed2101fa1be404da256be96655a1b673",
+      "seed": 1751806107,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.399,
+        "blood": 0.323,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_toothpaste": {
+      "cardId": "card_toothpaste",
+      "kind": "card",
+      "facts": [
+        "LIFE-WASH-01",
+        "SAFE-BURN-01"
+      ],
+      "attempts": 4,
+      "promptVersion": "v1",
+      "gpuSeconds": 49.3,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_toothpaste.webp",
+      "sha256": "2fd24bf627b87c9e7a0ceadc12534b7505d687b1d2d1d7b75e939de466381626",
+      "seed": 1283027074,
+      "passedAttempt": 3,
+      "gateScores": {
+        "ocrChars": "1",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.464,
+        "blood": 0.394,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_tree_shade": {
+      "cardId": "card_tree_shade",
+      "kind": "card",
+      "facts": [
+        "SAFE-HEAT-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.9,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_tree_shade.webp",
+      "sha256": "d649e93bfee643cdabddb5340612455cb48037e82c7c7d60de9b6a2ed7b93283",
+      "seed": 1478921662,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "00",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.781,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_umbrella": {
+      "cardId": "card_umbrella",
+      "kind": "card",
+      "facts": [
+        "SAFE-WATER-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_umbrella.webp",
+      "sha256": "b0475bb230d944dfd96bb1351988d16fbc9fde0e83e447f651563fca9fb190f7",
+      "seed": 3729969271,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "U",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.786,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_underpass": {
+      "cardId": "card_underpass",
+      "kind": "card",
+      "facts": [
+        "SAFE-FLOOD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_underpass.webp",
+      "sha256": "0d65fce91994a38421bf85cfe26e189002d8556c5a9abcdec8c507aede0fec8c",
+      "seed": 3225225955,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.304,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_utility_pole": {
+      "cardId": "card_utility_pole",
+      "kind": "card",
+      "facts": [
+        "SAFE-QUAKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 12.5,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_utility_pole.webp",
+      "sha256": "cb8f47c80ed358b0932fdd5bb6b9fb8b09be8826a88b0f0f5015067e8124d9cb",
+      "seed": 1989726452,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.519,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_wall_fence": {
+      "cardId": "card_wall_fence",
+      "kind": "card",
+      "facts": [
+        "SAFE-QUAKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 11.6,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_wall_fence.webp",
+      "sha256": "67101e84520c0809bf282a413bcec5cdb163f44ade0c2571b36395edd3784ad2",
+      "seed": 1905050367,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.411,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_warm_floor": {
+      "cardId": "card_warm_floor",
+      "kind": "card",
+      "facts": [
+        "LIFE-FOOD-02"
+      ],
+      "attempts": 4,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 47.5,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_warm_floor.webp",
+      "sha256": "609d37f705508c6f79c6357af5cdabd1b7221f9a5d6acbf0b42be515c5d39283",
+      "seed": 2395750665,
+      "passedAttempt": 3,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0,
+        "target": 0.392,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_water_cup": {
+      "cardId": "card_water_cup",
+      "kind": "card",
+      "facts": [
+        "SAFE-CHOKE-01",
+        "SAFE-ELEC-01",
+        "SAFE-MED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.5,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_water_cup.webp",
+      "sha256": "75a5adb1f16627695da88d7ed9db46660339d7bea50da15f809f33fe3128a4b4",
+      "seed": 2239695843,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "D",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0,
+        "target": 0.781,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "card_winter_coat": {
+      "cardId": "card_winter_coat",
+      "kind": "card",
+      "facts": [
+        "SAFE-WATER-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 12.7,
+      "anchorSha256": null,
+      "status": "gate_passed",
+      "image": "/art/cards/card_winter_coat.webp",
+      "sha256": "1c7a7faa9fb3f3ff983e8cbdc0c330974c90ea288ea2ec1a11715cfb0a69e696",
+      "seed": 313525938,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "2",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.306,
+        "target": 0.731,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": null
+      }
+    },
+    "model_LIFE-FOOD-01": {
+      "cardId": "model_LIFE-FOOD-01",
+      "kind": "model",
+      "facts": [
+        "LIFE-FOOD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_LIFE-FOOD-01.webp",
+      "sha256": "1a0b525e577be52ee8e2a45b1e55f0d2e2f0dfb76fe75ae81df0c00b28283e0c",
+      "seed": 3170028182,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.617,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.7073
+      }
+    },
+    "model_LIFE-FOOD-02": {
+      "cardId": "model_LIFE-FOOD-02",
+      "kind": "model",
+      "facts": [
+        "LIFE-FOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 19.4,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_LIFE-FOOD-02.webp",
+      "sha256": "a64931474d947fd86900df5a5d239fd45e817fd3d8fe845e4344aed49f28129b",
+      "seed": 1495953607,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.727,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8353
+      }
+    },
+    "model_LIFE-STORE-01": {
+      "cardId": "model_LIFE-STORE-01",
+      "kind": "model",
+      "facts": [
+        "LIFE-STORE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_LIFE-STORE-01.webp",
+      "sha256": "eb349dc11d0bfce0abbc92451d42837e73a0762198b93748572ad523f2b66a43",
+      "seed": 3211768769,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.624,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.83
+      }
+    },
+    "model_LIFE-STORE-02": {
+      "cardId": "model_LIFE-STORE-02",
+      "kind": "model",
+      "facts": [
+        "LIFE-STORE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_LIFE-STORE-02.webp",
+      "sha256": "4616fdd5b0592f938ade7c400de774ab95b6e719840b59f7cda461f2359f3a9a",
+      "seed": 2073565532,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.604,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8464
+      }
+    },
+    "model_LIFE-WASH-01": {
+      "cardId": "model_LIFE-WASH-01",
+      "kind": "model",
+      "facts": [
+        "LIFE-WASH-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 22.5,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_LIFE-WASH-01.webp",
+      "sha256": "1b5bbd5b3866bfd221aef411603d007afd3c1065485eda80204798e75da37fe2",
+      "seed": 2068196485,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.671,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.749
+      }
+    },
+    "model_LIFE-WASH-02": {
+      "cardId": "model_LIFE-WASH-02",
+      "kind": "model",
+      "facts": [
+        "LIFE-WASH-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_LIFE-WASH-02.webp",
+      "sha256": "af9c4b0bf492b0c4427061b687a99e05fac380c72b276d1c92560ab6f58ad0ea",
+      "seed": 2724403555,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.663,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9261
+      }
+    },
+    "model_SAFE-BLEED-01": {
+      "cardId": "model_SAFE-BLEED-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-BLEED-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-BLEED-01.webp",
+      "sha256": "7a5c68d2f435421ab37e9850ea9f675ceadcdbbeac65bc011161e9cdaea3c2ac",
+      "seed": 2726153783,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.698,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8997
+      }
+    },
+    "model_SAFE-BLEED-02": {
+      "cardId": "model_SAFE-BLEED-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-BLEED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-BLEED-02.webp",
+      "sha256": "44c7fb3c5859382217bce7124be26eb0e5abe0bc536cb59b462caf522900f82f",
+      "seed": 109385077,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.601,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8034
+      }
+    },
+    "model_SAFE-BURN-01": {
+      "cardId": "model_SAFE-BURN-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-BURN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-BURN-01.webp",
+      "sha256": "dab2892424509bdc30b1dab235b4178f16ea2e7a8e091a1e8b32c3423a12a7c3",
+      "seed": 2212168957,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.462,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8404
+      }
+    },
+    "model_SAFE-BURN-02": {
+      "cardId": "model_SAFE-BURN-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-BURN-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 물이 소매에 닿는 모습이 보이지 않음",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 16.8,
+        "sha256": "606cd505318f9a349f5b0104d8ba1d56aa4b0a90a6281d29991fb224dd47304d"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-BURN-02.webp",
+      "sha256": "840ab1d21a4197ba015b40bd5ac8ee71598cde14fe3625f4f148ff128b3e3ce3",
+      "seed": 3859700984,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.543,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8043
+      }
+    },
+    "model_SAFE-CHEM-01": {
+      "cardId": "model_SAFE-CHEM-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-CHEM-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-CHEM-01.webp",
+      "sha256": "25b83e1128fa2ac9dff00137857da1e8ce15a7d44644e0244c5712e9d55a200d",
+      "seed": 1367275695,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.635,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9064
+      }
+    },
+    "model_SAFE-CHEM-02": {
+      "cardId": "model_SAFE-CHEM-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-CHEM-02"
+      ],
+      "attempts": 2,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 37,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-CHEM-02.webp",
+      "sha256": "e66c463a7ed17f42b8ba1ec0bba7b4b3fc9e1cad8550212346ed9988636b856e",
+      "seed": 1499310224,
+      "passedAttempt": 1,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.544,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8503
+      }
+    },
+    "model_SAFE-CHOKE-01": {
+      "cardId": "model_SAFE-CHOKE-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-CHOKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-CHOKE-01.webp",
+      "sha256": "2f744e3d5893ebf7ff6de4403bb295b4f161a8d5dd31c3d0496e243e061c1fd1",
+      "seed": 2606918634,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.614,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9531
+      }
+    },
+    "model_SAFE-CHOKE-02": {
+      "cardId": "model_SAFE-CHOKE-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-CHOKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-CHOKE-02.webp",
+      "sha256": "254a6cae09172501fa5659bcadc010015cff1862aac7fbea643a8d3bec85f80a",
+      "seed": 1284230822,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.752,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8026
+      }
+    },
+    "model_SAFE-COLD-01": {
+      "cardId": "model_SAFE-COLD-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-COLD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 17.5,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-COLD-01.webp",
+      "sha256": "cfaf14749f27226acb00d7ddc841fe2404b2a1a2c7c90f06fefa15e2b5629aea",
+      "seed": 934468339,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.621,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9004
+      }
+    },
+    "model_SAFE-COLD-02": {
+      "cardId": "model_SAFE-COLD-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-COLD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 어른이 주인공과 같은 머스타드 옷을 입어 쌍둥이처럼 보임",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 16.9,
+        "sha256": "473394c782de5583e653877a816491a3d0a4677e7aa919e45bd1efcc6a5bbc87"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-COLD-02.webp",
+      "sha256": "4bb3951e68b9335e3bea034841e2f522d04b34bc962c227da927d06e27983360",
+      "seed": 1314107898,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.422,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.7362
+      }
+    },
+    "model_SAFE-ELEC-01": {
+      "cardId": "model_SAFE-ELEC-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-ELEC-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-ELEC-01.webp",
+      "sha256": "4fac24461c00195cf3d2b9031d0cc28d2f80ba29290233a95665cb394b04d294",
+      "seed": 2275543418,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.588,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8944
+      }
+    },
+    "model_SAFE-ELEC-02": {
+      "cardId": "model_SAFE-ELEC-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-ELEC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-ELEC-02.webp",
+      "sha256": "f66594e1e195c0b47f72f1ae4be26f292679a89e9175d14b4efcba3f56eb21df",
+      "seed": 1281640022,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.596,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8305
+      }
+    },
+    "model_SAFE-ELEV-01": {
+      "cardId": "model_SAFE-ELEV-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-ELEV-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 17.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-ELEV-01.webp",
+      "sha256": "368fde8634d1b30cc115841504b7f523855b28a0def2efc281ef3fe0d8ddc36b",
+      "seed": 1324997502,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.506,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9017
+      }
+    },
+    "model_SAFE-ELEV-02": {
+      "cardId": "model_SAFE-ELEV-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-ELEV-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-ELEV-02.webp",
+      "sha256": "a217e8d3576687a2defccb08d7b19c17e1ea805cd9e2fad865e84be98d22304d",
+      "seed": 1150386473,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.572,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8383
+      }
+    },
+    "model_SAFE-FIRE-01": {
+      "cardId": "model_SAFE-FIRE-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-FIRE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 21.5,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-FIRE-01.webp",
+      "sha256": "d378cd07ad0cb13735ab9a74a303a9b6f24ba288f9520d83f871ca9cd18b940f",
+      "seed": 2225544404,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.639,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8916
+      }
+    },
+    "model_SAFE-FIRE-02": {
+      "cardId": "model_SAFE-FIRE-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-FIRE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-FIRE-02.webp",
+      "sha256": "52054893bcac35c9233acc9b81ca0c3a759b5e076373ad83ae9ce9d67c9485e9",
+      "seed": 3339789891,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.647,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8933
+      }
+    },
+    "model_SAFE-FLOOD-01": {
+      "cardId": "model_SAFE-FLOOD-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-FLOOD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 실내 복도를 걷는 그림(언덕 없음)",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 17.8,
+        "sha256": "3fc5d2b026e83e28d9d363154a41d84d7340be98818f55a78215063dc00a176d"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-FLOOD-01.webp",
+      "sha256": "7315fc2a655d275e658dc05c64dac9b72a3ec976b6e386af93ad873b0cfe9c74",
+      "seed": 1318302769,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.524,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.9179
+      }
+    },
+    "model_SAFE-FLOOD-02": {
+      "cardId": "model_SAFE-FLOOD-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-FLOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-FLOOD-02.webp",
+      "sha256": "d01603b3687673535d3ee2700a379007f6c192ac92c1b7115a6e5cd0716e64d4",
+      "seed": 1709458248,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.706,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.7851
+      }
+    },
+    "model_SAFE-GAS-01": {
+      "cardId": "model_SAFE-GAS-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-GAS-01"
+      ],
+      "attempts": 2,
+      "promptVersion": "v2",
+      "gpuSeconds": 40.5,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-GAS-01.webp",
+      "sha256": "567a2278807d586ff6b8b5c46f39f90c98f05d0fee757f1ec8a2152fe6f7e21e",
+      "seed": 3702180862,
+      "passedAttempt": 1,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.548,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.9144
+      }
+    },
+    "model_SAFE-GAS-02": {
+      "cardId": "model_SAFE-GAS-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-GAS-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 17.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-GAS-02.webp",
+      "sha256": "d599bda0cbc2cc460253701b2c16889819dcb3a0e20c5cbbde8d2bc5fd10d2c5",
+      "seed": 2706017398,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "000",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.571,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8327
+      }
+    },
+    "model_SAFE-HEAT-01": {
+      "cardId": "model_SAFE-HEAT-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-HEAT-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-HEAT-01.webp",
+      "sha256": "681d0ffaef1b1c9bea0fae640ae98d238d91214de3e214bd1190cfdeab5f3b67",
+      "seed": 1019487394,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.721,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8302
+      }
+    },
+    "model_SAFE-HEAT-02": {
+      "cardId": "model_SAFE-HEAT-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-HEAT-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 친구·선생님 없이 주인공만 실내에 서 있음",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 17.2,
+        "sha256": "0077c8ffe6496bc06bb0f8bfed699daa7e5e200a8abdbf6e51e600c96e40f5d7"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-HEAT-02.webp",
+      "sha256": "404edfa657c4c6cde35c620750c3c5e44675c9ea77201be05b46f1ec1a262f94",
+      "seed": 2011334856,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.383,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.7449
+      }
+    },
+    "model_SAFE-KITCHEN-01": {
+      "cardId": "model_SAFE-KITCHEN-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-KITCHEN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-KITCHEN-01.webp",
+      "sha256": "6d5436800366ec6ace29562f506c1ae35a9e6503cfc03b2a5709e354ccc5662d",
+      "seed": 2552827047,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.514,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8777
+      }
+    },
+    "model_SAFE-KITCHEN-02": {
+      "cardId": "model_SAFE-KITCHEN-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-KITCHEN-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-KITCHEN-02.webp",
+      "sha256": "3210605578b6f38b4861261181d6b8ea65fd9da3173b57d1fb9baad7c7f3b0dc",
+      "seed": 3168194462,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.609,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9014
+      }
+    },
+    "model_SAFE-MED-01": {
+      "cardId": "model_SAFE-MED-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-MED-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-MED-01.webp",
+      "sha256": "179c2e80119ec22156539986cb507a3be8cdc791d8619f9fb53a00b78e1ddc28",
+      "seed": 2719183084,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.652,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.9153
+      }
+    },
+    "model_SAFE-MED-02": {
+      "cardId": "model_SAFE-MED-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-MED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-MED-02.webp",
+      "sha256": "dc9704cce699f937ef0c78f19b631c3f18bccd4e583fb0368ecbe6b070771e8f",
+      "seed": 3497341723,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.637,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9428
+      }
+    },
+    "model_SAFE-QUAKE-01": {
+      "cardId": "model_SAFE-QUAKE-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-QUAKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-QUAKE-01.webp",
+      "sha256": "0eb464c17dac216ba374b59090515cf740484306ae86af13592323fd500a3a9c",
+      "seed": 2832219087,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.684,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.7649
+      }
+    },
+    "model_SAFE-QUAKE-02": {
+      "cardId": "model_SAFE-QUAKE-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-QUAKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 20.1,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 공원이 아니라 실내처럼 그려짐",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 16.9,
+        "sha256": "c7df76438d10e6d473cc45dfeb99b5bcaea545c5cef6f280d57753a286f9d0c3"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-QUAKE-02.webp",
+      "sha256": "0fd0cd4efebe91543747383ac85ebdfcd75677d577d4718f649d2ef82bed5396",
+      "seed": 1867249402,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.512,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8887
+      }
+    },
+    "model_SAFE-STRANGER-01": {
+      "cardId": "model_SAFE-STRANGER-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-STRANGER-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-STRANGER-01.webp",
+      "sha256": "d91edcfce8bfcb5e897dee865385661428f29df14c7e8689b42db1aa6aec5856",
+      "seed": 581141313,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.614,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9756
+      }
+    },
+    "model_SAFE-STRANGER-02": {
+      "cardId": "model_SAFE-STRANGER-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-STRANGER-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 17.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-STRANGER-02.webp",
+      "sha256": "1c8e66675fce96ced3c2ef4905f1ec70b6c8b2edf7dbc257a8b283a485478a54",
+      "seed": 1286142167,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.465,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8535
+      }
+    },
+    "model_SAFE-TRAFFIC-01": {
+      "cardId": "model_SAFE-TRAFFIC-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-TRAFFIC-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-TRAFFIC-01.webp",
+      "sha256": "3d212316db4b8ec37c5e9d26ea70188e670e9d820dac3f3d4e7f19b0a2caa4b6",
+      "seed": 2500632615,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.398,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8851
+      }
+    },
+    "model_SAFE-TRAFFIC-02": {
+      "cardId": "model_SAFE-TRAFFIC-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-TRAFFIC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 인도·차도가 보이지 않는 실내풍 배경",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 16.9,
+        "sha256": "28fa54f90e4ac57da7483d16c99c2edcf0ab083838422e329792b73e3c3a8412"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-TRAFFIC-02.webp",
+      "sha256": "7a62a88b2e0886a1e58fdb8b9166c36149f68946050a6089fc01b280b5c282d6",
+      "seed": 111063014,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.365,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9093
+      }
+    },
+    "model_SAFE-WATER-01": {
+      "cardId": "model_SAFE-WATER-01",
+      "kind": "model",
+      "facts": [
+        "SAFE-WATER-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-WATER-01.webp",
+      "sha256": "1e09e7adb0c158e10871c41a0ea2665363f20ef80c6aaa58cd223655fc2e1924",
+      "seed": 131870372,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.663,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8407
+      }
+    },
+    "model_SAFE-WATER-02": {
+      "cardId": "model_SAFE-WATER-02",
+      "kind": "model",
+      "facts": [
+        "SAFE-WATER-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 17.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 물속 사람 대신 부두 위 사람들에게 튜브를 던짐",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 17.8,
+        "sha256": "8b443dd24f7445659b78a9d22baeb0b180be3335dbfed28055aca76d9aa76ee2"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/model_SAFE-WATER-02.webp",
+      "sha256": "68e30cc4dbb4aceea9c435bb9111619984248e10ab95d5f98d86480d532951ba",
+      "seed": 391614302,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.639,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8746
+      }
+    },
+    "scene_LIFE-FOOD-01": {
+      "cardId": "scene_LIFE-FOOD-01",
+      "kind": "scene",
+      "facts": [
+        "LIFE-FOOD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 21.3,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_LIFE-FOOD-01.webp",
+      "sha256": "4ace27e36ef585ed9684e6bf150c79d0d09d37759a6627988c55f7a81f28747f",
+      "seed": 21021527,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.727,
+        "target": null,
+        "blood": 0.252,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8806
+      }
+    },
+    "scene_LIFE-FOOD-02": {
+      "cardId": "scene_LIFE-FOOD-02",
+      "kind": "scene",
+      "facts": [
+        "LIFE-FOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_LIFE-FOOD-02.webp",
+      "sha256": "ecdedbb31802f1ce008b0cae1f3c02e14464d95e871546bd63774d2fb811338f",
+      "seed": 3807347240,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.777,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.9567
+      }
+    },
+    "scene_LIFE-STORE-01": {
+      "cardId": "scene_LIFE-STORE-01",
+      "kind": "scene",
+      "facts": [
+        "LIFE-STORE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 21.7,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "게이트 4회 불합격",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "fallback_svg",
+        "attempts": 4,
+        "gpuSeconds": 85.3,
+        "sha256": null
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/scene_LIFE-STORE-01.webp",
+      "sha256": "a6b9142b9ab7be205dd43d9cd88cf1363e465acb3920146c93a3dd138a5827ea",
+      "seed": 3948122506,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.717,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8728
+      }
+    },
+    "scene_LIFE-STORE-02": {
+      "cardId": "scene_LIFE-STORE-02",
+      "kind": "scene",
+      "facts": [
+        "LIFE-STORE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_LIFE-STORE-02.webp",
+      "sha256": "b966571c2898cf60030dc0c4c12d09885812f3cd3c61af73b55e4d65cddb6859",
+      "seed": 2837362940,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.643,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.9277
+      }
+    },
+    "scene_LIFE-WASH-01": {
+      "cardId": "scene_LIFE-WASH-01",
+      "kind": "scene",
+      "facts": [
+        "LIFE-WASH-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_LIFE-WASH-01.webp",
+      "sha256": "8329efeca009f65973b497bb815bae3019517a2509fdc7af9ebffa88f57aa9e5",
+      "seed": 1675703204,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.7,
+        "target": null,
+        "blood": 0.231,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8611
+      }
+    },
+    "scene_LIFE-WASH-02": {
+      "cardId": "scene_LIFE-WASH-02",
+      "kind": "scene",
+      "facts": [
+        "LIFE-WASH-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_LIFE-WASH-02.webp",
+      "sha256": "16ce01bcadd57fb19e2d9afe0362ccdb44258f10643f9a793164ff5112ec515f",
+      "seed": 1693537140,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.665,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9709
+      }
+    },
+    "scene_SAFE-BLEED-01": {
+      "cardId": "scene_SAFE-BLEED-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-BLEED-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 17,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-BLEED-01.webp",
+      "sha256": "68d2229ecc63ad4eaad5abffec1579d24490a0084227cc7bccdf8f348587fd1b",
+      "seed": 1044540258,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.712,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8555
+      }
+    },
+    "scene_SAFE-BLEED-02": {
+      "cardId": "scene_SAFE-BLEED-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-BLEED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-BLEED-02.webp",
+      "sha256": "917377d80830f1bbc9befcdfd55900bd798ca03339bec7a553f7fcebfe51a610",
+      "seed": 2270160787,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.612,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.7761
+      }
+    },
+    "scene_SAFE-BURN-01": {
+      "cardId": "scene_SAFE-BURN-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-BURN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 17.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-BURN-01.webp",
+      "sha256": "c9624da9bdc5370b5b6419775652b5ed5a4d8bfe5c4771c096d5994cced1cacc",
+      "seed": 524652990,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "T",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.664,
+        "target": null,
+        "blood": 0.218,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9122
+      }
+    },
+    "scene_SAFE-BURN-02": {
+      "cardId": "scene_SAFE-BURN-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-BURN-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-BURN-02.webp",
+      "sha256": "9829ce68012f63f51c370684016a20ce7e33b18b4f088dc3dd062f137cbe909e",
+      "seed": 290455603,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.672,
+        "target": null,
+        "blood": 0.325,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8363
+      }
+    },
+    "scene_SAFE-CHEM-01": {
+      "cardId": "scene_SAFE-CHEM-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-CHEM-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-CHEM-01.webp",
+      "sha256": "09cfd6c1a9ceaab93c604390b7139c2157f7407f03e8e1d21924c406cb7ebb65",
+      "seed": 2810746583,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.661,
+        "target": null,
+        "blood": 0.22,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.7849
+      }
+    },
+    "scene_SAFE-CHEM-02": {
+      "cardId": "scene_SAFE-CHEM-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-CHEM-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-CHEM-02.webp",
+      "sha256": "0302d1ea379e2d8f8bc76843870e904ddff5d35bfe74dcc2a12a476aa8fee9de",
+      "seed": 4118565963,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.553,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.961
+      }
+    },
+    "scene_SAFE-CHOKE-01": {
+      "cardId": "scene_SAFE-CHOKE-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-CHOKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-CHOKE-01.webp",
+      "sha256": "5454fde89da80c685111d2fd6005727dc89be35880e42728a1591c1a0b2fe98a",
+      "seed": 3915254619,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.656,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.7797
+      }
+    },
+    "scene_SAFE-CHOKE-02": {
+      "cardId": "scene_SAFE-CHOKE-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-CHOKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-CHOKE-02.webp",
+      "sha256": "3a5210d061e7359adf52e7974d2d7de6ebdea9702b6f013baa47e6db183b3da1",
+      "seed": 1029275308,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.655,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8407
+      }
+    },
+    "scene_SAFE-COLD-01": {
+      "cardId": "scene_SAFE-COLD-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-COLD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v1",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-COLD-01.webp",
+      "sha256": "b8f148fd70ce741d1b4be67961bd13c1ba301c4ab9d964269a8d9373747ec2f0",
+      "seed": 3014586706,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.54,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9115
+      }
+    },
+    "scene_SAFE-COLD-02": {
+      "cardId": "scene_SAFE-COLD-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-COLD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 17,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-COLD-02.webp",
+      "sha256": "9e52619cb3ae1f7bcf78266e3c3fc966c81dadeec754e703cb1f8cc50177ac2d",
+      "seed": 3097865740,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.612,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9141
+      }
+    },
+    "scene_SAFE-ELEC-01": {
+      "cardId": "scene_SAFE-ELEC-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-ELEC-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-ELEC-01.webp",
+      "sha256": "5bf826520fe1f51dc0731d8ee4bf0c1dc1e7134329426b36cdcb6074a0ad719f",
+      "seed": 3595497094,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.576,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8096
+      }
+    },
+    "scene_SAFE-ELEC-02": {
+      "cardId": "scene_SAFE-ELEC-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-ELEC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-ELEC-02.webp",
+      "sha256": "9ac50f7811eb78e44a41773a81019d5d921794b228b69007652d7895d063f9a3",
+      "seed": 1738102148,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.652,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.7715
+      }
+    },
+    "scene_SAFE-ELEV-01": {
+      "cardId": "scene_SAFE-ELEV-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-ELEV-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 17.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-ELEV-01.webp",
+      "sha256": "ff13a445d26f9a0b1ca76ceac5e23b2effaea0bc12be1d91712e5f18ddf44ea8",
+      "seed": 1010550139,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.435,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9619
+      }
+    },
+    "scene_SAFE-ELEV-02": {
+      "cardId": "scene_SAFE-ELEV-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-ELEV-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-ELEV-02.webp",
+      "sha256": "79ec535be5a15b2e028946722f6283a5843bf1aedb4458c88989b9d32d74a339",
+      "seed": 3010780176,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.601,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9546
+      }
+    },
+    "scene_SAFE-FIRE-01": {
+      "cardId": "scene_SAFE-FIRE-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-FIRE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-FIRE-01.webp",
+      "sha256": "5fcaef132c3e2983d775668a27e9be97a3f82e3a6e812457eb3149a49d106292",
+      "seed": 3261977567,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.442,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9645
+      }
+    },
+    "scene_SAFE-FIRE-02": {
+      "cardId": "scene_SAFE-FIRE-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-FIRE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-FIRE-02.webp",
+      "sha256": "2a3ca11059825f37997065ff31a232228c939daf9aefb7698ce13edc8c787324",
+      "seed": 2538087446,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.631,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9717
+      }
+    },
+    "scene_SAFE-FLOOD-01": {
+      "cardId": "scene_SAFE-FLOOD-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-FLOOD-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 23.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 실내 진흙 바닥으로 그려짐(개울 없음)",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 17.9,
+        "sha256": "d21a2f970c27493813a3cf25e1a4c7d34afede5953f3ed0d3bbe99c394981838"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-FLOOD-01.webp",
+      "sha256": "75dd199620ea1d525f89eef18aafd7830842614880e1832c37861eed86b8dd5a",
+      "seed": 2776442580,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "O",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.502,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8722
+      }
+    },
+    "scene_SAFE-FLOOD-02": {
+      "cardId": "scene_SAFE-FLOOD-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-FLOOD-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-FLOOD-02.webp",
+      "sha256": "6925bae0eb02eb4aadaa6f6df5d86114a9b61c13e97bf79d6695d1c5c888c326",
+      "seed": 3288013279,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.648,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.9176
+      }
+    },
+    "scene_SAFE-GAS-01": {
+      "cardId": "scene_SAFE-GAS-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-GAS-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-GAS-01.webp",
+      "sha256": "b8d5c61f072af9da1138b5f48c33d5ca42be44d3c67464145713380a4f140414",
+      "seed": 924050384,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.572,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9219
+      }
+    },
+    "scene_SAFE-GAS-02": {
+      "cardId": "scene_SAFE-GAS-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-GAS-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-GAS-02.webp",
+      "sha256": "f212d54244b1eeb00db4507254738c5f607f2474500bda9839f923ba610492b1",
+      "seed": 3052596851,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.519,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9567
+      }
+    },
+    "scene_SAFE-HEAT-01": {
+      "cardId": "scene_SAFE-HEAT-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-HEAT-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 운동장 배경에 실내 가구가 섞임",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 16.9,
+        "sha256": "40be5cc92494c727e4f020c0dc3055cd3e266886fb67090b2d27c92e4753e8c1"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-HEAT-01.webp",
+      "sha256": "e7f1264c306393cc7ab24d4a5337cd3f597f132397355f8174e6df39d25b9853",
+      "seed": 4061201596,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.413,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8528
+      }
+    },
+    "scene_SAFE-HEAT-02": {
+      "cardId": "scene_SAFE-HEAT-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-HEAT-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 17.1,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 더운 운동장이 아니라 실내 거실",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 17,
+        "sha256": "4e5e1e43aa0a0c92a7f3c4fe5a152af68827080e0fdd9068c7b6c91022da05d1"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-HEAT-02.webp",
+      "sha256": "18bc55fc44984010531d2078f077399286abc1e5a7557e3669e2fa0c5e622c8f",
+      "seed": 2114092446,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.367,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.731
+      }
+    },
+    "scene_SAFE-KITCHEN-01": {
+      "cardId": "scene_SAFE-KITCHEN-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-KITCHEN-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-KITCHEN-01.webp",
+      "sha256": "835cdb819c8a7c058cc711629731a69468af8a6705179175d89feea7f46f01b2",
+      "seed": 2188719230,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.64,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.8867
+      }
+    },
+    "scene_SAFE-KITCHEN-02": {
+      "cardId": "scene_SAFE-KITCHEN-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-KITCHEN-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-KITCHEN-02.webp",
+      "sha256": "b478e5eb3adb2f2f64f81da27cdec1a5d904c91e6ef498cf58ee1e35cadf5f93",
+      "seed": 2874407778,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.641,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.7755
+      }
+    },
+    "scene_SAFE-MED-01": {
+      "cardId": "scene_SAFE-MED-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-MED-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 17.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-MED-01.webp",
+      "sha256": "c6391bdd3342c2eda4891872762d524aea8ffc49d658dd142e339d2256815025",
+      "seed": 4228422642,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "00",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.689,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8739
+      }
+    },
+    "scene_SAFE-MED-02": {
+      "cardId": "scene_SAFE-MED-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-MED-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-MED-02.webp",
+      "sha256": "ba2c9acb7fe2124cb58d07622143fde741759f917eeff43aff7633d15dd70e0e",
+      "seed": 1534694862,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.634,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8919
+      }
+    },
+    "scene_SAFE-QUAKE-01": {
+      "cardId": "scene_SAFE-QUAKE-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-QUAKE-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 21.4,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-QUAKE-01.webp",
+      "sha256": "ae726977a0faaf4e56d6ff305c3634e5af2fa6704ca8614593dbd49dbd097c91",
+      "seed": 561307437,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.655,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9803
+      }
+    },
+    "scene_SAFE-QUAKE-02": {
+      "cardId": "scene_SAFE-QUAKE-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-QUAKE-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 19.5,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 실내 방 안에 벽돌벽이 섞여 그려짐",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 16.8,
+        "sha256": "7f9c56ba849fde06a83cb60ba31ec65ccf4e2cf8b3df8e8a81dfe8639c0662bf"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-QUAKE-02.webp",
+      "sha256": "1308224f6b65b4e4baf56a611afba74dad10da662d9d423a6025d5c24a3b48fa",
+      "seed": 3500000712,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.424,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.9489
+      }
+    },
+    "scene_SAFE-STRANGER-01": {
+      "cardId": "scene_SAFE-STRANGER-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-STRANGER-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-STRANGER-01.webp",
+      "sha256": "2f727ef8fd471d49b02ecf7e9be1be29acaaa01cd92a7e9c7239705c2604882a",
+      "seed": 3374454320,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.726,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.937
+      }
+    },
+    "scene_SAFE-STRANGER-02": {
+      "cardId": "scene_SAFE-STRANGER-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-STRANGER-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-STRANGER-02.webp",
+      "sha256": "73c7d243f2ac6d30097cb645bcebfa06272a5b901f5bdad3772098a336d6f36a",
+      "seed": 2390203972,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.675,
+        "target": null,
+        "blood": 0.207,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.9129
+      }
+    },
+    "scene_SAFE-TRAFFIC-01": {
+      "cardId": "scene_SAFE-TRAFFIC-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-TRAFFIC-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-TRAFFIC-01.webp",
+      "sha256": "8ff5809725ffe43c86b20938f54a10feb18c04ba11d7f1958a39e79695ea9e8b",
+      "seed": 2570357514,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.405,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.9426
+      }
+    },
+    "scene_SAFE-TRAFFIC-02": {
+      "cardId": "scene_SAFE-TRAFFIC-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-TRAFFIC-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "tier": 2,
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-TRAFFIC-02.webp",
+      "sha256": "6485b7bec1aa46acded3a0501eaf7128332fcb718ef0c56632b9327f863c1198",
+      "seed": 3751449662,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.524,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "C",
+        "vlmCorrect": "C",
+        "clipPersonCosToAnchor": 0.8928
+      }
+    },
+    "scene_SAFE-WATER-01": {
+      "cardId": "scene_SAFE-WATER-01",
+      "kind": "scene",
+      "facts": [
+        "SAFE-WATER-01"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2",
+      "gpuSeconds": 16.9,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-WATER-01.webp",
+      "sha256": "51fb20f014d5356c40262ea8515482a7babd3b7580fc4a39867d0bce40db620b",
+      "seed": 2208222485,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "",
+        "ocrSecondOpinionVlmSaysText": null,
+        "person": 0.639,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "B",
+        "vlmCorrect": "B",
+        "clipPersonCosToAnchor": 0.8974
+      }
+    },
+    "scene_SAFE-WATER-02": {
+      "cardId": "scene_SAFE-WATER-02",
+      "kind": "scene",
+      "facts": [
+        "SAFE-WATER-02"
+      ],
+      "attempts": 1,
+      "promptVersion": "v2r",
+      "tier": 2,
+      "gpuSeconds": 17.8,
+      "anchorSha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+      "revisionReason": "육안 검수 반려: 실내 벽·창문이 섞인 배경",
+      "replacedPrior": {
+        "promptVersion": "v2",
+        "status": "gate_passed",
+        "attempts": 1,
+        "gpuSeconds": 16.8,
+        "sha256": "37bf9042608a736f5c00313182e92c7951f65bc874d68fc99cc3ab892132b95c"
+      },
+      "status": "gate_passed",
+      "image": "/art/cards/scene_SAFE-WATER-02.webp",
+      "sha256": "43edc4af83bba0983e9cf5d21a2d0e588ad7222725f226d63f7e1883c3d920a0",
+      "seed": 637504873,
+      "passedAttempt": 0,
+      "gateScores": {
+        "ocrChars": "0",
+        "ocrSecondOpinionVlmSaysText": false,
+        "person": 0.44,
+        "target": null,
+        "blood": 0,
+        "vlmAnswer": "A",
+        "vlmCorrect": "A",
+        "clipPersonCosToAnchor": 0.7148
+      }
+    }
+  }
+}

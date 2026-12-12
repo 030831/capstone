@@ -1,0 +1,31 @@
+{
+ "key": "e5b16717e5f8f5416cbe09cc404c46a8c18770cc",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-087",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 479,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 78,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014802,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 [2] '아무 말 없이 지켜보기만 한다'도 공식 근거상 금지 행동이므로 정답이 2개 존재한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기 [2] '아무 말 없이 지켜보기만 한다'도 공식 근거상 금지 행동이므로 정답이 2개 존재한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.466Z"
+}

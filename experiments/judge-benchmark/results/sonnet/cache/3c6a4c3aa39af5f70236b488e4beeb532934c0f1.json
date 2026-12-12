@@ -1,0 +1,31 @@
+{
+ "key": "3c6a4c3aa39af5f70236b488e4beeb532934c0f1",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-010",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 507,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 99,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016797000000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)은 공식 근거의 핵심 안전 행동(머리 보호+넓은 공터 이동)과 일치하며, 나머지 보기는 명백한 위험·금지 행동으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)은 공식 근거의 핵심 안전 행동(머리 보호+넓은 공터 이동)과 일치하며, 나머지 보기는 명백한 위험·금지 행동으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.460Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "93be10ecc60621a18ee7b3b2665bc834803bafed",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-077",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 465,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 76,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014442,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(1번)은 안전 행동이고, 위험 행동인 0번(간판 아래 걸어가기)이 정답이어야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(1번)은 안전 행동이고, 위험 행동인 0번(간판 아래 걸어가기)이 정답이어야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.420Z"
+}

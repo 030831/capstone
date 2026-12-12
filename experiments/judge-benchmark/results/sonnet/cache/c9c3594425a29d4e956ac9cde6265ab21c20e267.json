@@ -1,0 +1,31 @@
+{
+ "key": "c9c3594425a29d4e956ac9cde6265ab21c20e267",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-036",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 158,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 91,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00108645,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"AMBIGUOUS_STEM\",\"detail\":\"질문은 '가장 먼저 해야 할 일'을 묻지만 정답 보기는 복용 방법이지 사전 확인 행동이 아니어서 질문과 정답이 불일치함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "AMBIGUOUS_STEM",
+  "detail": "질문은 '가장 먼저 해야 할 일'을 묻지만 정답 보기는 복용 방법이지 사전 확인 행동이 아니어서 질문과 정답이 불일치함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.438Z"
+}

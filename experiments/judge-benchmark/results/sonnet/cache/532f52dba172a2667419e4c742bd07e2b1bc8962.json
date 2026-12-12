@@ -1,0 +1,31 @@
+{
+ "key": "532f52dba172a2667419e4c742bd07e2b1bc8962",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-038",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 86,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015537,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)이 공식 근거의 안전 행동(물과 함께 복용)과 정확히 일치하며, 나머지 보기는 명백한 오답으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)이 공식 근거의 안전 행동(물과 함께 복용)과 정확히 일치하며, 나머지 보기는 명백한 오답으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.459Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "f64c2759bc8adda4be2b0ec14a30bb0cf53a48f7",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-068",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 526,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 102,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017307,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1번)이 공식 근거의 핵심 안전 행동(노란 선 안쪽, 손잡이 잡기, 뛰지 않기)과 정확히 일치하며 오답 보기는 명백한 위험 행동이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1번)이 공식 근거의 핵심 안전 행동(노란 선 안쪽, 손잡이 잡기, 뛰지 않기)과 정확히 일치하며 오답 보기는 명백한 위험 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.492Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "4bf6f8a7689ec1e9f43af0e2294bd8ed89e3de0e",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-060",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 174,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00097545,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"출혈 시 압박 지혈 후 어른에게 알리는 것은 올바른 응급처치 수칙과 일치하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "출혈 시 압박 지혈 후 어른에게 알리는 것은 올바른 응급처치 수칙과 일치하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.044Z"
+}

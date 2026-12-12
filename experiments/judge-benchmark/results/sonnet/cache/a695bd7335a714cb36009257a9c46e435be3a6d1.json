@@ -1,0 +1,31 @@
+{
+ "key": "a695bd7335a714cb36009257a9c46e435be3a6d1",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-091",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 216,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 81,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00109845,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"눈길에서 주머니에 손을 넣으면 낙상 위험이 높으므로 장갑 착용 후 천천히 걷기가 올바른 안전 수칙이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "눈길에서 주머니에 손을 넣으면 낙상 위험이 높으므로 장갑 착용 후 천천히 걷기가 올바른 안전 수칙이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.494Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "af3bb7ae93ae3bead774df0e4481e55c3f3dde5e",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-031",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 175,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 66,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009244500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"모르는 약은 먹지 않고 어른에게 알리는 것이 안전 수칙에 부합하며 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "모르는 약은 먹지 않고 어른에게 알리는 것이 안전 수칙에 부합하며 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.457Z"
+}

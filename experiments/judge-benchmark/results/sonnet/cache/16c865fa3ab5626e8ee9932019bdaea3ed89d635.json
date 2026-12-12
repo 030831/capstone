@@ -1,0 +1,31 @@
+{
+ "key": "16c865fa3ab5626e8ee9932019bdaea3ed89d635",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-102",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 188,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00099645,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[0] 모르는 사람 차 탑승도 명백한 위험 행동으로, 정답 후보가 2개 이상 존재함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[0] 모르는 사람 차 탑승도 명백한 위험 행동으로, 정답 후보가 2개 이상 존재함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.026Z"
+}

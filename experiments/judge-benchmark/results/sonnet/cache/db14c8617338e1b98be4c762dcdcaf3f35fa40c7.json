@@ -1,0 +1,31 @@
+{
+ "key": "db14c8617338e1b98be4c762dcdcaf3f35fa40c7",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-046",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 106,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0012094500000000002,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"AMBIGUOUS_STEM\",\"detail\":\"질문은 '섞을 경우 가장 먼저 할 행동'을 묻지만 정답은 섞지 말라는 예방 지침으로 질문 전제와 불일치하며, 환기(보기1)도 정답 후보가 됨.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "AMBIGUOUS_STEM",
+  "detail": "질문은 '섞을 경우 가장 먼저 할 행동'을 묻지만 정답은 섞지 말라는 예방 지침으로 질문 전제와 불일치하며, 환기(보기1)도 정답 후보가 됨.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.449Z"
+}

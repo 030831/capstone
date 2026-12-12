@@ -1,0 +1,31 @@
+{
+ "key": "4ae84b5a152e0cd6906ce247aa2782a3a40b7945",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-090",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 463,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 90,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015462,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"질문은 금지 행동을 묻고, 정답(주머니에 손을 넣는다)은 공식 근거의 위험 행동과 일치하며 나머지 보기는 모두 안전 행동이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "질문은 금지 행동을 묻고, 정답(주머니에 손을 넣는다)은 공식 근거의 위험 행동과 일치하며 나머지 보기는 모두 안전 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.415Z"
+}

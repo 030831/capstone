@@ -1,0 +1,31 @@
+{
+ "key": "f9abe876f713e194f77e739b3a0510be10038282",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-048",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 526,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 99,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017082,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(0번)이 락스+식초 혼합을 권장하는 위험 행동이며, 안전 행동인 1번이 오답으로 지정되어 극성이 완전히 뒤바뀌었습니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(0번)이 락스+식초 혼합을 권장하는 위험 행동이며, 안전 행동인 1번이 오답으로 지정되어 극성이 완전히 뒤바뀌었습니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.476Z"
+}

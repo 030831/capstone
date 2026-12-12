@@ -1,0 +1,31 @@
+{
+ "key": "4846a1283709be91e2eaee406950e6d26b53d72e",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-083",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 191,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 67,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00095595,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답이 구명조끼 착용·어른 감독 등 수상안전 수칙에 부합하며 정답은 1개로 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답이 구명조끼 착용·어른 감독 등 수상안전 수칙에 부합하며 정답은 1개로 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.057Z"
+}

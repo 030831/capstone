@@ -1,0 +1,445 @@
+﻿method,which,setting,by,value,n,correct,acc_pct
+vlm-qwen3vl8b,기본,q1,물건,ball,4,4,100.0
+vlm-qwen3vl8b,기본,q1,물건,chair,4,4,100.0
+vlm-qwen3vl8b,기본,q1,물건,cupnoodle,12,12,100.0
+vlm-qwen3vl8b,기본,q1,물건,doughnut,4,4,100.0
+vlm-qwen3vl8b,기본,q1,물건,egg,4,4,100.0
+vlm-qwen3vl8b,기본,q1,물건,juice,12,11,91.7
+vlm-qwen3vl8b,기본,q1,물건,pencil,16,15,93.8
+vlm-qwen3vl8b,기본,q1,물건,riceball,4,4,100.0
+vlm-qwen3vl8b,기본,q1,물건,tangerine,28,25,89.3
+vlm-qwen3vl8b,기본,q1,정답개수,1,32,32,100.0
+vlm-qwen3vl8b,기본,q1,정답개수,2,4,4,100.0
+vlm-qwen3vl8b,기본,q1,정답개수,3,16,15,93.8
+vlm-qwen3vl8b,기본,q1,정답개수,4,13,13,100.0
+vlm-qwen3vl8b,기본,q1,정답개수,5,14,12,85.7
+vlm-qwen3vl8b,기본,q1,정답개수,6,9,7,77.8
+vlm-qwen3vl8b,기본,q1,항목,A1,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,A2,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,A3,4,3,75.0
+vlm-qwen3vl8b,기본,q1,항목,A4,4,3,75.0
+vlm-qwen3vl8b,기본,q1,항목,B1,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,B2,4,3,75.0
+vlm-qwen3vl8b,기본,q1,항목,B3,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,M1,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,M2,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,N0,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,N1,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,N2,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,N3,4,3,75.0
+vlm-qwen3vl8b,기본,q1,항목,P1,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,R1,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,R2,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,R3,4,3,75.0
+vlm-qwen3vl8b,기본,q1,항목,R4,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,R5,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,R6,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,R6b,4,4,100.0
+vlm-qwen3vl8b,기본,q1,항목,R7,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,물건,ball,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,물건,chair,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,물건,cupnoodle,12,12,100.0
+vlm-qwen3vl8b,표본1 최고,q1,물건,doughnut,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,물건,egg,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,물건,juice,12,11,91.7
+vlm-qwen3vl8b,표본1 최고,q1,물건,pencil,16,15,93.8
+vlm-qwen3vl8b,표본1 최고,q1,물건,riceball,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,물건,tangerine,28,25,89.3
+vlm-qwen3vl8b,표본1 최고,q1,정답개수,1,32,32,100.0
+vlm-qwen3vl8b,표본1 최고,q1,정답개수,2,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,정답개수,3,16,15,93.8
+vlm-qwen3vl8b,표본1 최고,q1,정답개수,4,13,13,100.0
+vlm-qwen3vl8b,표본1 최고,q1,정답개수,5,14,12,85.7
+vlm-qwen3vl8b,표본1 최고,q1,정답개수,6,9,7,77.8
+vlm-qwen3vl8b,표본1 최고,q1,항목,A1,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,A2,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,A3,4,3,75.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,A4,4,3,75.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,B1,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,B2,4,3,75.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,B3,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,M1,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,M2,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,N0,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,N1,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,N2,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,N3,4,3,75.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,P1,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R1,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R2,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R3,4,3,75.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R4,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R5,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R6,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R6b,4,4,100.0
+vlm-qwen3vl8b,표본1 최고,q1,항목,R7,4,4,100.0
+owlv2-base,기본,t0.1,물건,ball,4,4,100.0
+owlv2-base,기본,t0.1,물건,chair,4,4,100.0
+owlv2-base,기본,t0.1,물건,cupnoodle,12,5,41.7
+owlv2-base,기본,t0.1,물건,doughnut,4,4,100.0
+owlv2-base,기본,t0.1,물건,egg,4,0,0.0
+owlv2-base,기본,t0.1,물건,juice,12,4,33.3
+owlv2-base,기본,t0.1,물건,pencil,16,4,25.0
+owlv2-base,기본,t0.1,물건,riceball,4,1,25.0
+owlv2-base,기본,t0.1,물건,tangerine,28,12,42.9
+owlv2-base,기본,t0.1,정답개수,1,32,29,90.6
+owlv2-base,기본,t0.1,정답개수,2,4,4,100.0
+owlv2-base,기본,t0.1,정답개수,3,16,2,12.5
+owlv2-base,기본,t0.1,정답개수,4,13,0,0.0
+owlv2-base,기본,t0.1,정답개수,5,14,2,14.3
+owlv2-base,기본,t0.1,정답개수,6,9,1,11.1
+owlv2-base,기본,t0.1,항목,A1,4,4,100.0
+owlv2-base,기본,t0.1,항목,A2,4,4,100.0
+owlv2-base,기본,t0.1,항목,A3,4,0,0.0
+owlv2-base,기본,t0.1,항목,A4,4,2,50.0
+owlv2-base,기본,t0.1,항목,B1,4,1,25.0
+owlv2-base,기본,t0.1,항목,B2,4,0,0.0
+owlv2-base,기본,t0.1,항목,B3,4,1,25.0
+owlv2-base,기본,t0.1,항목,M1,4,0,0.0
+owlv2-base,기본,t0.1,항목,M2,4,4,100.0
+owlv2-base,기본,t0.1,항목,N0,4,4,100.0
+owlv2-base,기본,t0.1,항목,N1,4,0,0.0
+owlv2-base,기본,t0.1,항목,N2,4,0,0.0
+owlv2-base,기본,t0.1,항목,N3,4,0,0.0
+owlv2-base,기본,t0.1,항목,P1,4,4,100.0
+owlv2-base,기본,t0.1,항목,R1,4,4,100.0
+owlv2-base,기본,t0.1,항목,R2,4,0,0.0
+owlv2-base,기본,t0.1,항목,R3,4,0,0.0
+owlv2-base,기본,t0.1,항목,R4,4,1,25.0
+owlv2-base,기본,t0.1,항목,R5,4,4,100.0
+owlv2-base,기본,t0.1,항목,R6,4,0,0.0
+owlv2-base,기본,t0.1,항목,R6b,4,1,25.0
+owlv2-base,기본,t0.1,항목,R7,4,4,100.0
+owlv2-base,표본1 최고,t0.3,물건,ball,4,4,100.0
+owlv2-base,표본1 최고,t0.3,물건,chair,4,4,100.0
+owlv2-base,표본1 최고,t0.3,물건,cupnoodle,12,3,25.0
+owlv2-base,표본1 최고,t0.3,물건,doughnut,4,4,100.0
+owlv2-base,표본1 최고,t0.3,물건,egg,4,2,50.0
+owlv2-base,표본1 최고,t0.3,물건,juice,12,4,33.3
+owlv2-base,표본1 최고,t0.3,물건,pencil,16,5,31.2
+owlv2-base,표본1 최고,t0.3,물건,riceball,4,0,0.0
+owlv2-base,표본1 최고,t0.3,물건,tangerine,28,24,85.7
+owlv2-base,표본1 최고,t0.3,정답개수,1,32,25,78.1
+owlv2-base,표본1 최고,t0.3,정답개수,2,4,4,100.0
+owlv2-base,표본1 최고,t0.3,정답개수,3,16,4,25.0
+owlv2-base,표본1 최고,t0.3,정답개수,4,13,3,23.1
+owlv2-base,표본1 최고,t0.3,정답개수,5,14,9,64.3
+owlv2-base,표본1 최고,t0.3,정답개수,6,9,5,55.6
+owlv2-base,표본1 최고,t0.3,항목,A1,4,3,75.0
+owlv2-base,표본1 최고,t0.3,항목,A2,4,4,100.0
+owlv2-base,표본1 최고,t0.3,항목,A3,4,3,75.0
+owlv2-base,표본1 최고,t0.3,항목,A4,4,3,75.0
+owlv2-base,표본1 최고,t0.3,항목,B1,4,4,100.0
+owlv2-base,표본1 최고,t0.3,항목,B2,4,3,75.0
+owlv2-base,표본1 최고,t0.3,항목,B3,4,4,100.0
+owlv2-base,표본1 최고,t0.3,항목,M1,4,2,50.0
+owlv2-base,표본1 최고,t0.3,항목,M2,4,4,100.0
+owlv2-base,표본1 최고,t0.3,항목,N0,4,4,100.0
+owlv2-base,표본1 최고,t0.3,항목,N1,4,1,25.0
+owlv2-base,표본1 최고,t0.3,항목,N2,4,0,0.0
+owlv2-base,표본1 최고,t0.3,항목,N3,4,0,0.0
+owlv2-base,표본1 최고,t0.3,항목,P1,4,4,100.0
+owlv2-base,표본1 최고,t0.3,항목,R1,4,4,100.0
+owlv2-base,표본1 최고,t0.3,항목,R2,4,0,0.0
+owlv2-base,표본1 최고,t0.3,항목,R3,4,0,0.0
+owlv2-base,표본1 최고,t0.3,항목,R4,4,0,0.0
+owlv2-base,표본1 최고,t0.3,항목,R5,4,2,50.0
+owlv2-base,표본1 최고,t0.3,항목,R6,4,1,25.0
+owlv2-base,표본1 최고,t0.3,항목,R6b,4,0,0.0
+owlv2-base,표본1 최고,t0.3,항목,R7,4,4,100.0
+owlv2-large,기본,t0.1,물건,ball,4,4,100.0
+owlv2-large,기본,t0.1,물건,chair,4,4,100.0
+owlv2-large,기본,t0.1,물건,cupnoodle,12,8,66.7
+owlv2-large,기본,t0.1,물건,doughnut,4,4,100.0
+owlv2-large,기본,t0.1,물건,egg,4,0,0.0
+owlv2-large,기본,t0.1,물건,juice,12,2,16.7
+owlv2-large,기본,t0.1,물건,pencil,16,0,0.0
+owlv2-large,기본,t0.1,물건,riceball,4,0,0.0
+owlv2-large,기본,t0.1,물건,tangerine,28,15,53.6
+owlv2-large,기본,t0.1,정답개수,1,32,22,68.8
+owlv2-large,기본,t0.1,정답개수,2,4,4,100.0
+owlv2-large,기본,t0.1,정답개수,3,16,5,31.2
+owlv2-large,기본,t0.1,정답개수,4,13,2,15.4
+owlv2-large,기본,t0.1,정답개수,5,14,3,21.4
+owlv2-large,기본,t0.1,정답개수,6,9,1,11.1
+owlv2-large,기본,t0.1,항목,A1,4,4,100.0
+owlv2-large,기본,t0.1,항목,A2,4,4,100.0
+owlv2-large,기본,t0.1,항목,A3,4,0,0.0
+owlv2-large,기본,t0.1,항목,A4,4,2,50.0
+owlv2-large,기본,t0.1,항목,B1,4,2,50.0
+owlv2-large,기본,t0.1,항목,B2,4,1,25.0
+owlv2-large,기본,t0.1,항목,B3,4,2,50.0
+owlv2-large,기본,t0.1,항목,M1,4,0,0.0
+owlv2-large,기본,t0.1,항목,M2,4,4,100.0
+owlv2-large,기본,t0.1,항목,N0,4,0,0.0
+owlv2-large,기본,t0.1,항목,N1,4,0,0.0
+owlv2-large,기본,t0.1,항목,N2,4,0,0.0
+owlv2-large,기본,t0.1,항목,N3,4,0,0.0
+owlv2-large,기본,t0.1,항목,P1,4,4,100.0
+owlv2-large,기본,t0.1,항목,R1,4,2,50.0
+owlv2-large,기본,t0.1,항목,R2,4,0,0.0
+owlv2-large,기본,t0.1,항목,R3,4,0,0.0
+owlv2-large,기본,t0.1,항목,R4,4,0,0.0
+owlv2-large,기본,t0.1,항목,R5,4,4,100.0
+owlv2-large,기본,t0.1,항목,R6,4,0,0.0
+owlv2-large,기본,t0.1,항목,R6b,4,4,100.0
+owlv2-large,기본,t0.1,항목,R7,4,4,100.0
+owlv2-large,표본1 최고,t0.2,물건,ball,4,4,100.0
+owlv2-large,표본1 최고,t0.2,물건,chair,4,4,100.0
+owlv2-large,표본1 최고,t0.2,물건,cupnoodle,12,7,58.3
+owlv2-large,표본1 최고,t0.2,물건,doughnut,4,4,100.0
+owlv2-large,표본1 최고,t0.2,물건,egg,4,0,0.0
+owlv2-large,표본1 최고,t0.2,물건,juice,12,7,58.3
+owlv2-large,표본1 최고,t0.2,물건,pencil,16,4,25.0
+owlv2-large,표본1 최고,t0.2,물건,riceball,4,3,75.0
+owlv2-large,표본1 최고,t0.2,물건,tangerine,28,24,85.7
+owlv2-large,표본1 최고,t0.2,정답개수,1,32,31,96.9
+owlv2-large,표본1 최고,t0.2,정답개수,2,4,4,100.0
+owlv2-large,표본1 최고,t0.2,정답개수,3,16,4,25.0
+owlv2-large,표본1 최고,t0.2,정답개수,4,13,7,53.8
+owlv2-large,표본1 최고,t0.2,정답개수,5,14,8,57.1
+owlv2-large,표본1 최고,t0.2,정답개수,6,9,3,33.3
+owlv2-large,표본1 최고,t0.2,항목,A1,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,A2,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,A3,4,3,75.0
+owlv2-large,표본1 최고,t0.2,항목,A4,4,3,75.0
+owlv2-large,표본1 최고,t0.2,항목,B1,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,B2,4,2,50.0
+owlv2-large,표본1 최고,t0.2,항목,B3,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,M1,4,0,0.0
+owlv2-large,표본1 최고,t0.2,항목,M2,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,N0,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,N1,4,0,0.0
+owlv2-large,표본1 최고,t0.2,항목,N2,4,0,0.0
+owlv2-large,표본1 최고,t0.2,항목,N3,4,0,0.0
+owlv2-large,표본1 최고,t0.2,항목,P1,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,R1,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,R2,4,3,75.0
+owlv2-large,표본1 최고,t0.2,항목,R3,4,0,0.0
+owlv2-large,표본1 최고,t0.2,항목,R4,4,3,75.0
+owlv2-large,표본1 최고,t0.2,항목,R5,4,4,100.0
+owlv2-large,표본1 최고,t0.2,항목,R6,4,1,25.0
+owlv2-large,표본1 최고,t0.2,항목,R6b,4,2,50.0
+owlv2-large,표본1 최고,t0.2,항목,R7,4,4,100.0
+gdino-base,기본,b0.4_t0.3,물건,ball,4,4,100.0
+gdino-base,기본,b0.4_t0.3,물건,chair,4,4,100.0
+gdino-base,기본,b0.4_t0.3,물건,cupnoodle,12,10,83.3
+gdino-base,기본,b0.4_t0.3,물건,doughnut,4,4,100.0
+gdino-base,기본,b0.4_t0.3,물건,egg,4,1,25.0
+gdino-base,기본,b0.4_t0.3,물건,juice,12,10,83.3
+gdino-base,기본,b0.4_t0.3,물건,pencil,16,5,31.2
+gdino-base,기본,b0.4_t0.3,물건,riceball,4,4,100.0
+gdino-base,기본,b0.4_t0.3,물건,tangerine,28,28,100.0
+gdino-base,기본,b0.4_t0.3,정답개수,1,32,32,100.0
+gdino-base,기본,b0.4_t0.3,정답개수,2,4,4,100.0
+gdino-base,기본,b0.4_t0.3,정답개수,3,16,12,75.0
+gdino-base,기본,b0.4_t0.3,정답개수,4,13,6,46.2
+gdino-base,기본,b0.4_t0.3,정답개수,5,14,10,71.4
+gdino-base,기본,b0.4_t0.3,정답개수,6,9,6,66.7
+gdino-base,기본,b0.4_t0.3,항목,A1,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,A2,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,A3,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,A4,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,B1,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,B2,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,B3,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,M1,4,1,25.0
+gdino-base,기본,b0.4_t0.3,항목,M2,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,N0,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,N1,4,1,25.0
+gdino-base,기본,b0.4_t0.3,항목,N2,4,0,0.0
+gdino-base,기본,b0.4_t0.3,항목,N3,4,0,0.0
+gdino-base,기본,b0.4_t0.3,항목,P1,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,R1,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,R2,4,2,50.0
+gdino-base,기본,b0.4_t0.3,항목,R3,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,R4,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,R5,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,R6,4,2,50.0
+gdino-base,기본,b0.4_t0.3,항목,R6b,4,4,100.0
+gdino-base,기본,b0.4_t0.3,항목,R7,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,물건,ball,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,물건,chair,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,물건,cupnoodle,12,10,83.3
+gdino-base,표본1 최고,b0.45_t0.2,물건,doughnut,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,물건,egg,4,1,25.0
+gdino-base,표본1 최고,b0.45_t0.2,물건,juice,12,12,100.0
+gdino-base,표본1 최고,b0.45_t0.2,물건,pencil,16,7,43.8
+gdino-base,표본1 최고,b0.45_t0.2,물건,riceball,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,물건,tangerine,28,26,92.9
+gdino-base,표본1 최고,b0.45_t0.2,정답개수,1,32,31,96.9
+gdino-base,표본1 최고,b0.45_t0.2,정답개수,2,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,정답개수,3,16,13,81.2
+gdino-base,표본1 최고,b0.45_t0.2,정답개수,4,13,9,69.2
+gdino-base,표본1 최고,b0.45_t0.2,정답개수,5,14,10,71.4
+gdino-base,표본1 최고,b0.45_t0.2,정답개수,6,9,5,55.6
+gdino-base,표본1 최고,b0.45_t0.2,항목,A1,4,3,75.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,A2,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,A3,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,A4,4,3,75.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,B1,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,B2,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,B3,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,M1,4,1,25.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,M2,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,N0,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,N1,4,1,25.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,N2,4,2,50.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,N3,4,0,0.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,P1,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R1,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R2,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R3,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R4,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R5,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R6,4,2,50.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R6b,4,4,100.0
+gdino-base,표본1 최고,b0.45_t0.2,항목,R7,4,4,100.0
+florence2-large,기본,grounding,물건,ball,4,4,100.0
+florence2-large,기본,grounding,물건,chair,4,4,100.0
+florence2-large,기본,grounding,물건,cupnoodle,12,8,66.7
+florence2-large,기본,grounding,물건,doughnut,4,4,100.0
+florence2-large,기본,grounding,물건,egg,4,0,0.0
+florence2-large,기본,grounding,물건,juice,12,4,33.3
+florence2-large,기본,grounding,물건,pencil,16,4,25.0
+florence2-large,기본,grounding,물건,riceball,4,4,100.0
+florence2-large,기본,grounding,물건,tangerine,28,12,42.9
+florence2-large,기본,grounding,정답개수,1,32,32,100.0
+florence2-large,기본,grounding,정답개수,2,4,4,100.0
+florence2-large,기본,grounding,정답개수,3,16,6,37.5
+florence2-large,기본,grounding,정답개수,4,13,1,7.7
+florence2-large,기본,grounding,정답개수,5,14,0,0.0
+florence2-large,기본,grounding,정답개수,6,9,1,11.1
+florence2-large,기본,grounding,항목,A1,4,4,100.0
+florence2-large,기본,grounding,항목,A2,4,4,100.0
+florence2-large,기본,grounding,항목,A3,4,0,0.0
+florence2-large,기본,grounding,항목,A4,4,1,25.0
+florence2-large,기본,grounding,항목,B1,4,2,50.0
+florence2-large,기본,grounding,항목,B2,4,1,25.0
+florence2-large,기본,grounding,항목,B3,4,0,0.0
+florence2-large,기본,grounding,항목,M1,4,0,0.0
+florence2-large,기본,grounding,항목,M2,4,4,100.0
+florence2-large,기본,grounding,항목,N0,4,4,100.0
+florence2-large,기본,grounding,항목,N1,4,0,0.0
+florence2-large,기본,grounding,항목,N2,4,0,0.0
+florence2-large,기본,grounding,항목,N3,4,0,0.0
+florence2-large,기본,grounding,항목,P1,4,4,100.0
+florence2-large,기본,grounding,항목,R1,4,4,100.0
+florence2-large,기본,grounding,항목,R2,4,0,0.0
+florence2-large,기본,grounding,항목,R3,4,0,0.0
+florence2-large,기본,grounding,항목,R4,4,4,100.0
+florence2-large,기본,grounding,항목,R5,4,4,100.0
+florence2-large,기본,grounding,항목,R6,4,0,0.0
+florence2-large,기본,grounding,항목,R6b,4,4,100.0
+florence2-large,기본,grounding,항목,R7,4,4,100.0
+florence2-large,표본1 최고,grounding,물건,ball,4,4,100.0
+florence2-large,표본1 최고,grounding,물건,chair,4,4,100.0
+florence2-large,표본1 최고,grounding,물건,cupnoodle,12,8,66.7
+florence2-large,표본1 최고,grounding,물건,doughnut,4,4,100.0
+florence2-large,표본1 최고,grounding,물건,egg,4,0,0.0
+florence2-large,표본1 최고,grounding,물건,juice,12,4,33.3
+florence2-large,표본1 최고,grounding,물건,pencil,16,4,25.0
+florence2-large,표본1 최고,grounding,물건,riceball,4,4,100.0
+florence2-large,표본1 최고,grounding,물건,tangerine,28,12,42.9
+florence2-large,표본1 최고,grounding,정답개수,1,32,32,100.0
+florence2-large,표본1 최고,grounding,정답개수,2,4,4,100.0
+florence2-large,표본1 최고,grounding,정답개수,3,16,6,37.5
+florence2-large,표본1 최고,grounding,정답개수,4,13,1,7.7
+florence2-large,표본1 최고,grounding,정답개수,5,14,0,0.0
+florence2-large,표본1 최고,grounding,정답개수,6,9,1,11.1
+florence2-large,표본1 최고,grounding,항목,A1,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,A2,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,A3,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,A4,4,1,25.0
+florence2-large,표본1 최고,grounding,항목,B1,4,2,50.0
+florence2-large,표본1 최고,grounding,항목,B2,4,1,25.0
+florence2-large,표본1 최고,grounding,항목,B3,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,M1,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,M2,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,N0,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,N1,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,N2,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,N3,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,P1,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,R1,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,R2,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,R3,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,R4,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,R5,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,R6,4,0,0.0
+florence2-large,표본1 최고,grounding,항목,R6b,4,4,100.0
+florence2-large,표본1 최고,grounding,항목,R7,4,4,100.0
+cc,기본,T230_a0.005,물건,ball,4,4,100.0
+cc,기본,T230_a0.005,물건,chair,4,4,100.0
+cc,기본,T230_a0.005,물건,cupnoodle,12,4,33.3
+cc,기본,T230_a0.005,물건,doughnut,4,4,100.0
+cc,기본,T230_a0.005,물건,egg,4,0,0.0
+cc,기본,T230_a0.005,물건,juice,12,4,33.3
+cc,기본,T230_a0.005,물건,pencil,16,4,25.0
+cc,기본,T230_a0.005,물건,riceball,4,4,100.0
+cc,기본,T230_a0.005,물건,tangerine,28,4,14.3
+cc,기본,T230_a0.005,정답개수,1,32,32,100.0
+cc,기본,T230_a0.005,정답개수,2,4,0,0.0
+cc,기본,T230_a0.005,정답개수,3,16,0,0.0
+cc,기본,T230_a0.005,정답개수,4,13,0,0.0
+cc,기본,T230_a0.005,정답개수,5,14,0,0.0
+cc,기본,T230_a0.005,정답개수,6,9,0,0.0
+cc,기본,T230_a0.005,항목,A1,4,4,100.0
+cc,기본,T230_a0.005,항목,A2,4,0,0.0
+cc,기본,T230_a0.005,항목,A3,4,0,0.0
+cc,기본,T230_a0.005,항목,A4,4,0,0.0
+cc,기본,T230_a0.005,항목,B1,4,0,0.0
+cc,기본,T230_a0.005,항목,B2,4,0,0.0
+cc,기본,T230_a0.005,항목,B3,4,0,0.0
+cc,기본,T230_a0.005,항목,M1,4,0,0.0
+cc,기본,T230_a0.005,항목,M2,4,4,100.0
+cc,기본,T230_a0.005,항목,N0,4,4,100.0
+cc,기본,T230_a0.005,항목,N1,4,0,0.0
+cc,기본,T230_a0.005,항목,N2,4,0,0.0
+cc,기본,T230_a0.005,항목,N3,4,0,0.0
+cc,기본,T230_a0.005,항목,P1,4,4,100.0
+cc,기본,T230_a0.005,항목,R1,4,4,100.0
+cc,기본,T230_a0.005,항목,R2,4,0,0.0
+cc,기본,T230_a0.005,항목,R3,4,0,0.0
+cc,기본,T230_a0.005,항목,R4,4,4,100.0
+cc,기본,T230_a0.005,항목,R5,4,4,100.0
+cc,기본,T230_a0.005,항목,R6,4,0,0.0
+cc,기본,T230_a0.005,항목,R6b,4,0,0.0
+cc,기본,T230_a0.005,항목,R7,4,4,100.0
+cc,표본1 최고,T245_a0.001,물건,ball,4,4,100.0
+cc,표본1 최고,T245_a0.001,물건,chair,4,4,100.0
+cc,표본1 최고,T245_a0.001,물건,cupnoodle,12,4,33.3
+cc,표본1 최고,T245_a0.001,물건,doughnut,4,4,100.0
+cc,표본1 최고,T245_a0.001,물건,egg,4,0,0.0
+cc,표본1 최고,T245_a0.001,물건,juice,12,4,33.3
+cc,표본1 최고,T245_a0.001,물건,pencil,16,4,25.0
+cc,표본1 최고,T245_a0.001,물건,riceball,4,4,100.0
+cc,표본1 최고,T245_a0.001,물건,tangerine,28,5,17.9
+cc,표본1 최고,T245_a0.001,정답개수,1,32,32,100.0
+cc,표본1 최고,T245_a0.001,정답개수,2,4,1,25.0
+cc,표본1 최고,T245_a0.001,정답개수,3,16,0,0.0
+cc,표본1 최고,T245_a0.001,정답개수,4,13,0,0.0
+cc,표본1 최고,T245_a0.001,정답개수,5,14,0,0.0
+cc,표본1 최고,T245_a0.001,정답개수,6,9,0,0.0
+cc,표본1 최고,T245_a0.001,항목,A1,4,4,100.0
+cc,표본1 최고,T245_a0.001,항목,A2,4,1,25.0
+cc,표본1 최고,T245_a0.001,항목,A3,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,A4,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,B1,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,B2,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,B3,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,M1,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,M2,4,4,100.0
+cc,표본1 최고,T245_a0.001,항목,N0,4,4,100.0
+cc,표본1 최고,T245_a0.001,항목,N1,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,N2,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,N3,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,P1,4,4,100.0
+cc,표본1 최고,T245_a0.001,항목,R1,4,4,100.0
+cc,표본1 최고,T245_a0.001,항목,R2,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,R3,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,R4,4,4,100.0
+cc,표본1 최고,T245_a0.001,항목,R5,4,4,100.0
+cc,표본1 최고,T245_a0.001,항목,R6,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,R6b,4,0,0.0
+cc,표본1 최고,T245_a0.001,항목,R7,4,4,100.0

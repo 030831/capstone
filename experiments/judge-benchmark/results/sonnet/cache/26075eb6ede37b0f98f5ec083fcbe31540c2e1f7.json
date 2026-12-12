@@ -1,0 +1,31 @@
+{
+ "key": "26075eb6ede37b0f98f5ec083fcbe31540c2e1f7",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-117",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 86,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00111045,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[2]의 칼날을 친구 쪽으로 향하게 뛰는 행동도 명백한 위험 행동으로 정답 후보가 2개 이상 존재함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[2]의 칼날을 친구 쪽으로 향하게 뛰는 행동도 명백한 위험 행동으로 정답 후보가 2개 이상 존재함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.036Z"
+}

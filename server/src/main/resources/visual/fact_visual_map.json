@@ -1,0 +1,1194 @@
+{
+  "version": "visual-v1-2026-12-10",
+  "description": "생활·안전 40개 공식 근거의 그림화 수준·시각 카드 매핑. 1수준: 첫 번째 optionCards 가 정답 카드(서버 슬롯 고정).",
+  "blockedMathPropsInSafety": [
+    "table_wood",
+    "chair",
+    "tangerine",
+    "box_long",
+    "box_long3",
+    "box_square",
+    "box_wide",
+    "bag_tangerine_2",
+    "bag_tangerine_3",
+    "bag_tangerine_4",
+    "bag_tangerine_5",
+    "pencil_bundle_3",
+    "pencil_bundle_4",
+    "pencil_bundle_5",
+    "cupnoodle_pack_3",
+    "juice_pack_3",
+    "juice_pack_4",
+    "shelf"
+  ],
+  "cards": {
+    "card_sturdy_table": {
+      "label": "튼튼한 탁자",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_sturdy_table.webp",
+      "audio": "/audio/cards/card_sturdy_table.m4a"
+    },
+    "card_glass_window": {
+      "label": "유리 창문",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_glass_window.webp",
+      "audio": "/audio/cards/card_glass_window.m4a"
+    },
+    "card_elevator_door": {
+      "label": "엘리베이터",
+      "kind": "place",
+      "tier": 1,
+      "image": "/art/cards/card_elevator_door.webp",
+      "audio": "/audio/cards/card_elevator_door.m4a"
+    },
+    "card_emergency_stairs": {
+      "label": "비상 계단",
+      "kind": "place",
+      "tier": 1,
+      "image": "/art/cards/card_emergency_stairs.webp",
+      "audio": "/audio/cards/card_emergency_stairs.m4a"
+    },
+    "card_closet": {
+      "label": "옷장",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_closet.webp",
+      "audio": "/audio/cards/card_closet.m4a"
+    },
+    "card_dry_towel": {
+      "label": "마른 수건",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_dry_towel.webp",
+      "audio": "/audio/cards/card_dry_towel.m4a"
+    },
+    "card_water_cup": {
+      "label": "물 한 컵",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_water_cup.webp",
+      "audio": "/audio/cards/card_water_cup.m4a"
+    },
+    "card_chopsticks": {
+      "label": "젓가락",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_chopsticks.webp",
+      "audio": "/audio/cards/card_chopsticks.m4a"
+    },
+    "card_phone_119": {
+      "label": "119 전화",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_phone_119.webp",
+      "audio": "/audio/cards/card_phone_119.m4a"
+    },
+    "card_rice_bowl": {
+      "label": "밥그릇",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_rice_bowl.webp",
+      "audio": "/audio/cards/card_rice_bowl.m4a"
+    },
+    "card_running_tap": {
+      "label": "흐르는 수돗물",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_running_tap.webp",
+      "audio": "/audio/cards/card_running_tap.m4a"
+    },
+    "card_ice_cubes": {
+      "label": "얼음",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_ice_cubes.webp",
+      "audio": "/audio/cards/card_ice_cubes.m4a"
+    },
+    "card_toothpaste": {
+      "label": "치약",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_toothpaste.webp",
+      "audio": "/audio/cards/card_toothpaste.m4a"
+    },
+    "card_inner_room": {
+      "label": "집 안쪽 방",
+      "kind": "place",
+      "tier": 1,
+      "image": "/art/cards/card_inner_room.webp",
+      "audio": "/audio/cards/card_inner_room.m4a"
+    },
+    "card_open_window": {
+      "label": "열린 창문",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_open_window.webp",
+      "audio": "/audio/cards/card_open_window.m4a"
+    },
+    "card_seawall": {
+      "label": "바닷가 방파제",
+      "kind": "place",
+      "tier": 1,
+      "image": "/art/cards/card_seawall.webp",
+      "audio": "/audio/cards/card_seawall.m4a"
+    },
+    "card_life_vest": {
+      "label": "구명조끼",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_life_vest.webp",
+      "audio": "/audio/cards/card_life_vest.m4a"
+    },
+    "card_winter_coat": {
+      "label": "겨울 외투",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_winter_coat.webp",
+      "audio": "/audio/cards/card_winter_coat.m4a"
+    },
+    "card_umbrella": {
+      "label": "우산",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_umbrella.webp",
+      "audio": "/audio/cards/card_umbrella.m4a"
+    },
+    "card_light_switch": {
+      "label": "전등 스위치",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_light_switch.webp",
+      "audio": "/audio/cards/card_light_switch.m4a"
+    },
+    "card_lighter": {
+      "label": "라이터",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_lighter.webp",
+      "audio": "/audio/cards/card_lighter.m4a"
+    },
+    "card_elevator_call_button": {
+      "label": "비상호출 버튼",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_elevator_call_button.webp",
+      "audio": "/audio/cards/card_elevator_call_button.m4a"
+    },
+    "card_elevator_ceiling_hatch": {
+      "label": "천장 뚜껑",
+      "kind": "place",
+      "tier": 1,
+      "image": "/art/cards/card_elevator_ceiling_hatch.webp",
+      "audio": "/audio/cards/card_elevator_ceiling_hatch.m4a"
+    },
+    "card_gloves": {
+      "label": "장갑",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_gloves.webp",
+      "audio": "/audio/cards/card_gloves.m4a"
+    },
+    "card_high_heels": {
+      "label": "굽 높은 구두",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_high_heels.webp",
+      "audio": "/audio/cards/card_high_heels.m4a"
+    },
+    "card_roller_skates": {
+      "label": "롤러스케이트",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_roller_skates.webp",
+      "audio": "/audio/cards/card_roller_skates.m4a"
+    },
+    "card_soap": {
+      "label": "비누",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_soap.webp",
+      "audio": "/audio/cards/card_soap.m4a"
+    },
+    "card_crayons": {
+      "label": "크레파스",
+      "kind": "object",
+      "tier": 1,
+      "image": "/art/cards/card_crayons.webp",
+      "audio": "/audio/cards/card_crayons.m4a"
+    },
+    "card_multitap_ok": {
+      "label": "플러그 두 개 멀티탭",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_multitap_ok.webp",
+      "audio": "/audio/cards/card_multitap_ok.m4a"
+    },
+    "card_multitap_overload": {
+      "label": "문어발 멀티탭",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_multitap_overload.webp",
+      "audio": "/audio/cards/card_multitap_overload.m4a"
+    },
+    "card_damaged_cord": {
+      "label": "벗겨진 전선",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_damaged_cord.webp",
+      "audio": "/audio/cards/card_damaged_cord.m4a"
+    },
+    "card_microwave_bowl": {
+      "label": "전자레인지 전용 그릇",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_microwave_bowl.webp",
+      "audio": "/audio/cards/card_microwave_bowl.m4a"
+    },
+    "card_foil": {
+      "label": "은박지",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_foil.webp",
+      "audio": "/audio/cards/card_foil.m4a"
+    },
+    "card_metal_spoon": {
+      "label": "금속 숟가락",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_metal_spoon.webp",
+      "audio": "/audio/cards/card_metal_spoon.m4a"
+    },
+    "card_small_pieces": {
+      "label": "작게 자른 떡",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_small_pieces.webp",
+      "audio": "/audio/cards/card_small_pieces.m4a"
+    },
+    "card_big_ricecake": {
+      "label": "큰 떡 한 덩이",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_big_ricecake.webp",
+      "audio": "/audio/cards/card_big_ricecake.m4a"
+    },
+    "card_candy_handful": {
+      "label": "사탕 한 줌",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_candy_handful.webp",
+      "audio": "/audio/cards/card_candy_handful.m4a"
+    },
+    "card_fridge": {
+      "label": "냉장고",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_fridge.webp",
+      "audio": "/audio/cards/card_fridge.m4a"
+    },
+    "card_warm_floor": {
+      "label": "따뜻한 방바닥",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_warm_floor.webp",
+      "audio": "/audio/cards/card_warm_floor.m4a"
+    },
+    "card_sunny_windowsill": {
+      "label": "햇볕 드는 창가",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_sunny_windowsill.webp",
+      "audio": "/audio/cards/card_sunny_windowsill.m4a"
+    },
+    "card_checkout_counter": {
+      "label": "계산대",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_checkout_counter.webp",
+      "audio": "/audio/cards/card_checkout_counter.m4a"
+    },
+    "card_store_door": {
+      "label": "가게 출입문",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_store_door.webp",
+      "audio": "/audio/cards/card_store_door.m4a"
+    },
+    "card_playground": {
+      "label": "놀이터",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_playground.webp",
+      "audio": "/audio/cards/card_playground.m4a"
+    },
+    "card_tree_shade": {
+      "label": "나무 그늘",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_tree_shade.webp",
+      "audio": "/audio/cards/card_tree_shade.m4a"
+    },
+    "card_sunny_playground": {
+      "label": "뙤약볕 운동장",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_sunny_playground.webp",
+      "audio": "/audio/cards/card_sunny_playground.m4a"
+    },
+    "card_parked_car": {
+      "label": "주차된 자동차",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_parked_car.webp",
+      "audio": "/audio/cards/card_parked_car.m4a"
+    },
+    "card_open_park": {
+      "label": "넓은 공원 잔디밭",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_open_park.webp",
+      "audio": "/audio/cards/card_open_park.m4a"
+    },
+    "card_wall_fence": {
+      "label": "담장 옆",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_wall_fence.webp",
+      "audio": "/audio/cards/card_wall_fence.m4a"
+    },
+    "card_utility_pole": {
+      "label": "전봇대",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_utility_pole.webp",
+      "audio": "/audio/cards/card_utility_pole.m4a"
+    },
+    "card_sidewalk": {
+      "label": "인도",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_sidewalk.webp",
+      "audio": "/audio/cards/card_sidewalk.m4a"
+    },
+    "card_roadway": {
+      "label": "차도",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_roadway.webp",
+      "audio": "/audio/cards/card_roadway.m4a"
+    },
+    "card_soda_can": {
+      "label": "탄산음료",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_soda_can.webp",
+      "audio": "/audio/cards/card_soda_can.m4a"
+    },
+    "card_milk_carton": {
+      "label": "우유",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_milk_carton.webp",
+      "audio": "/audio/cards/card_milk_carton.m4a"
+    },
+    "card_gauze": {
+      "label": "깨끗한 거즈",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_gauze.webp",
+      "audio": "/audio/cards/card_gauze.m4a"
+    },
+    "card_dirt": {
+      "label": "흙",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_dirt.webp",
+      "audio": "/audio/cards/card_dirt.m4a"
+    },
+    "card_flour": {
+      "label": "밀가루",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_flour.webp",
+      "audio": "/audio/cards/card_flour.m4a"
+    },
+    "card_high_ground": {
+      "label": "높은 언덕",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_high_ground.webp",
+      "audio": "/audio/cards/card_high_ground.m4a"
+    },
+    "card_swollen_stream": {
+      "label": "불어난 개울",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_swollen_stream.webp",
+      "audio": "/audio/cards/card_swollen_stream.m4a"
+    },
+    "card_underpass": {
+      "label": "지하차도",
+      "kind": "place",
+      "tier": 2,
+      "image": "/art/cards/card_underpass.webp",
+      "audio": "/audio/cards/card_underpass.m4a"
+    },
+    "card_swim_ring": {
+      "label": "튜브",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_swim_ring.webp",
+      "audio": "/audio/cards/card_swim_ring.m4a"
+    },
+    "card_rock": {
+      "label": "돌멩이",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_rock.webp",
+      "audio": "/audio/cards/card_rock.m4a"
+    },
+    "card_heavy_bag": {
+      "label": "무거운 가방",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_heavy_bag.webp",
+      "audio": "/audio/cards/card_heavy_bag.m4a"
+    },
+    "card_lukewarm_basin": {
+      "label": "미지근한 물 대야",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_lukewarm_basin.webp",
+      "audio": "/audio/cards/card_lukewarm_basin.m4a"
+    },
+    "card_heater_fire": {
+      "label": "난로 불",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_heater_fire.webp",
+      "audio": "/audio/cards/card_heater_fire.m4a"
+    },
+    "card_snowball": {
+      "label": "눈 뭉치",
+      "kind": "object",
+      "tier": 2,
+      "image": "/art/cards/card_snowball.webp",
+      "audio": "/audio/cards/card_snowball.m4a"
+    }
+  },
+  "facts": {
+    "LIFE-FOOD-01": {
+      "tier": 2,
+      "sceneCardId": "scene_LIFE-FOOD-01",
+      "modelingCardId": "model_LIFE-FOOD-01",
+      "picturableLevel": 2,
+      "level2Reason": "'냄새·소비기한'은 시각 사물로 구별 불가(같은 음식 그림)",
+      "correctShortPhrase": "이상한 냄새가 나면 먹지 않아요"
+    },
+    "LIFE-FOOD-02": {
+      "tier": 2,
+      "sceneCardId": "scene_LIFE-FOOD-02",
+      "modelingCardId": "model_LIFE-FOOD-02",
+      "picturableLevel": 1,
+      "questionShort": "김밥과 우유는 어디에 둘까요?",
+      "optionCards": [
+        {
+          "cardId": "card_fridge",
+          "label": "냉장고",
+          "correct": true
+        },
+        {
+          "cardId": "card_warm_floor",
+          "label": "따뜻한 방바닥",
+          "correct": false
+        },
+        {
+          "cardId": "card_sunny_windowsill",
+          "label": "햇볕 드는 창가",
+          "correct": false
+        }
+      ]
+    },
+    "LIFE-STORE-01": {
+      "tier": 2,
+      "sceneCardId": "scene_LIFE-STORE-01",
+      "modelingCardId": "model_LIFE-STORE-01",
+      "picturableLevel": 1,
+      "questionShort": "물건을 고른 뒤 어디로 갈까요?",
+      "optionCards": [
+        {
+          "cardId": "card_checkout_counter",
+          "label": "계산대",
+          "correct": true
+        },
+        {
+          "cardId": "card_store_door",
+          "label": "가게 출입문",
+          "correct": false
+        },
+        {
+          "cardId": "card_playground",
+          "label": "놀이터",
+          "correct": false
+        }
+      ]
+    },
+    "LIFE-STORE-02": {
+      "tier": 2,
+      "sceneCardId": "scene_LIFE-STORE-02",
+      "modelingCardId": "model_LIFE-STORE-02",
+      "picturableLevel": 2,
+      "level2Reason": "거스름돈·영수증 확인은 글자·숫자 읽기가 필요해 그림 카드에 글자 오염 위험",
+      "correctShortPhrase": "거스름돈과 물건을 챙겨요"
+    },
+    "LIFE-WASH-01": {
+      "tier": 1,
+      "sceneCardId": "scene_LIFE-WASH-01",
+      "modelingCardId": "model_LIFE-WASH-01",
+      "picturableLevel": 1,
+      "questionShort": "손을 씻을 때 무엇을 쓸까요?",
+      "optionCards": [
+        {
+          "cardId": "card_soap",
+          "label": "비누",
+          "correct": true
+        },
+        {
+          "cardId": "card_toothpaste",
+          "label": "치약",
+          "correct": false
+        },
+        {
+          "cardId": "card_crayons",
+          "label": "크레파스",
+          "correct": false
+        }
+      ]
+    },
+    "LIFE-WASH-02": {
+      "tier": 2,
+      "sceneCardId": "scene_LIFE-WASH-02",
+      "modelingCardId": "model_LIFE-WASH-02",
+      "picturableLevel": 2,
+      "level2Reason": "정답 중 '옷소매로 가리기'는 신체 동작이라 주인공 없는 카드로 표현 불가",
+      "correctShortPhrase": "휴지나 소매로 가려요"
+    },
+    "SAFE-BLEED-01": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-BLEED-01",
+      "modelingCardId": "model_SAFE-BLEED-01",
+      "picturableLevel": 2,
+      "level2Reason": "고개를 '앞으로/뒤로' 숙이는 자세 차이가 핵심인 신체 동작",
+      "correctShortPhrase": "고개를 앞으로 숙여요"
+    },
+    "SAFE-BLEED-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-BLEED-02",
+      "modelingCardId": "model_SAFE-BLEED-02",
+      "picturableLevel": 1,
+      "questionShort": "피가 날 때 무엇으로 누를까요?",
+      "optionCards": [
+        {
+          "cardId": "card_gauze",
+          "label": "깨끗한 거즈",
+          "correct": true
+        },
+        {
+          "cardId": "card_dirt",
+          "label": "흙",
+          "correct": false
+        },
+        {
+          "cardId": "card_flour",
+          "label": "밀가루",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-BURN-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-BURN-01",
+      "modelingCardId": "model_SAFE-BURN-01",
+      "picturableLevel": 1,
+      "questionShort": "데었을 때 무엇으로 식힐까요?",
+      "optionCards": [
+        {
+          "cardId": "card_running_tap",
+          "label": "흐르는 수돗물",
+          "correct": true
+        },
+        {
+          "cardId": "card_ice_cubes",
+          "label": "얼음",
+          "correct": false
+        },
+        {
+          "cardId": "card_toothpaste",
+          "label": "치약",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-BURN-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-BURN-02",
+      "modelingCardId": "model_SAFE-BURN-02",
+      "picturableLevel": 2,
+      "level2Reason": "'붙은 옷을 떼지 않기'는 하지 않는 행동이라 사물 카드로 표현 불가",
+      "correctShortPhrase": "옷 위로 시원한 물을 부어요"
+    },
+    "SAFE-CHEM-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-CHEM-01",
+      "modelingCardId": "model_SAFE-CHEM-01",
+      "picturableLevel": 2,
+      "level2Reason": "'만지지 않고 어른에게 맡기기'는 행동 선택이라 같은 약품병 그림으로는 구별 불가",
+      "correctShortPhrase": "만지지 않고 어른에게 말해요"
+    },
+    "SAFE-CHEM-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-CHEM-02",
+      "modelingCardId": "model_SAFE-CHEM-02",
+      "picturableLevel": 2,
+      "level2Reason": "'섞지 않기'는 하지 않는 행동이고 세제병 두 개 그림은 정답·오답이 같아짐",
+      "correctShortPhrase": "세제를 섞지 않아요"
+    },
+    "SAFE-CHOKE-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-CHOKE-01",
+      "modelingCardId": "model_SAFE-CHOKE-01",
+      "picturableLevel": 1,
+      "questionShort": "친구 목에 음식이 걸렸어요. 무엇이 필요할까요?",
+      "optionCards": [
+        {
+          "cardId": "card_phone_119",
+          "label": "119 전화",
+          "correct": true
+        },
+        {
+          "cardId": "card_water_cup",
+          "label": "물 한 컵",
+          "correct": false
+        },
+        {
+          "cardId": "card_rice_bowl",
+          "label": "밥그릇",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-CHOKE-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-CHOKE-02",
+      "modelingCardId": "model_SAFE-CHOKE-02",
+      "picturableLevel": 1,
+      "questionShort": "떡은 어떻게 먹을까요?",
+      "optionCards": [
+        {
+          "cardId": "card_small_pieces",
+          "label": "작게 자른 떡",
+          "correct": true
+        },
+        {
+          "cardId": "card_big_ricecake",
+          "label": "큰 떡 한 덩이",
+          "correct": false
+        },
+        {
+          "cardId": "card_candy_handful",
+          "label": "사탕 한 줌",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-COLD-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-COLD-01",
+      "modelingCardId": "model_SAFE-COLD-01",
+      "picturableLevel": 1,
+      "questionShort": "빙판길을 걸을 때 무엇을 낄까요?",
+      "optionCards": [
+        {
+          "cardId": "card_gloves",
+          "label": "장갑",
+          "correct": true
+        },
+        {
+          "cardId": "card_high_heels",
+          "label": "굽 높은 구두",
+          "correct": false
+        },
+        {
+          "cardId": "card_roller_skates",
+          "label": "롤러스케이트",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-COLD-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-COLD-02",
+      "modelingCardId": "model_SAFE-COLD-02",
+      "picturableLevel": 1,
+      "questionShort": "꽁꽁 언 손은 무엇으로 녹일까요?",
+      "optionCards": [
+        {
+          "cardId": "card_lukewarm_basin",
+          "label": "미지근한 물 대야",
+          "correct": true
+        },
+        {
+          "cardId": "card_heater_fire",
+          "label": "난로 불",
+          "correct": false
+        },
+        {
+          "cardId": "card_snowball",
+          "label": "눈 뭉치",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-ELEC-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-ELEC-01",
+      "modelingCardId": "model_SAFE-ELEC-01",
+      "picturableLevel": 1,
+      "questionShort": "플러그를 만지기 전에 무엇이 필요할까요?",
+      "optionCards": [
+        {
+          "cardId": "card_dry_towel",
+          "label": "마른 수건",
+          "correct": true
+        },
+        {
+          "cardId": "card_water_cup",
+          "label": "물 한 컵",
+          "correct": false
+        },
+        {
+          "cardId": "card_chopsticks",
+          "label": "젓가락",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-ELEC-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-ELEC-02",
+      "modelingCardId": "model_SAFE-ELEC-02",
+      "picturableLevel": 1,
+      "questionShort": "어떤 멀티탭이 안전할까요?",
+      "optionCards": [
+        {
+          "cardId": "card_multitap_ok",
+          "label": "플러그 두 개 멀티탭",
+          "correct": true
+        },
+        {
+          "cardId": "card_multitap_overload",
+          "label": "문어발 멀티탭",
+          "correct": false
+        },
+        {
+          "cardId": "card_damaged_cord",
+          "label": "벗겨진 전선",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-ELEV-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-ELEV-01",
+      "modelingCardId": "model_SAFE-ELEV-01",
+      "picturableLevel": 1,
+      "questionShort": "엘리베이터가 멈췄어요. 무엇을 누를까요?",
+      "optionCards": [
+        {
+          "cardId": "card_elevator_call_button",
+          "label": "비상호출 버튼",
+          "correct": true
+        },
+        {
+          "cardId": "card_elevator_door",
+          "label": "엘리베이터",
+          "correct": false
+        },
+        {
+          "cardId": "card_elevator_ceiling_hatch",
+          "label": "천장 뚜껑",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-ELEV-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-ELEV-02",
+      "modelingCardId": "model_SAFE-ELEV-02",
+      "picturableLevel": 2,
+      "level2Reason": "에스컬레이터 '서기 vs 걷기'는 동작 양태라 정지 그림으로 구별 불가",
+      "correctShortPhrase": "손잡이를 잡고 가만히 서요"
+    },
+    "SAFE-FIRE-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-FIRE-01",
+      "modelingCardId": "model_SAFE-FIRE-01",
+      "picturableLevel": 1,
+      "questionShort": "불이 났을 때 어디로 나갈까요?",
+      "optionCards": [
+        {
+          "cardId": "card_emergency_stairs",
+          "label": "비상 계단",
+          "correct": true
+        },
+        {
+          "cardId": "card_elevator_door",
+          "label": "엘리베이터",
+          "correct": false
+        },
+        {
+          "cardId": "card_closet",
+          "label": "옷장",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-FIRE-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-FIRE-02",
+      "modelingCardId": "model_SAFE-FIRE-02",
+      "picturableLevel": 2,
+      "level2Reason": "'불이야 외치기·알리기'는 말과 순서 행동이 핵심",
+      "correctShortPhrase": "불이야 외치고 나가요"
+    },
+    "SAFE-FLOOD-01": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-FLOOD-01",
+      "modelingCardId": "model_SAFE-FLOOD-01",
+      "picturableLevel": 1,
+      "questionShort": "비가 많이 와서 물이 불어나면 어디로 갈까요?",
+      "optionCards": [
+        {
+          "cardId": "card_high_ground",
+          "label": "높은 언덕",
+          "correct": true
+        },
+        {
+          "cardId": "card_swollen_stream",
+          "label": "불어난 개울",
+          "correct": false
+        },
+        {
+          "cardId": "card_underpass",
+          "label": "지하차도",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-FLOOD-02": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-FLOOD-02",
+      "modelingCardId": "model_SAFE-FLOOD-02",
+      "picturableLevel": 1,
+      "questionShort": "태풍이 올 때 어디에 있을까요?",
+      "optionCards": [
+        {
+          "cardId": "card_inner_room",
+          "label": "집 안쪽 방",
+          "correct": true
+        },
+        {
+          "cardId": "card_open_window",
+          "label": "열린 창문",
+          "correct": false
+        },
+        {
+          "cardId": "card_seawall",
+          "label": "바닷가 방파제",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-GAS-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-GAS-01",
+      "modelingCardId": "model_SAFE-GAS-01",
+      "picturableLevel": 1,
+      "questionShort": "가스 냄새가 나면 무엇을 할까요?",
+      "optionCards": [
+        {
+          "cardId": "card_open_window",
+          "label": "열린 창문",
+          "correct": true
+        },
+        {
+          "cardId": "card_light_switch",
+          "label": "전등 스위치",
+          "correct": false
+        },
+        {
+          "cardId": "card_lighter",
+          "label": "라이터",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-GAS-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-GAS-02",
+      "modelingCardId": "model_SAFE-GAS-02",
+      "picturableLevel": 2,
+      "level2Reason": "밸브 '열림/잠금' 상태는 작은 손잡이 각도 차이라 아동이 그림으로 구별하기 어려움",
+      "correctShortPhrase": "불을 끄고 밸브를 잠가요"
+    },
+    "SAFE-HEAT-01": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-HEAT-01",
+      "modelingCardId": "model_SAFE-HEAT-01",
+      "picturableLevel": 1,
+      "questionShort": "아주 더운 날 어디에서 쉴까요?",
+      "optionCards": [
+        {
+          "cardId": "card_tree_shade",
+          "label": "나무 그늘",
+          "correct": true
+        },
+        {
+          "cardId": "card_sunny_playground",
+          "label": "뙤약볕 운동장",
+          "correct": false
+        },
+        {
+          "cardId": "card_parked_car",
+          "label": "주차된 자동차",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-HEAT-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-HEAT-02",
+      "modelingCardId": "model_SAFE-HEAT-02",
+      "picturableLevel": 2,
+      "level2Reason": "응급 상황의 순서 행동(옮기기·알리기·119)이 핵심",
+      "correctShortPhrase": "시원한 곳에서 쉬고 어른에게 알려요"
+    },
+    "SAFE-KITCHEN-01": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-KITCHEN-01",
+      "modelingCardId": "model_SAFE-KITCHEN-01",
+      "picturableLevel": 1,
+      "questionShort": "전자레인지에 무엇을 넣을까요?",
+      "optionCards": [
+        {
+          "cardId": "card_microwave_bowl",
+          "label": "전자레인지 전용 그릇",
+          "correct": true
+        },
+        {
+          "cardId": "card_foil",
+          "label": "은박지",
+          "correct": false
+        },
+        {
+          "cardId": "card_metal_spoon",
+          "label": "금속 숟가락",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-KITCHEN-02": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-KITCHEN-02",
+      "modelingCardId": "model_SAFE-KITCHEN-02",
+      "picturableLevel": 2,
+      "level2Reason": "가위를 건네는 '방향'(손잡이 쪽)이 핵심이라 정지 사물 카드로는 정답·오답이 같은 가위 그림이 됨",
+      "correctShortPhrase": "손잡이 쪽을 내밀어요"
+    },
+    "SAFE-MED-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-MED-01",
+      "modelingCardId": "model_SAFE-MED-01",
+      "picturableLevel": 2,
+      "level2Reason": "'누구의 약인지·누가 확인했는지'는 그림 사물로 구별 불가(같은 알약 그림)",
+      "correctShortPhrase": "어른이 준 약만 먹어요"
+    },
+    "SAFE-MED-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-MED-02",
+      "modelingCardId": "model_SAFE-MED-02",
+      "picturableLevel": 1,
+      "questionShort": "약은 무엇과 함께 먹을까요?",
+      "optionCards": [
+        {
+          "cardId": "card_water_cup",
+          "label": "물 한 컵",
+          "correct": true
+        },
+        {
+          "cardId": "card_soda_can",
+          "label": "탄산음료",
+          "correct": false
+        },
+        {
+          "cardId": "card_milk_carton",
+          "label": "우유",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-QUAKE-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-QUAKE-01",
+      "modelingCardId": "model_SAFE-QUAKE-01",
+      "picturableLevel": 1,
+      "questionShort": "지진으로 흔들릴 때 어디로 들어갈까요?",
+      "optionCards": [
+        {
+          "cardId": "card_sturdy_table",
+          "label": "튼튼한 탁자",
+          "correct": true
+        },
+        {
+          "cardId": "card_glass_window",
+          "label": "유리 창문",
+          "correct": false
+        },
+        {
+          "cardId": "card_elevator_door",
+          "label": "엘리베이터",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-QUAKE-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-QUAKE-02",
+      "modelingCardId": "model_SAFE-QUAKE-02",
+      "picturableLevel": 1,
+      "questionShort": "밖에서 지진이 나면 어디로 갈까요?",
+      "optionCards": [
+        {
+          "cardId": "card_open_park",
+          "label": "넓은 공원 잔디밭",
+          "correct": true
+        },
+        {
+          "cardId": "card_wall_fence",
+          "label": "담장 옆",
+          "correct": false
+        },
+        {
+          "cardId": "card_utility_pole",
+          "label": "전봇대",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-STRANGER-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-STRANGER-01",
+      "modelingCardId": "model_SAFE-STRANGER-01",
+      "picturableLevel": 2,
+      "level2Reason": "정답이 '직원·경찰에게 말하기'로 사람이 필요하고, 주인공 없는 카드 규격과 충돌",
+      "correctShortPhrase": "그 자리에서 직원에게 말해요"
+    },
+    "SAFE-STRANGER-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-STRANGER-02",
+      "modelingCardId": "model_SAFE-STRANGER-02",
+      "picturableLevel": 2,
+      "level2Reason": "'안 돼요 외치며 거절'은 말과 행동이 핵심",
+      "correctShortPhrase": "따라가지 않고 크게 거절해요"
+    },
+    "SAFE-TRAFFIC-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-TRAFFIC-01",
+      "modelingCardId": "model_SAFE-TRAFFIC-01",
+      "picturableLevel": 2,
+      "level2Reason": "'멈춰서 좌우 확인 후 손 들고 건너기'는 시간 순서 행동이라 사물 카드로 구별 불가",
+      "correctShortPhrase": "차가 멈춘 걸 보고 건너요"
+    },
+    "SAFE-TRAFFIC-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-TRAFFIC-02",
+      "modelingCardId": "model_SAFE-TRAFFIC-02",
+      "picturableLevel": 1,
+      "questionShort": "길을 걸을 때 어디로 걸을까요?",
+      "optionCards": [
+        {
+          "cardId": "card_sidewalk",
+          "label": "인도",
+          "correct": true
+        },
+        {
+          "cardId": "card_roadway",
+          "label": "차도",
+          "correct": false
+        },
+        {
+          "cardId": "card_parked_car",
+          "label": "주차된 자동차",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-WATER-01": {
+      "tier": 1,
+      "sceneCardId": "scene_SAFE-WATER-01",
+      "modelingCardId": "model_SAFE-WATER-01",
+      "picturableLevel": 1,
+      "questionShort": "물놀이 전에 무엇을 입을까요?",
+      "optionCards": [
+        {
+          "cardId": "card_life_vest",
+          "label": "구명조끼",
+          "correct": true
+        },
+        {
+          "cardId": "card_winter_coat",
+          "label": "겨울 외투",
+          "correct": false
+        },
+        {
+          "cardId": "card_umbrella",
+          "label": "우산",
+          "correct": false
+        }
+      ]
+    },
+    "SAFE-WATER-02": {
+      "tier": 2,
+      "sceneCardId": "scene_SAFE-WATER-02",
+      "modelingCardId": "model_SAFE-WATER-02",
+      "picturableLevel": 1,
+      "questionShort": "물에 빠진 사람에게 무엇을 던질까요?",
+      "optionCards": [
+        {
+          "cardId": "card_swim_ring",
+          "label": "튜브",
+          "correct": true
+        },
+        {
+          "cardId": "card_rock",
+          "label": "돌멩이",
+          "correct": false
+        },
+        {
+          "cardId": "card_heavy_bag",
+          "label": "무거운 가방",
+          "correct": false
+        }
+      ]
+    }
+  },
+  "summary": {
+    "level1": 24,
+    "level2": 16,
+    "tier1Facts": 16,
+    "tier1Cards": 28,
+    "cardsTotal": 65
+  }
+}

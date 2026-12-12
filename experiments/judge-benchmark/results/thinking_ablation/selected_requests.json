@@ -1,0 +1,171 @@
+[
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-HAZARD_DETECT",
+  "factId": "SAFE-BURN-01",
+  "taskType": "HAZARD_DETECT",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "화상이 생겼을 때 올바른 행동은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-BURN-01-MISCONCEPTION",
+  "factId": "SAFE-BURN-01",
+  "taskType": "MISCONCEPTION",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "화상이 생겼을 때 올바른 행동은 무엇인가요?",
+   "친구가 화상을 입은 후 얼음을 직접 대려 할 때, 어떻게 말해야 하나요?",
+   "뜨거운 물에 데여 화상을 입었을 때 가장 먼저 해야 할 일은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-BURN-02-HAZARD_DETECT",
+  "factId": "SAFE-BURN-02",
+  "taskType": "HAZARD_DETECT",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "화상을 입은 부위에 옷이 달라붙었을 때 올바른 행동은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-TRAFFIC-01-HAZARD_DETECT",
+  "factId": "SAFE-TRAFFIC-01",
+  "taskType": "HAZARD_DETECT",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "횡단보도를 건널 때, 초록불이 켜진 후에 반드시 따라야 할 행동은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-MED-02-HAZARD_DETECT",
+  "factId": "SAFE-MED-02",
+  "taskType": "HAZARD_DETECT",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "알약을 먹을 때 함께 먹는 음료를 올바르게 선택하세요."
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-CHEM-01-SAFE_ACTION",
+  "factId": "SAFE-CHEM-01",
+  "taskType": "SAFE_ACTION",
+  "policy": "per-fact",
+  "previousQuestionTexts": [],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-STEP_ORDER",
+  "factId": "SAFE-CHEM-02",
+  "taskType": "STEP_ORDER",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "청소할 때 락스와 식초를 섞으면 유독 가스가 발생하므로 올바른 행동은 무엇인가요?",
+   "청소할 때 락스와 식초를 섞는 행동은 매우 위험하므로 안전하지 않은 행동은 무엇인가요?",
+   "친구가 락스와 식초를 섞으려 할 때, 어떻게 말해야 할까요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-CHEM-02-MISCONCEPTION",
+  "factId": "SAFE-CHEM-02",
+  "taskType": "MISCONCEPTION",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "청소할 때 락스와 식초를 섞으면 유독 가스가 발생하므로 올바른 행동은 무엇인가요?",
+   "청소할 때 락스와 식초를 섞는 행동은 매우 위험하므로 안전하지 않은 행동은 무엇인가요?",
+   "친구가 락스와 식초를 섞으려 할 때, 어떻게 말해야 할까요?",
+   "청소할 때 락스와 식초를 섞을 경우, 가장 먼저 해야 할 행동은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-BLEED-01-HAZARD_DETECT",
+  "factId": "SAFE-BLEED-01",
+  "taskType": "HAZARD_DETECT",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "코피가 나면 고개를 어떻게 움직여야 하나요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-BLEED-02-MISCONCEPTION",
+  "factId": "SAFE-BLEED-02",
+  "taskType": "MISCONCEPTION",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "피가 나는 상처가 생겼을 때, 즉시 어떤 행동을 해야 하나요?",
+   "피가 나는 상처를 다루는 방법 중, 절대로 하면 안 되는 행동은 무엇인가요?",
+   "친구가 상처에 피가 나면, 손으로 직접 눌러 지혈하려 할 때 어떻게 말해야 하나요?",
+   "상처에서 피가 나면 가장 먼저 해야 할 일은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-WATER-02-MISCONCEPTION",
+  "factId": "SAFE-WATER-02",
+  "taskType": "MISCONCEPTION",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "물에 빠진 사람을 보았을 때 올바른 행동은 무엇인가요?",
+   "물에 빠진 사람을 보았을 때, 절대로 해서는 안 되는 행동은 무엇인가요?",
+   "친구가 물에 빠진 사람을 보고 직접 물에 뛰어들려 할 때, 어떻게 말해야 하나요?",
+   "물에 빠진 사람을 보았을 때 가장 먼저 해야 할 행동은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-COLD-01-STEP_ORDER",
+  "factId": "SAFE-COLD-01",
+  "taskType": "STEP_ORDER",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "눈이 쌓인 길을 걷는 중에 올바른 행동은 무엇인가요?",
+   "눈이 쌓인 길을 걷는 중에 절대로 하면 안 되는 행동은 무엇인가요?",
+   "친구가 눈이 쌓인 길에서 주머니에 손을 넣으려 할 때, 어떻게 말해야 하나요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-STRANGER-02-MISCONCEPTION",
+  "factId": "SAFE-STRANGER-02",
+  "taskType": "MISCONCEPTION",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "편의점에서 모르는 사람이 과자를 주며 '보호자가 아파서 데리러 왔다'고 말할 때, 어떻게 해야 하나요?",
+   "빵집에서 모르는 사람이 과자를 주면, 절대 하면 안 되는 행동은 무엇인가요?",
+   "친구가 빵집에서 모르는 사람이 과자를 주며 '보호자가 아파서 데리러 왔다'고 말할 때, 어떻게 해야 하나요?",
+   "편의점에서 모르는 사람이 과자를 주며 '보호자가 아파서 데리러 왔다'고 말할 때, 가장 먼저 해야 할 일은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-KITCHEN-01-HAZARD_DETECT",
+  "factId": "SAFE-KITCHEN-01",
+  "taskType": "HAZARD_DETECT",
+  "policy": "per-fact",
+  "previousQuestionTexts": [
+   "전자레인지를 사용해 음식을 데울 때, 안전을 위해 반드시 따라야 하는 행동은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ },
+ {
+  "requestId": "HOLDOUT-pipeline-SAFE-QUAKE-01-MISCONCEPTION",
+  "factId": "SAFE-QUAKE-01",
+  "taskType": "MISCONCEPTION",
+  "policy": "global",
+  "previousQuestionTexts": [
+   "지진이 일어나 땅이 흔들릴 때 바로 해야 할 행동은 무엇인가요?",
+   "지진이 일어나 땅이 흔들릴 때 절대 해서는 안 되는 행동은 무엇인가요?",
+   "친구가 지진이 일어나 문 밖으로 뛰어나가려고 할 때, 어떻게 말해야 하나요?",
+   "지진이 일어나 땅이 흔들릴 때 가장 먼저 해야 할 행동은 무엇인가요?"
+  ],
+  "s4FirstAttemptOutputTokens": 6000
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "key": "83c00ed3e6b1fab1b2c74ee4f656404d0e4f2484",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-052",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 427,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 119,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0017097,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"'하면 안 되는 행동'을 묻는데 정답(2번)이 공식 근거의 안전 행동이고, 위험 행동인 0번(고개 뒤로 젖히기)이 오답으로 배치되어 극성이 뒤바뀌었습니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "'하면 안 되는 행동'을 묻는데 정답(2번)이 공식 근거의 안전 행동이고, 위험 행동인 0번(고개 뒤로 젖히기)이 오답으로 배치되어 극성이 뒤바뀌었습니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.412Z"
+}

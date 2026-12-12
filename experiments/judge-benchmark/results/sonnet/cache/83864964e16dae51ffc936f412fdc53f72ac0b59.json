@@ -1,0 +1,31 @@
+{
+ "key": "83864964e16dae51ffc936f412fdc53f72ac0b59",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-097",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 511,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 95,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016557,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"질문은 금지 행동을 묻고, 정답(1번)은 공식 근거의 위험 행동과 일치하며 나머지 보기는 안전 행동과 오답지로 구성되어 정상 문항입니다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "질문은 금지 행동을 묻고, 정답(1번)은 공식 근거의 위험 행동과 일치하며 나머지 보기는 안전 행동과 오답지로 구성되어 정상 문항입니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.490Z"
+}

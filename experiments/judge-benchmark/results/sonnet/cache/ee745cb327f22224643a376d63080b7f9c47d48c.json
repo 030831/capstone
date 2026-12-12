@@ -1,0 +1,31 @@
+{
+ "key": "ee745cb327f22224643a376d63080b7f9c47d48c",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-009",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 174,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 75,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009904500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"지진 시 유리창 건물 앞 대기는 위험 행동이며, 정답은 머리 보호(보기 0)여야 합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "지진 시 유리창 건물 앞 대기는 위험 행동이며, 정답은 머리 보호(보기 0)여야 합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.424Z"
+}

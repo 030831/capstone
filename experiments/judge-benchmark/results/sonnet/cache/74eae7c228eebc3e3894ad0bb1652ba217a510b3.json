@@ -1,0 +1,31 @@
+{
+ "key": "74eae7c228eebc3e3894ad0bb1652ba217a510b3",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-120",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 277,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0012124500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(1)은 날 끝을 상대방 쪽으로 향하지 않고 손잡이를 내미는 올바른 가위 전달법으로 안전 수칙에 부합한다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(1)은 날 끝을 상대방 쪽으로 향하지 않고 손잡이를 내미는 올바른 가위 전달법으로 안전 수칙에 부합한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.030Z"
+}

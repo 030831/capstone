@@ -1,0 +1,802 @@
+[
+  {
+    "id": "apple",
+    "ko": "사과",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a red apple"
+  },
+  {
+    "id": "tangerine",
+    "ko": "귤",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": "tangerine.webp",
+    "en": "a tangerine"
+  },
+  {
+    "id": "banana",
+    "ko": "바나나",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a single yellow banana"
+  },
+  {
+    "id": "strawberry",
+    "ko": "딸기",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a single strawberry"
+  },
+  {
+    "id": "watermelon",
+    "ko": "수박",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a whole watermelon"
+  },
+  {
+    "id": "peach",
+    "ko": "복숭아",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a peach"
+  },
+  {
+    "id": "lemon",
+    "ko": "레몬",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a lemon"
+  },
+  {
+    "id": "carrot",
+    "ko": "당근",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a carrot"
+  },
+  {
+    "id": "tomato",
+    "ko": "토마토",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a tomato"
+  },
+  {
+    "id": "potato",
+    "ko": "감자",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a potato"
+  },
+  {
+    "id": "corn",
+    "ko": "옥수수",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "an ear of corn"
+  },
+  {
+    "id": "eggplant",
+    "ko": "가지",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "an eggplant"
+  },
+  {
+    "id": "cucumber",
+    "ko": "오이",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a cucumber"
+  },
+  {
+    "id": "pumpkin",
+    "ko": "호박",
+    "category": "과일·채소",
+    "unit": "개",
+    "art": null,
+    "en": "a pumpkin"
+  },
+  {
+    "id": "bread",
+    "ko": "빵",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "a bread roll"
+  },
+  {
+    "id": "donut",
+    "ko": "도넛",
+    "category": "음식",
+    "unit": "개",
+    "art": "donut.webp",
+    "en": "a donut"
+  },
+  {
+    "id": "cookie",
+    "ko": "쿠키",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "a round cookie"
+  },
+  {
+    "id": "candy",
+    "ko": "사탕",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "a wrapped candy"
+  },
+  {
+    "id": "egg",
+    "ko": "달걀",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "an egg"
+  },
+  {
+    "id": "dumpling",
+    "ko": "만두",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "a dumpling"
+  },
+  {
+    "id": "cupcake",
+    "ko": "컵케이크",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "a cupcake"
+  },
+  {
+    "id": "icecream",
+    "ko": "아이스크림",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "an ice cream cone"
+  },
+  {
+    "id": "hamburger",
+    "ko": "햄버거",
+    "category": "음식",
+    "unit": "개",
+    "art": null,
+    "en": "a hamburger"
+  },
+  {
+    "id": "kimbap",
+    "ko": "삼각김밥",
+    "category": "음식",
+    "unit": "개",
+    "art": "kimbap.webp",
+    "en": "a triangle rice ball wrapped in seaweed"
+  },
+  {
+    "id": "can",
+    "ko": "음료수",
+    "category": "음식",
+    "unit": "개",
+    "art": "juice.webp",
+    "en": "a juice can with no label text"
+  },
+  {
+    "id": "cupnoodle",
+    "ko": "컵라면",
+    "category": "음식",
+    "unit": "개",
+    "art": "cupnoodle.webp",
+    "en": "a cup noodle with no label text"
+  },
+  {
+    "id": "puppy",
+    "ko": "강아지",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a puppy"
+  },
+  {
+    "id": "cat",
+    "ko": "고양이",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a cat"
+  },
+  {
+    "id": "rabbit",
+    "ko": "토끼",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a rabbit"
+  },
+  {
+    "id": "bear",
+    "ko": "곰",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a bear"
+  },
+  {
+    "id": "chicken",
+    "ko": "닭",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a chicken"
+  },
+  {
+    "id": "duck",
+    "ko": "오리",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a duck"
+  },
+  {
+    "id": "pig",
+    "ko": "돼지",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a pig"
+  },
+  {
+    "id": "cow",
+    "ko": "소",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a cow"
+  },
+  {
+    "id": "fish",
+    "ko": "물고기",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a fish"
+  },
+  {
+    "id": "bird",
+    "ko": "새",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a small bird"
+  },
+  {
+    "id": "butterfly",
+    "ko": "나비",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a butterfly"
+  },
+  {
+    "id": "turtle",
+    "ko": "거북이",
+    "category": "동물",
+    "unit": "마리",
+    "art": null,
+    "en": "a turtle"
+  },
+  {
+    "id": "car",
+    "ko": "자동차",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a car"
+  },
+  {
+    "id": "bus",
+    "ko": "버스",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a bus with no text"
+  },
+  {
+    "id": "train",
+    "ko": "기차",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a train engine"
+  },
+  {
+    "id": "airplane",
+    "ko": "비행기",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "an airplane"
+  },
+  {
+    "id": "boat",
+    "ko": "보트",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a small boat"
+  },
+  {
+    "id": "bicycle",
+    "ko": "자전거",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a bicycle"
+  },
+  {
+    "id": "truck",
+    "ko": "트럭",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a truck with no text"
+  },
+  {
+    "id": "taxi",
+    "ko": "택시",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a taxi with no text"
+  },
+  {
+    "id": "helicopter",
+    "ko": "헬리콥터",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a helicopter"
+  },
+  {
+    "id": "motorcycle",
+    "ko": "오토바이",
+    "category": "탈것",
+    "unit": "대",
+    "art": null,
+    "en": "a motorcycle"
+  },
+  {
+    "id": "pencil",
+    "ko": "연필",
+    "category": "학용품",
+    "unit": "자루",
+    "art": "pencil.webp",
+    "en": "a pencil"
+  },
+  {
+    "id": "colorpencil",
+    "ko": "색연필",
+    "category": "학용품",
+    "unit": "자루",
+    "art": null,
+    "en": "a colored pencil"
+  },
+  {
+    "id": "crayon",
+    "ko": "크레파스",
+    "category": "학용품",
+    "unit": "개",
+    "art": null,
+    "en": "a crayon with no label"
+  },
+  {
+    "id": "eraser",
+    "ko": "지우개",
+    "category": "학용품",
+    "unit": "개",
+    "art": null,
+    "en": "an eraser with no text"
+  },
+  {
+    "id": "ruler",
+    "ko": "자",
+    "category": "학용품",
+    "unit": "개",
+    "art": null,
+    "en": "a plain ruler with no numbers"
+  },
+  {
+    "id": "notebook",
+    "ko": "공책",
+    "category": "학용품",
+    "unit": "권",
+    "art": null,
+    "en": "a notebook with a blank cover"
+  },
+  {
+    "id": "book",
+    "ko": "책",
+    "category": "학용품",
+    "unit": "권",
+    "art": null,
+    "en": "a closed book with a blank cover"
+  },
+  {
+    "id": "schoolbag",
+    "ko": "가방",
+    "category": "학용품",
+    "unit": "개",
+    "art": null,
+    "en": "a school backpack"
+  },
+  {
+    "id": "pencilcase",
+    "ko": "필통",
+    "category": "학용품",
+    "unit": "개",
+    "art": null,
+    "en": "a pencil case"
+  },
+  {
+    "id": "gluestick",
+    "ko": "딱풀",
+    "category": "학용품",
+    "unit": "개",
+    "art": null,
+    "en": "a glue stick with no label"
+  },
+  {
+    "id": "cup",
+    "ko": "컵",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a cup"
+  },
+  {
+    "id": "spoon",
+    "ko": "숟가락",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a spoon"
+  },
+  {
+    "id": "fork",
+    "ko": "포크",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a fork"
+  },
+  {
+    "id": "dish",
+    "ko": "접시",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "an empty plate"
+  },
+  {
+    "id": "toothbrush",
+    "ko": "칫솔",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a toothbrush"
+  },
+  {
+    "id": "soap",
+    "ko": "비누",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a bar of soap"
+  },
+  {
+    "id": "umbrella",
+    "ko": "우산",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "an open umbrella"
+  },
+  {
+    "id": "bowl",
+    "ko": "그릇",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "an empty bowl"
+  },
+  {
+    "id": "chair",
+    "ko": "의자",
+    "category": "생활용품",
+    "unit": "개",
+    "art": "chair.webp",
+    "en": "a chair"
+  },
+  {
+    "id": "key",
+    "ko": "열쇠",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a key"
+  },
+  {
+    "id": "phone",
+    "ko": "전화기",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a telephone with no numbers"
+  },
+  {
+    "id": "comb",
+    "ko": "빗",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a comb"
+  },
+  {
+    "id": "pot",
+    "ko": "냄비",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a cooking pot"
+  },
+  {
+    "id": "pillow",
+    "ko": "베개",
+    "category": "생활용품",
+    "unit": "개",
+    "art": null,
+    "en": "a pillow"
+  },
+  {
+    "id": "hat",
+    "ko": "모자",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a hat"
+  },
+  {
+    "id": "tshirt",
+    "ko": "티셔츠",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a plain t-shirt"
+  },
+  {
+    "id": "pants",
+    "ko": "바지",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a pair of trousers drawn as one item"
+  },
+  {
+    "id": "skirt",
+    "ko": "치마",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a skirt"
+  },
+  {
+    "id": "scarf",
+    "ko": "목도리",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a scarf"
+  },
+  {
+    "id": "button",
+    "ko": "단추",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a round button"
+  },
+  {
+    "id": "ribbon",
+    "ko": "리본",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a ribbon bow"
+  },
+  {
+    "id": "ring",
+    "ko": "반지",
+    "category": "옷과 꾸밈",
+    "unit": "개",
+    "art": null,
+    "en": "a ring"
+  },
+  {
+    "id": "ball",
+    "ko": "공",
+    "category": "장난감",
+    "unit": "개",
+    "art": "ball.webp",
+    "en": "a ball"
+  },
+  {
+    "id": "balloon",
+    "ko": "풍선",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a balloon"
+  },
+  {
+    "id": "block",
+    "ko": "블록",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a toy block with no letters"
+  },
+  {
+    "id": "doll",
+    "ko": "인형",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a teddy bear doll"
+  },
+  {
+    "id": "robot",
+    "ko": "로봇",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a toy robot"
+  },
+  {
+    "id": "spinningtop",
+    "ko": "팽이",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a spinning top"
+  },
+  {
+    "id": "kite",
+    "ko": "연",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a kite"
+  },
+  {
+    "id": "drum",
+    "ko": "북",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a toy drum"
+  },
+  {
+    "id": "yoyo",
+    "ko": "요요",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a yo-yo"
+  },
+  {
+    "id": "paperboat",
+    "ko": "종이배",
+    "category": "장난감",
+    "unit": "개",
+    "art": null,
+    "en": "a paper boat"
+  },
+  {
+    "id": "flower",
+    "ko": "꽃",
+    "category": "자연",
+    "unit": "송이",
+    "art": null,
+    "en": "a flower"
+  },
+  {
+    "id": "tree",
+    "ko": "나무",
+    "category": "자연",
+    "unit": "그루",
+    "art": null,
+    "en": "a tree"
+  },
+  {
+    "id": "leaf",
+    "ko": "나뭇잎",
+    "category": "자연",
+    "unit": "장",
+    "art": null,
+    "en": "a leaf"
+  },
+  {
+    "id": "star",
+    "ko": "별",
+    "category": "자연",
+    "unit": "개",
+    "art": null,
+    "en": "a star shape"
+  },
+  {
+    "id": "cloud",
+    "ko": "구름",
+    "category": "자연",
+    "unit": "개",
+    "art": null,
+    "en": "a cloud"
+  },
+  {
+    "id": "stone",
+    "ko": "돌",
+    "category": "자연",
+    "unit": "개",
+    "art": null,
+    "en": "a stone"
+  },
+  {
+    "id": "shell",
+    "ko": "조개",
+    "category": "자연",
+    "unit": "개",
+    "art": null,
+    "en": "a seashell"
+  },
+  {
+    "id": "snowman",
+    "ko": "눈사람",
+    "category": "자연",
+    "unit": "개",
+    "art": null,
+    "en": "a snowman"
+  },
+  {
+    "id": "mushroom",
+    "ko": "버섯",
+    "category": "자연",
+    "unit": "개",
+    "art": null,
+    "en": "a mushroom"
+  },
+  {
+    "id": "acorn",
+    "ko": "도토리",
+    "category": "자연",
+    "unit": "개",
+    "art": null,
+    "en": "an acorn"
+  }
+]

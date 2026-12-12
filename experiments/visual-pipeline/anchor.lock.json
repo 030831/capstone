@@ -1,0 +1,44 @@
+{
+  "cardId": "anchor",
+  "file": "out/anchor/anchor_mustard_4.png",
+  "sha256": "490149e80a7de5794945e556f8b40d70fd7da6d09fcf129c98278bf67186fa5b",
+  "resolution": [
+    1024,
+    1024
+  ],
+  "outfit": "mustard",
+  "seed": 507202034,
+  "stylePrompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark.",
+  "anchorPrompt": "Warm children's picture-book illustration, clean thin dark-brown outlines, flat soft pastel colors with simple cel shading, friendly, calm and tidy, bright even lighting, no photorealism. Absolutely no text, no letters, no numbers, no words, no signs with writing, no logos, no watermark. Full-body front view of a friendly Korean elementary school child about 8 years old with short neat black hair, a calm relaxed neutral face with a gentle closed-mouth expression, wearing a plain solid warm mustard-amber long-sleeve t-shirt with no pattern, plain dark gray long pants and plain white sneakers, no hat, no bag, no accessories, standing upright facing the viewer with both arms hanging naturally slightly away from the body. The whole body from head to shoes is visible, centered, on a plain pure white background, soft small contact shadow, nothing else in the frame.",
+  "selection": {
+    "stage1": "8/8 후보 필터 통과(OCR 0, 인물 1명, 키 비율 0.65~0.92, 여백 4% 이상, 흰 테두리 균일)",
+    "probeScores": {
+      "anchor_mustard_1": {
+        "probe_pass_rate": 1.0,
+        "mean_color_torso_cos": 0.9783,
+        "mean_clip_person_cos": 0.8988,
+        "score": 1.9385
+      },
+      "anchor_mustard_4": {
+        "probe_pass_rate": 1.0,
+        "mean_color_torso_cos": 0.9957,
+        "mean_clip_person_cos": 0.9209,
+        "score": 1.9583
+      },
+      "anchor_mustard_3": {
+        "probe_pass_rate": 0.333,
+        "mean_color_torso_cos": 0.4143,
+        "mean_clip_person_cos": 0.9034,
+        "score": 0.9922
+      },
+      "anchor_mustard_2": {
+        "probe_pass_rate": 0.667,
+        "mean_color_torso_cos": 0.96,
+        "mean_clip_person_cos": 0.9261,
+        "score": 1.6097
+      }
+    },
+    "finalJudge": "fable-worker(Claude Fable 5.2) 멀티모달 판독 2026-12-10: anchor_mustard_4 1위 — 원본·프로브 손가락 기형 없음, 탁자 다리 온전, 머리 모양·의상 유지. 원본 옅은 미소는 프롬프트로 억제."
+  },
+  "rule": "이후 모든 편집은 이 원본 파일 1개만 <image1>로 참조한다(생성물 재참조 다세대 편집 금지)."
+}

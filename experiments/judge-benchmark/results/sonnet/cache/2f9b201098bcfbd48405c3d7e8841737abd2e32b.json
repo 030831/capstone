@@ -1,0 +1,31 @@
+{
+ "key": "2f9b201098bcfbd48405c3d7e8841737abd2e32b",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-002",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 194,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 75,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00102045,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"엘리베이터 탑승(보기0)도 지진 시 절대 금지 행동으로, 정답 후보가 2개 이상 존재한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "엘리베이터 탑승(보기0)도 지진 시 절대 금지 행동으로, 정답 후보가 2개 이상 존재한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.419Z"
+}

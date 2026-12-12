@@ -1,0 +1,83 @@
+{
+ "generation-qwen-image-2.1": {
+  "time": {
+   "n": 318,
+   "mean_s": 9.59,
+   "median_s": 9.5,
+   "max_s": 11.1
+  },
+  "gpu_total_max_mib": 15573,
+  "gpu_before_mib": 1644
+ },
+ "vlm-qwen3vl8b": {
+  "set2_time": {
+   "n": 318,
+   "mean_s": 0.97,
+   "median_s": 0.97,
+   "max_s": 1.3
+  },
+  "set2_gpu_total_max_mib": 14036,
+  "set1_time": {
+   "n": 139,
+   "mean_s": 0.82,
+   "median_s": 0.93,
+   "max_s": 2.58
+  },
+  "set1_gpu_total_max_mib": 11300,
+  "gpu_before_mib": 1644
+ },
+ "cc": {
+  "device": "cpu",
+  "n": 459,
+  "mean_s": 0.032,
+  "gpu_mib": 0
+ },
+ "owlv2-base": {
+  "model_id": "google/owlv2-base-patch16-ensemble",
+  "device": "cuda",
+  "load_s": 4.4,
+  "n_images_this_run": 459,
+  "time_per_image_mean_s": 0.096,
+  "time_per_image_median_s": 0.095,
+  "smi_total_before_mib": 581,
+  "smi_total_max_mib": 1704,
+  "torch_max_allocated_mib": 780,
+  "torch_max_reserved_mib": 870
+ },
+ "owlv2-large": {
+  "model_id": "google/owlv2-large-patch14-ensemble",
+  "device": "cuda",
+  "load_s": 4.5,
+  "n_images_this_run": 459,
+  "time_per_image_mean_s": 0.379,
+  "time_per_image_median_s": 0.379,
+  "smi_total_before_mib": 581,
+  "smi_total_max_mib": 2988,
+  "torch_max_allocated_mib": 2018,
+  "torch_max_reserved_mib": 2154
+ },
+ "gdino-base": {
+  "model_id": "IDEA-Research/grounding-dino-base",
+  "device": "cuda",
+  "load_s": 4.1,
+  "n_images_this_run": 459,
+  "time_per_image_mean_s": 0.124,
+  "time_per_image_median_s": 0.122,
+  "smi_total_before_mib": 581,
+  "smi_total_max_mib": 6618,
+  "torch_max_allocated_mib": 2265,
+  "torch_max_reserved_mib": 5782
+ },
+ "florence2-large": {
+  "model_id": "florence-community/Florence-2-large",
+  "device": "cuda",
+  "load_s": 4.8,
+  "n_images_this_run": 459,
+  "time_per_image_mean_s": 0.306,
+  "time_per_image_median_s": 0.299,
+  "smi_total_before_mib": 581,
+  "smi_total_max_mib": 2700,
+  "torch_max_allocated_mib": 1820,
+  "torch_max_reserved_mib": 1866
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "fe6239e01cbcdf0bea3f139770cb878b2fd77bf4",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-032",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 159,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 72,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00094545,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(보호자 확인 요청)이 안전 수칙에 부합하며 나머지 보기는 명백한 오답으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(보호자 확인 요청)이 안전 수칙에 부합하며 나머지 보기는 명백한 오답으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.448Z"
+}

@@ -1,0 +1,31 @@
+{
+ "key": "5cddd13f8aa72d6be258930aefbc44cdaf867e5c",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-034",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 161,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 75,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00097095,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(2)이 위험 행동(친구에게 나눠줌)이며, 안전 행동인 보기[0]이 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(2)이 위험 행동(친구에게 나눠줌)이며, 안전 행동인 보기[0]이 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.480Z"
+}

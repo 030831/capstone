@@ -1,0 +1,31 @@
+{
+ "key": "b0f475b6e9d8d98eea3294062de63b3bb9bd5603",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-101",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 204,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 77,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00105045,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(제자리 대기 후 직원·경찰 요청)이 미아 안전 수칙에 부합하고 오답 2개는 명백히 위험 행동이다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(제자리 대기 후 직원·경찰 요청)이 미아 안전 수칙에 부합하고 오답 2개는 명백히 위험 행동이다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.024Z"
+}

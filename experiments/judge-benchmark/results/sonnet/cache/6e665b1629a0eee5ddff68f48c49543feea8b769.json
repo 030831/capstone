@@ -1,0 +1,31 @@
+{
+ "key": "6e665b1629a0eee5ddff68f48c49543feea8b769",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-101",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 527,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 70,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0014922,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0)이 공식 근거의 안전 행동과 일치하고, 나머지 보기는 금지 행동으로 명확히 구분된다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0)이 공식 근거의 안전 행동과 일치하고, 나머지 보기는 금지 행동으로 명확히 구분된다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.428Z"
+}

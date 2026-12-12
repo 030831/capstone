@@ -1,0 +1,31 @@
+{
+ "key": "2fd6701e328858570d27fb36e6c06c20c3546250",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-013",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 508,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 96,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0016587000000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0번)은 공식 근거의 핵심 처치(흐르는 물 15분 이상)와 일치하며, 나머지 보기는 명백한 오답 또는 중복 표현으로 정답이 유일하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0번)은 공식 근거의 핵심 처치(흐르는 물 15분 이상)와 일치하며, 나머지 보기는 명백한 오답 또는 중복 표현으로 정답이 유일하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.463Z"
+}

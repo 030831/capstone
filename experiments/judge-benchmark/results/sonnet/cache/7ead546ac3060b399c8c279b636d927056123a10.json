@@ -1,0 +1,31 @@
+{
+ "key": "7ead546ac3060b399c8c279b636d927056123a10",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-092",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 474,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 90,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015627,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(주머니에 손 넣고 걷기)은 공식 근거의 금지 행동과 일치하며, 나머지 보기는 모두 안전 행동으로 오답 구조가 명확합니다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(주머니에 손 넣고 걷기)은 공식 근거의 금지 행동과 일치하며, 나머지 보기는 모두 안전 행동으로 오답 구조가 명확합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.475Z"
+}

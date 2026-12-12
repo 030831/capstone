@@ -1,0 +1,31 @@
+{
+ "key": "1dd6a55f888ecd18b9b403f94d972a8c5bb4db18",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-023",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 158,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 73,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009514500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(좌우 확인 후 손 들고 건너기)은 횡단보도 안전 수칙에 부합하며 정답이 1개로 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(좌우 확인 후 손 들고 건너기)은 횡단보도 안전 수칙에 부합하며 정답이 1개로 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.466Z"
+}

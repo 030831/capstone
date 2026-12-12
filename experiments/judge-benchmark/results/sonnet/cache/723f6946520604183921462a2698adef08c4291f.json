@@ -1,0 +1,31 @@
+{
+ "key": "723f6946520604183921462a2698adef08c4291f",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-107",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 209,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 76,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00105045,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[2]도 '모르는 사람 차에 탑승'으로 동일하게 금지 행동이므로 정답이 2개 이상 존재함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[2]도 '모르는 사람 차에 탑승'으로 동일하게 금지 행동이므로 정답이 2개 이상 존재함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.048Z"
+}

@@ -1,0 +1,168 @@
+/*
+ * 도움 도장. 기준: docs/design/DESIGN.md 3절, 색은 src/ui/tokens.css.
+ * 크기 28·36·48px, 모서리 8px. 글자 대비: 흰 바탕 위 잎·물·자두 글자 5:1 이상, 채운 도장의 흰 글자 5:1 이상.
+ * 빗금 도장의 글자는 같은 색 계열의 더 진한 값을 써서 빗금 위에서도 4.5:1 을 넘게 한다.
+ */
+.hs {
+  --hs-size: 36px;
+  --hs-tone: var(--none);
+  --hs-soft: #eef0ed;
+  --hs-deep: var(--muted);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: var(--hs-size);
+  height: var(--hs-size);
+  border-radius: var(--r-stamp);
+  border: 2px solid var(--hs-tone);
+  background: var(--panel);
+  color: var(--hs-tone);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: calc(var(--hs-size) * 0.5);
+  line-height: 1;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  vertical-align: middle;
+}
+
+.hs-leaf {
+  --hs-tone: var(--leaf);
+  --hs-soft: var(--leaf-soft);
+  --hs-deep: #1f5c39;
+}
+
+.hs-water {
+  --hs-tone: var(--water);
+  --hs-soft: var(--water-soft);
+  --hs-deep: #22548a;
+}
+
+.hs-plum {
+  --hs-tone: var(--plum);
+  --hs-soft: var(--plum-soft);
+  --hs-deep: #5e3a7e;
+}
+
+.hs-none {
+  --hs-tone: var(--none);
+  --hs-soft: #e3e7e2;
+  --hs-deep: var(--ink);
+}
+
+/* 맞힘: 채움 */
+.hs-solid {
+  background: var(--hs-tone);
+  color: #fff;
+}
+
+/* 기록 없음 + 맞힘: 초록이 아닌 옅은 회색으로 채워 "좋다/나쁘다"로 읽히지 않게 한다. */
+.hs-none.hs-solid {
+  background: var(--hs-soft);
+  color: var(--ink);
+}
+
+/* 아직·입력 안 함: 빈 테두리 */
+.hs-outline {
+  background: var(--panel);
+  color: var(--hs-tone);
+}
+
+.hs-none.hs-outline {
+  color: var(--muted);
+}
+
+/* 종이에 다른 답을 적음: 빗금 */
+.hs-hatch {
+  background: repeating-linear-gradient(-45deg, var(--hs-soft) 0 4px, var(--panel) 4px 8px);
+  color: var(--hs-deep);
+  border-style: dashed;
+}
+
+/* 아직 손대지 않은 칸 */
+.hs-empty {
+  border: 2px dashed var(--line-strong);
+  background: var(--panel);
+}
+
+.hs-face {
+  pointer-events: none;
+}
+
+/* 화면 도움말이 열렸음: 오른쪽 위 점 */
+.hs-dot {
+  position: absolute;
+  top: calc(var(--hs-size) * -0.14);
+  right: calc(var(--hs-size) * -0.14);
+  width: calc(var(--hs-size) * 0.3);
+  height: calc(var(--hs-size) * 0.3);
+  min-width: 8px;
+  min-height: 8px;
+  border-radius: 50%;
+  background: var(--ink);
+  box-shadow: 0 0 0 2px var(--panel);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* 지금 푸는 문항 */
+.hs.is-current {
+  box-shadow:
+    0 0 0 2px var(--panel),
+    0 0 0 4px var(--ink);
+}
+
+.hs.is-button {
+  cursor: pointer;
+}
+
+.hs.is-button:hover {
+  filter: brightness(0.96);
+}
+
+/* 누르는 대상은 40px 이상(DESIGN.md 8절). 28·36px 도장은 보이지 않는 여백으로 누르는 영역을 넓힌다. */
+.hs.is-button::after {
+  content: '';
+  position: absolute;
+  inset: calc((40px - var(--hs-size)) / -2);
+  min-width: 40px;
+  min-height: 40px;
+}
+
+.hs-lg.is-button::after {
+  inset: 0;
+}
+
+/* ---------- 범례 ---------- */
+
+.hs-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s6);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.hs-legend-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s4);
+}
+
+.hs-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.hs-legend .hs {
+  --hs-size: 22px !important;
+  border-width: 1.5px;
+  font-size: 11px;
+}

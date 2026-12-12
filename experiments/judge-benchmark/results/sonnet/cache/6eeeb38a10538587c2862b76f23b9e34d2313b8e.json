@@ -1,0 +1,31 @@
+{
+ "key": "6eeeb38a10538587c2862b76f23b9e34d2313b8e",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-059",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 162,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 67,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009124500000000001,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"엘리베이터 갇힘 시 문을 억지로 여는 행동은 명백한 위험 행동으로 정답 극성 일치.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "엘리베이터 갇힘 시 문을 억지로 여는 행동은 명백한 위험 행동으로 정답 극성 일치.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.508Z"
+}

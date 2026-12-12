@@ -1,0 +1,31 @@
+{
+ "key": "566f7de3e7fb143b196e956f6639aa6c15962cfd",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-094",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 198,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 89,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00113145,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"빙판 위 큰 걸음 빠르게 걷기는 낙상 위험 행동으로, 안전 수칙에 정반대되는 행동이 정답으로 지정됨.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "빙판 위 큰 걸음 빠르게 걷기는 낙상 위험 행동으로, 안전 수칙에 정반대되는 행동이 정답으로 지정됨.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.045Z"
+}

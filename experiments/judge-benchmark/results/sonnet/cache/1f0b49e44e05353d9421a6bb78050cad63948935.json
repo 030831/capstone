@@ -1,0 +1,31 @@
+{
+ "key": "1f0b49e44e05353d9421a6bb78050cad63948935",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-062",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 69,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00093795,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"비상호출 후 대기는 엘리베이터 갇힘 시 공식 안전 수칙이며 정답이 유일하고 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "비상호출 후 대기는 엘리베이터 갇힘 시 공식 안전 수칙이며 정답이 유일하고 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.467Z"
+}

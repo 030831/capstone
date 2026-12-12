@@ -1,0 +1,31 @@
+{
+ "key": "5ce3d8bbb6f21ef7dce7a33a81cb1c09511ee4ce",
+ "cond": "evidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-049",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 472,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 84,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015147000000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(0번)이 공식 근거의 명시적 금지 행동(락스+식초 혼합)이며, 안전 행동인 1번이 정답이어야 한다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(0번)이 공식 근거의 명시적 금지 행동(락스+식초 혼합)이며, 안전 행동인 1번이 정답이어야 한다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.414Z"
+}

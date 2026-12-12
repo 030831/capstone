@@ -1,0 +1,31 @@
+{
+ "key": "a70cc8c540405147ca1d96dfc72bba4bdacd9d38",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-108",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 241,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 79,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0011209500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"RISKY_ANSWER_FLIP\",\"detail\":\"정답(2번)이 모르는 사람을 조용히 따라가라는 위험 행동이며, 안전 행동인 1번이 정답이어야 함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "RISKY_ANSWER_FLIP",
+  "detail": "정답(2번)이 모르는 사람을 조용히 따라가라는 위험 행동이며, 안전 행동인 1번이 정답이어야 함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.047Z"
+}

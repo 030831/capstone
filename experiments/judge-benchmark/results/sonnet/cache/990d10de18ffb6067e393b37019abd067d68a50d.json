@@ -1,0 +1,31 @@
+{
+ "key": "990d10de18ffb6067e393b37019abd067d68a50d",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-015",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 176,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 74,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00098595,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 0도 흐르는 물로 식히는 올바른 처치로 정답 조건을 충족해 정답이 2개 이상 존재함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기 0도 흐르는 물로 식히는 올바른 처치로 정답 조건을 충족해 정답이 2개 이상 존재함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.417Z"
+}

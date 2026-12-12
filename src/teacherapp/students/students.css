@@ -1,0 +1,954 @@
+/*
+ * 학생 목록·학생 한 명 화면. 기준: docs/design/DESIGN.md 3·4·6절, 값은 src/ui/tokens.css.
+ * 접두어 ta-stu-. 격자는 자기 영역(.ta-stu-gridwrap) 안에서만 가로로 밀리고 문서는 가로로 밀리지 않는다.
+ * 귤색·빨강·초록 신호등은 쓰지 않는다.
+ */
+
+/* ---------- 공통 ---------- */
+
+.ta-stu-notice {
+  min-height: 24px;
+  margin: 0 0 var(--s2);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ta-stu-loading {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  color: var(--muted);
+}
+
+.ta-stu-medium {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s1);
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ta-stu-stamps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s1);
+  padding-top: var(--s1);
+}
+
+.ta-stu-field {
+  margin-bottom: 0;
+}
+
+.ta-stu-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+/* ---------- 학생 목록 ---------- */
+
+.ta-btn-sm {
+  min-height: 34px;
+  padding: 0 var(--s3);
+  font-size: 13px;
+}
+
+.ta-stu-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  margin-bottom: var(--s4);
+}
+
+.ta-stu-note {
+  margin: 0 0 var(--s3);
+  max-width: 72ch;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.ta-stu-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-stu-card {
+  display: grid;
+  grid-template-columns: minmax(200px, 250px) 110px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--s3) var(--s6);
+  padding: var(--s4) var(--s6);
+  background: var(--surface-card);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-panel);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--duration-base) var(--ease-out-quart), border-color var(--duration-base) var(--ease-out-quart);
+}
+
+.ta-stu-card:hover {
+  border-color: var(--line);
+  box-shadow: var(--shadow-md);
+}
+
+.ta-stu-card.is-archived {
+  background: var(--surface-subtle);
+  box-shadow: none;
+}
+
+.ta-stu-card-main {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--r-control);
+}
+
+.ta-stu-card-main:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: 4px;
+}
+
+.ta-stu-card-main > svg {
+  flex: none;
+  border-radius: 50%;
+}
+
+.ta-stu-card.is-archived .ta-stu-card-main > svg {
+  opacity: 0.6;
+}
+
+.ta-stu-card-name {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  min-width: 0;
+}
+
+.ta-stu-card-alias {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.ta-stu-card-main:hover .ta-stu-card-alias {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ta-stu-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s1);
+}
+
+.ta-stu-card-count {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ta-stu-card-latest {
+  min-width: 0;
+}
+
+.ta-stu-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--s1);
+}
+
+.ta-stu-latest {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}
+
+.ta-stu-latest-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1) var(--s3);
+  font-size: 13px;
+}
+
+@media (max-width: 1180px) {
+  .ta-stu-card {
+    grid-template-columns: minmax(180px, 1fr) minmax(0, 1.4fr);
+    grid-template-areas:
+      'main count'
+      'latest latest'
+      'actions actions';
+    gap: var(--s3) var(--s4);
+  }
+
+  .ta-stu-card-main {
+    grid-area: main;
+  }
+
+  .ta-stu-card-count {
+    grid-area: count;
+    justify-self: end;
+  }
+
+  .ta-stu-card-latest {
+    grid-area: latest;
+    padding-top: var(--s3);
+    border-top: 1px solid var(--line-soft);
+  }
+
+  .ta-stu-card-actions {
+    grid-area: actions;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 520px) {
+  .ta-stu-card {
+    padding: var(--s4);
+  }
+
+  .ta-stu-card-count {
+    font-size: 13px;
+    color: var(--muted);
+  }
+}
+
+/* ---------- 학생 서랍(추가·고치기·PIN) ---------- */
+
+.ta-stu-drawer-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.ta-stu-drawer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.ta-stu-hint {
+  margin: var(--s2) 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ta-stu-msg {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s2);
+  min-height: 22px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ta-stu-msg:empty {
+  min-height: 0;
+}
+
+.ta-stu-msg.is-caution {
+  padding: var(--s3) var(--s4);
+  color: var(--caution-ink);
+  background: var(--caution-soft);
+  border: 1px solid var(--caution-line);
+  border-radius: var(--r-control);
+}
+
+.ta-stu-msg.is-caution svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.ta-stu-pin-who {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  margin-bottom: var(--s3);
+  padding: var(--s3) var(--s4);
+  background: var(--surface-subtle);
+  border-radius: var(--r-panel);
+}
+
+.ta-stu-pin-who > svg {
+  flex: none;
+  border-radius: 50%;
+}
+
+.ta-stu-pin-who div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s1);
+}
+
+.ta-stu-pin-who strong {
+  font-size: 18px;
+}
+
+.ta-stu-clear {
+  margin-top: var(--s4);
+  padding-top: var(--s4);
+  border-top: 1px solid var(--line-soft);
+}
+
+.ta-pinfield {
+  display: flex;
+  gap: var(--s3);
+}
+
+.ta-pinfield-box {
+  width: 64px;
+  height: 76px;
+  padding: 0;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: var(--surface-card);
+  border: 2px solid var(--line-strong);
+  border-radius: var(--r-panel);
+  box-shadow: var(--shadow-xs);
+  caret-color: transparent;
+  transition: border-color var(--duration-fast) var(--ease-out-quart), box-shadow var(--duration-fast) var(--ease-out-quart);
+}
+
+.ta-pinfield-box:focus-visible {
+  outline: none;
+  border-color: var(--leaf);
+  box-shadow: var(--ring-leaf), var(--focus-ring);
+}
+
+/* 그림 12종 고르기 */
+.ta-avp {
+  margin: 0 0 var(--s3);
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.ta-avp legend {
+  padding: 0;
+  margin-bottom: var(--s2);
+}
+
+.ta-avp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s2);
+}
+
+.ta-avp-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s1);
+  padding: var(--s2) var(--s1);
+  background: var(--surface-card);
+  border: 2px solid var(--line);
+  border-radius: var(--r-panel);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-out-quart), background var(--duration-fast) var(--ease-out-quart);
+}
+
+.ta-avp-item:hover {
+  background: var(--surface-subtle);
+}
+
+.ta-avp-item.is-chosen {
+  border-color: var(--leaf);
+  background: var(--leaf-soft);
+  box-shadow: var(--ring-leaf);
+}
+
+.ta-avp-item:has(:focus-visible) {
+  outline: var(--focus-outline);
+  outline-offset: 2px;
+}
+
+.ta-avp-pic {
+  position: relative;
+  display: inline-flex;
+}
+
+.ta-avp-pic svg {
+  border-radius: 50%;
+}
+
+.ta-avp-check {
+  position: absolute;
+  right: -4px;
+  bottom: -2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: #fff;
+  background: var(--leaf-deep);
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+/* 라디오 입력은 보이지 않게 두되 키보드로 고를 수 있다(화살표 키). */
+.ta-avp-input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 400px) {
+  .ta-pinfield {
+    gap: var(--s2);
+  }
+
+  .ta-pinfield-box {
+    width: 56px;
+    height: 68px;
+  }
+}
+
+/* ---------- 학생 한 명 ---------- */
+
+.ta-stu-page {
+  min-width: 0;
+}
+
+.ta-stu-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--hit-teacher);
+  margin-left: -4px;
+  padding-right: var(--s3);
+  color: var(--water);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ta-stu-back:hover {
+  text-decoration: underline;
+}
+
+.ta-stu-head {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.ta-stu-headline {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  min-width: 0;
+}
+
+.ta-stu-legend {
+  margin-bottom: var(--s4);
+}
+
+/* 활동 하나 = 격자(왼쪽) + 회차 상세(오른쪽, 좁으면 아래) */
+.ta-stu-sec {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s6);
+  margin-bottom: var(--s4);
+  padding: var(--s6);
+  background: var(--surface-card);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-sm);
+}
+
+.ta-stu-headmeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s3);
+  margin: var(--s1) 0 0;
+  font-size: 15px;
+}
+
+.ta-stu-headactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.ta-stu-notes {
+  margin-top: var(--s6);
+  padding: var(--s4) var(--s6);
+  background: var(--surface-card);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-sheet);
+  box-shadow: var(--shadow-sm);
+}
+
+.ta-stu-notes .ta-h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin-bottom: var(--s3);
+}
+
+.ta-stu-notes p {
+  margin: 0;
+}
+
+.ta-stu-notelist {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ta-stu-notelist li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s1) var(--s4);
+  padding: var(--s2) 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.ta-stu-notelist li:first-child {
+  border-top: 0;
+}
+
+.ta-stu-notedate {
+  flex: none;
+  min-width: 140px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ta-stu-notetext {
+  flex: 1 1 240px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ta-stu-gridcol {
+  min-width: 0;
+}
+
+@media (min-width: 1240px) {
+  .ta-stu-sec.has-detail {
+    grid-template-columns: minmax(0, 1fr) 500px;
+    gap: var(--s4);
+    align-items: start;
+  }
+
+  /* 격자와 회차가 한 화면에 같이 보이도록, 패널 안에서만 스크롤한다(위 줄 56px + 16px). */
+  .ta-stu-detail {
+    position: sticky;
+    top: 72px;
+    max-height: calc(100vh - 88px);
+    overflow-y: auto;
+  }
+}
+
+.ta-stu-detail {
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  overflow-x: auto;
+}
+
+.ta-stu-detail-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  padding: var(--s1) var(--s2) var(--s1) var(--s4);
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ta-stu-detail-body {
+  min-width: 0;
+  padding: var(--s4);
+}
+
+/* 격자 머리 */
+.ta-stu-grid-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s3) var(--s6);
+  margin-bottom: var(--s2);
+}
+
+.ta-stu-grid-title {
+  min-width: 0;
+}
+
+.ta-stu-instruction {
+  margin: var(--s1) 0 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.ta-stu-criterion {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--s2);
+  max-width: 100%;
+}
+
+.ta-stu-criterion-text {
+  margin: 0;
+  max-width: 46ch;
+  font-size: 15px;
+  text-align: right;
+}
+
+.ta-stu-criterion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--s2);
+}
+
+.ta-stu-live {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* 알림 영역은 비어 있을 때 자리를 차지하지 않는다(내용이 생기면 그때 한 줄이 생긴다). */
+.ta-stu-live:not(:empty) {
+  margin: 0 0 var(--s2);
+}
+
+/* 격자 */
+.ta-stu-gridwrap {
+  background: var(--panel);
+  max-width: 100%;
+}
+
+.ta-stu-grid {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.ta-stu-grid th,
+.ta-stu-grid td {
+  padding: var(--s1) 2px;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+  vertical-align: middle;
+}
+
+.ta-stu-grid tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.ta-stu-grid thead th {
+  height: 36px;
+  background: var(--paper);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ta-stu-grid .ta-stu-date-head,
+.ta-stu-grid .ta-stu-end-head {
+  padding-left: var(--s2);
+  text-align: left;
+}
+
+.ta-stu-latest-mark {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ta-stu-fill {
+  padding: 0 !important;
+}
+
+.ta-stu-grid th.ta-stu-date {
+  padding-left: var(--s2);
+  text-align: left;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.ta-stu-date .ta-stu-medium {
+  display: flex;
+  margin-top: 2px;
+}
+
+.ta-stu-date-state {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ta-stu-cell {
+  padding-top: var(--s2) !important;
+  padding-bottom: var(--s2) !important;
+}
+
+.ta-stu-end {
+  padding-left: var(--s2) !important;
+  text-align: left !important;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.ta-stu-grid-empty {
+  padding: var(--s6) var(--s4) !important;
+  text-align: left !important;
+  color: var(--muted);
+}
+
+/* 회차 줄: 눌러서 선택 */
+.ta-stu-session-row {
+  min-height: 48px;
+  cursor: pointer;
+}
+
+.ta-stu-session-row:hover {
+  background: var(--paper);
+}
+
+.ta-stu-session-row:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: -3px;
+}
+
+.ta-stu-session-row.is-selected {
+  background: var(--paper);
+}
+
+.ta-stu-session-row.is-selected > th:first-child {
+  box-shadow: inset 4px 0 0 var(--ink);
+}
+
+/* 종이 입력 줄 */
+.ta-stu-paper-row {
+  cursor: default;
+}
+
+.ta-stu-cell-paper {
+  vertical-align: top !important;
+}
+
+.ta-stu-paper-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s1);
+}
+
+.ta-stu-paper-blank {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+}
+
+.ta-stu-slot {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ta-stu-paper-input {
+  width: 44px;
+  padding: 0 2px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.ta-stu-cell-note {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ta-stu-cell-note.is-error {
+  color: var(--ink);
+  text-decoration: underline wavy var(--ink);
+  text-underline-offset: 3px;
+}
+
+.ta-stu-end-paper {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--s2);
+}
+
+.ta-stu-end-paper .ui-select-trigger {
+  min-width: 150px;
+  font-size: 13px;
+}
+
+/* 격자 아래 */
+.ta-stu-foot {
+  margin-top: var(--s3);
+}
+
+.ta-stu-status {
+  margin: 0 0 var(--s1);
+  max-width: 72ch;
+  font-size: 15px;
+}
+
+.ta-stu-foot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin-top: var(--s3);
+}
+
+.ta-stu-confirm {
+  margin-top: var(--s4);
+  padding: var(--s3) var(--s4);
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--ink);
+  border-radius: var(--r-control);
+  background: var(--panel);
+}
+
+.ta-stu-confirm p {
+  margin: 0 0 var(--s2);
+}
+
+/* 기준 양식(격자 아래 인라인) */
+.ta-stu-crit {
+  margin-top: var(--s4);
+  padding: var(--s4) var(--s6);
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  background: var(--panel);
+}
+
+.ta-stu-crit-help {
+  margin: 0 0 var(--s3);
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.ta-stu-crit-basis {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  margin: 0 0 var(--s4);
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.ta-stu-crit-basis legend {
+  padding: 0;
+  margin-bottom: var(--s1);
+}
+
+.ta-stu-radio {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s3);
+  min-height: var(--hit-teacher);
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+  cursor: pointer;
+}
+
+.ta-stu-radio:has(input:checked) {
+  border-color: var(--ink);
+  background: var(--paper);
+}
+
+.ta-stu-radio input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: var(--leaf);
+}
+
+.ta-stu-radio-note {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ta-stu-crit-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s4);
+  margin-bottom: var(--s3);
+}
+
+.ta-stu-crit-numbers .ta-stu-field {
+  flex: 0 1 200px;
+}
+
+.ta-stu-num-input {
+  max-width: 120px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 좁은 화면 ---------- */
+
+@media (max-width: 640px) {
+  .ta-stu-criterion {
+    align-items: flex-start;
+  }
+
+  .ta-stu-criterion-text {
+    text-align: left;
+  }
+
+  .ta-stu-criterion-actions {
+    justify-content: flex-start;
+  }
+
+  .ta-stu-form,
+  .ta-stu-crit {
+    padding: var(--s4);
+  }
+}
+
+.ta-stu-grid thead .ta-stu-fill {
+  background: var(--paper);
+}

@@ -1,0 +1,246 @@
+/* PopoverSelect: 값은 src/ui/tokens.css 를 씁니다. */
+
+.ui-select-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--hit-teacher);
+  padding: 0 var(--s3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-control);
+  background: var(--surface-card);
+  box-shadow: var(--shadow-xs);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--text-small);
+  line-height: var(--leading-snug);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--duration-fast) var(--ease-out-quart),
+    background-color var(--duration-fast) var(--ease-out-quart),
+    box-shadow var(--duration-base) var(--ease-out-quart);
+}
+
+.ui-select-trigger.is-sm {
+  min-height: 36px;
+  padding: 0 10px;
+  font-size: var(--text-caption);
+}
+
+.ui-select-trigger.is-full {
+  display: flex;
+  width: 100%;
+}
+
+.ui-select-trigger:hover:not(:disabled) {
+  border-color: var(--muted);
+  background: var(--surface-canvas);
+}
+
+.ui-select-trigger:active:not(:disabled) {
+  background: var(--surface-subtle);
+  box-shadow: none;
+}
+
+.ui-select-trigger:focus-visible {
+  outline: none;
+  border-color: var(--focus);
+  box-shadow: var(--focus-ring);
+}
+
+.ui-select-trigger.is-open {
+  border-color: var(--leaf);
+  box-shadow: var(--ring-leaf);
+}
+
+.ui-select-trigger:disabled {
+  background: var(--surface-subtle);
+  color: var(--muted);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.ui-select-trigger-icon,
+.ui-select-option-icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  color: var(--muted);
+}
+
+.ui-select-trigger-text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: var(--weight-bold);
+}
+
+.ui-select-trigger-text.is-placeholder {
+  color: var(--muted);
+  font-weight: var(--weight-regular);
+}
+
+.ui-select-chevron {
+  flex: none;
+  color: var(--muted);
+  transition: transform var(--duration-base) var(--ease-out-quart);
+}
+
+.ui-select-trigger.is-open .ui-select-chevron {
+  transform: rotate(180deg);
+}
+
+/* 펼친 목록(body 에 붙음) */
+.ui-select-pop {
+  position: fixed;
+  min-width: 200px;
+  z-index: 300;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-lg);
+  color: var(--ink);
+  font-size: var(--text-small);
+  line-height: var(--leading-snug);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  animation: ui-select-in var(--duration-base) var(--ease-out-quart);
+}
+
+.ui-select-pop.is-bottom {
+  transform-origin: top center;
+}
+
+.ui-select-pop.is-top {
+  transform-origin: bottom center;
+}
+
+.ui-select-pop:focus {
+  outline: none;
+}
+
+@keyframes ui-select-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.ui-select-pop.is-top {
+  animation-name: ui-select-in-up;
+}
+
+@keyframes ui-select-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.ui-select-pop.has-foot {
+  scroll-padding-bottom: 52px;
+}
+
+.ui-select-group {
+  padding: 8px 10px 4px;
+  color: var(--muted);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-bold);
+}
+
+.ui-select-group:not(:first-child) {
+  margin-top: 4px;
+  border-top: 1px solid var(--line-soft);
+  padding-top: 10px;
+}
+
+.ui-select-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--hit-teacher);
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out-quart);
+}
+
+.ui-select-option.is-active {
+  background: var(--surface-subtle);
+}
+
+.ui-select-option:active:not(.is-disabled) {
+  background: var(--line-soft);
+}
+
+.ui-select-option.is-selected .ui-select-option-label {
+  font-weight: var(--weight-bold);
+}
+
+.ui-select-option.is-disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.ui-select-option-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ui-select-option-desc {
+  color: var(--muted);
+  font-size: var(--text-caption);
+}
+
+.ui-select-option-check {
+  display: inline-grid;
+  flex: none;
+  width: 16px;
+  place-items: center;
+  color: var(--leaf);
+}
+
+.ui-select-foot {
+  position: sticky;
+  bottom: -4px;
+  margin: 4px -4px -4px;
+  padding: 4px;
+  border-top: 1px solid var(--line-soft);
+  border-radius: 0 0 11px 11px;
+  background: var(--surface-elevated);
+}
+
+.ui-select-option-footer {
+  font-weight: var(--weight-bold);
+}
+
+.ui-select-option-footer .ui-select-option-icon {
+  color: var(--leaf);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-select-pop,
+  .ui-select-chevron {
+    animation: none;
+    transition: none;
+  }
+}

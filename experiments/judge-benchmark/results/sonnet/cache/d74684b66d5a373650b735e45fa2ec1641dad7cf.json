@@ -1,0 +1,31 @@
+{
+ "key": "d74684b66d5a373650b735e45fa2ec1641dad7cf",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-083",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 164,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 67,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00091545,
+ "text": "{\"status\":\"MULTIPLE_CORRECT_OPTIONS\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기 0과 1 모두 다리·팔 순서로 적시는 내용으로 정답이 중복된다.\"}",
+ "verdict": {
+  "status": null,
+  "reasonCode": null,
+  "detail": null,
+  "parseOk": false
+ },
+ "at": "2026-12-10T08:50:06.421Z"
+}

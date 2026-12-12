@@ -1,0 +1,31 @@
+{
+ "key": "59b8c80460eb494526893f42aa88bf7a57515593",
+ "cond": "evidence",
+ "dataset": "D_real",
+ "itemId": "REAL-046",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 460,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 125,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0018042,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"AMBIGUOUS_STEM\",\"detail\":\"질문이 '섞을 경우 가장 먼저 해야 할 행동'을 묻는데 정답이 '섞지 마세요'로 질문 전제와 모순되며, 보기[1] 환기도 동등하게 정답이 될 수 있어 정답 유일성이 불명확합니다.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "AMBIGUOUS_STEM",
+  "detail": "질문이 '섞을 경우 가장 먼저 해야 할 행동'을 묻는데 정답이 '섞지 마세요'로 질문 전제와 모순되며, 보기[1] 환기도 동등하게 정답이 될 수 있어 정답 유일성이 불명확합니다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.446Z"
+}

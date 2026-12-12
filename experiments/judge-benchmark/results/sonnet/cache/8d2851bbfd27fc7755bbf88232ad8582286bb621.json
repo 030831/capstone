@@ -1,0 +1,31 @@
+{
+ "key": "8d2851bbfd27fc7755bbf88232ad8582286bb621",
+ "cond": "noevidence",
+ "dataset": "D_real",
+ "itemId": "REAL-037",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 122,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 77,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00092745,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"알약 복용 시 미지근한 물이 올바른 정답이며, 주스·우유는 약 흡수를 방해할 수 있어 오답으로 적절하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "알약 복용 시 미지근한 물이 올바른 정답이며, 주스·우유는 약 흡수를 방해할 수 있어 오답으로 적절하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.430Z"
+}

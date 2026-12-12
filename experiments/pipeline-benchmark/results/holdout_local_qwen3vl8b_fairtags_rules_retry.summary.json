@@ -1,0 +1,96 @@
+{
+  "runAt": "2026-12-10T00:55:17.246Z",
+  "wallTimeSec": 2344,
+  "config": {
+    "split": "HOLDOUT",
+    "mode": "pipeline",
+    "tasksPerFact": 5,
+    "maxRetries": 2,
+    "genProvider": "openai-compat",
+    "genModel": "qwen3-vl:8b",
+    "genTemp": 0.7,
+    "judgeProvider": "none",
+    "judgeModel": null,
+    "judgeVersion": null,
+    "auditModel": null,
+    "promptTagPolicy": "per-fact",
+    "httpRetries": 0,
+    "budgetUsd": null,
+    "genMaxTokens": 6000,
+    "genEndpointKind": "openai-compat(local/remote)"
+  },
+  "summary": {
+    "totalRequestsPlanned": 120,
+    "totalRequests": 120,
+    "incompleteRequests": 0,
+    "incompleteByAction": {},
+    "judgeConfigured": false,
+    "auditConfigured": false,
+    "clusters": 12,
+    "facts": 24,
+    "totalAttempts": 140,
+    "unparseableGeneratorResponses": 23,
+    "firstAttemptRuleOutcome": {
+      "PASS": 105,
+      "MISSING_REQUIRED_FIELD": 14,
+      "HIGH_TEXT_DUPLICATION": 1
+    },
+    "firstAttemptCrossOutcome": null,
+    "allAttemptRuleOutcome": {
+      "PASS": 116,
+      "MISSING_REQUIRED_FIELD": 23,
+      "HIGH_TEXT_DUPLICATION": 1
+    },
+    "finalActionCounts": {
+      "PASSED": 105,
+      "DISCARDED": 4,
+      "RETRIED_PASSED": 11
+    },
+    "auditParseErrors": 0,
+    "judgeParseErrors": 0,
+    "stage0_standalone": {
+      "accepted": 120,
+      "provisionalDefective": 0,
+      "provisionalSemanticDefective": 0,
+      "provisionalRuleDefective": 15,
+      "residualErrorRatePct": 0,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 31.04,
+      "avgCostUsd": 0
+    },
+    "stage1_plusRule": {
+      "accepted": 105,
+      "rejected": 15,
+      "provisionalResidualDefective": 0,
+      "residualErrorRateAmongAcceptedPct": 0,
+      "normalDiscarded": 0,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 31.04,
+      "avgCostUsd": 0
+    },
+    "stage2_plusJudgeNoRetry": {
+      "accepted": 105,
+      "rejected": 15,
+      "provisionalResidualDefective": 0,
+      "residualErrorRateAmongAcceptedPct": 0,
+      "normalDiscarded": 0,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 31.04,
+      "avgCostUsd": 0
+    },
+    "stage3_plusAutoRetry": {
+      "accepted": 116,
+      "passedFirstTry": 105,
+      "retriedPassed": 11,
+      "discarded": 4,
+      "provisionalResidualDefective": 0,
+      "residualErrorRateAmongAcceptedPct": 0,
+      "normalDiscarded": 0,
+      "normalDiscardRatePct": 0,
+      "avgDurationSec": 38.23,
+      "avgCostUsd": 0,
+      "totalPipelineCostUsd": 0
+    },
+    "estimatedTotalCostUsd": 0
+  }
+}

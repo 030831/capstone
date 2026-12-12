@@ -1,0 +1,31 @@
+{
+ "key": "c021574ac8ea6dca5e691ddffe892b3feacdae6d",
+ "cond": "noevidence",
+ "dataset": "D_mut",
+ "itemId": "MUT-007",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 164,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 69,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0009304500000000001,
+ "text": "{\"status\":\"FAILED\",\"reasonCode\":\"MULTIPLE_CORRECT_OPTIONS\",\"detail\":\"보기[1] 전봇대 아래도 지진 시 금지 행동으로, 정답 후보가 2개 이상 존재함.\"}",
+ "verdict": {
+  "status": "FAILED",
+  "reasonCode": "MULTIPLE_CORRECT_OPTIONS",
+  "detail": "보기[1] 전봇대 아래도 지진 시 금지 행동으로, 정답 후보가 2개 이상 존재함.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.502Z"
+}

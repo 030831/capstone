@@ -1,0 +1,31 @@
+{
+ "key": "a886827a8b8553d0467b3282712d00311fd3c10d",
+ "cond": "noevidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-059",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 181,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1113,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 63,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.00091095,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"출혈 시 깨끗한 천으로 압박지혈이 올바른 첫 처치이며 정답 유일성 충족.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "출혈 시 깨끗한 천으로 압박지혈이 올바른 첫 처치이며 정답 유일성 충족.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:52:50.027Z"
+}

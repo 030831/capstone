@@ -1,0 +1,31 @@
+{
+ "key": "084ebe1d452db9032cba72668a6abc51d499b2aa",
+ "cond": "evidence",
+ "dataset": "D_clean",
+ "itemId": "CLEAN-072",
+ "model": "claude-sonnet-4-6",
+ "mode": "batch",
+ "stopReason": "end_turn",
+ "usage": {
+  "input_tokens": 479,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1178,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 86,
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "costUsd": 0.0015402,
+ "text": "{\"status\":\"PASSED\",\"reasonCode\":\"NONE\",\"detail\":\"정답(0)은 공식 근거의 금지 행동(지하차도 진입)과 일치하며, 나머지 보기는 모두 안전 행동으로 오답지 역할이 명확하다.\"}",
+ "verdict": {
+  "status": "PASSED",
+  "reasonCode": "NONE",
+  "detail": "정답(0)은 공식 근거의 금지 행동(지하차도 진입)과 일치하며, 나머지 보기는 모두 안전 행동으로 오답지 역할이 명확하다.",
+  "parseOk": true
+ },
+ "at": "2026-12-10T08:50:06.521Z"
+}
